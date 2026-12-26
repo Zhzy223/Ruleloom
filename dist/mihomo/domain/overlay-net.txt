@@ -1,0 +1,8 @@
++.argotunnel.com
++.cfargotunnel.com
++.parsec.app
++.rustdesk.com
++.tailscale.com
++.tailscale.io
++.ts.net
++.zerotier.com

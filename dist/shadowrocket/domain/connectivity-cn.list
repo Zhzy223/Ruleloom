@@ -1,0 +1,15 @@
+DOMAIN-SUFFIX,apple.com.cn
+DOMAIN,captive.apple.com
+DOMAIN,connect.rom.miui.com
+DOMAIN,connectivitycheck.platform.hicloud.com
+DOMAIN,dns.msftncsi.com
+DOMAIN,gs.apple.com
+DOMAIN,gsa.apple.com
+DOMAIN,ipv6.msftconnecttest.com
+DOMAIN,mesu.apple.com
+DOMAIN,ocsp.apple.com
+DOMAIN,time.apple.com
+DOMAIN-SUFFIX,update.microsoft.com
+DOMAIN-SUFFIX,windowsupdate.com
+DOMAIN,www.msftconnecttest.com
+DOMAIN,www.msftncsi.com
