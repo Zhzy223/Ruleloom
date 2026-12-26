@@ -9,7 +9,7 @@ sources:
     url: https://bgp.tools/table.txt
     user_agent: 'ruleset-builder/1.0 (contact: {BGPTOOLS_CONTACT})'
     min_interval_sec: 1800
-    sha256: 7708197e522c045bc9f1c259efa5a035fefbff47ae12b1d27f87f627d6706e74
+    sha256: 6a03f85fc28dfe59f9f32f97a8be451ea75737aab49ebd3d29afd0c9b3b3a433
   zoom6:
     url: https://assets.zoom.us/docs/ipranges/ZoomMeetings-IPv6.txt
     sha256: c262a1a2c13eec27294f44f9e2b7f2c0ae1c76cb1ffb856cec241d2e28103b98
