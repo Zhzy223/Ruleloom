@@ -1,0 +1,13 @@
+# Optional authentication, anti-bot and payment services
+full:cdn.auth0.com
+full:challenges.cloudflare.com
+full:client-api.arkoselabs.com
+full:openai-api.arkoselabs.com
+full:js.stripe.com
+full:api.stripe.com
+full:checkout.stripe.com
+suffix:featuregates.org
+suffix:statsigapi.net
+suffix:assetsconfigcdn.org
+suffix:featureassets.org
+suffix:prodregistryv2.org

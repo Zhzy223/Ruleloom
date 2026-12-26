@@ -1,0 +1,22 @@
+name: CI
+on:
+  pull_request:
+  push:
+    branches-ignore: [release]
+    tags-ignore: ['latest', 'v*']
+permissions:
+  contents: read
+jobs:
+  test:
+    timeout-minutes: 15
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: astral-sh/setup-uv@d0cc045d04ccac9d8b7881df0226f9e82c39688e # v6
+        with:
+          version: "0.14.0"
+      - run: uv sync --locked
+      - run: uv run --locked ruff check src tests
+      - run: uv run --locked ruff format --check src tests
+      - run: uv run --locked pytest -q
+      - run: ./scripts/verify

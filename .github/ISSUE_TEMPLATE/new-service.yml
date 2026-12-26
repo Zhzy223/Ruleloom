@@ -1,0 +1,18 @@
+name: 新增服务
+description: 新增服务，请勿粘贴订阅链接、令牌或个人地址。
+body:
+  - type: textarea
+    attributes:
+      label: 服务名称与官网
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: 目标主机、来源及许可
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: 建议策略和需要排除的相邻服务
+    validations:
+      required: true

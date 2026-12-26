@@ -1,0 +1,1 @@
+# 按学校订阅减去完整出版商后缀，例如 suffix:example.org

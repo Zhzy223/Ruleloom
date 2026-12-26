@@ -1,0 +1,3 @@
+suffix:edu.cn
+suffix:gov.cn
+suffix:mil.cn

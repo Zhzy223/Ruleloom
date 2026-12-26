@@ -1,0 +1,6 @@
+type: domain
+union: [custom:vendor-microsoft-cn]
+layer: 5
+polarity: direct
+difference: [connectivity-cn, bulk-direct]
+allow_overrides: [vendor-microsoft-noncn, cn, cn-lite]

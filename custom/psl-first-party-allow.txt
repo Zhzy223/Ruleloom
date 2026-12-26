@@ -1,0 +1,5 @@
+# Isolated first-party content and artifacts
+suffix:oaiusercontent.com
+suffix:claudeusercontent.com
+suffix:metaaiusercontent.com
+suffix:ts.net

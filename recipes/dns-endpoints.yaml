@@ -1,0 +1,5 @@
+type: domain
+union: [custom:dns-endpoints]
+layer: 1
+polarity: direct
+allow_overrides: [vendor-google-noncn, cn, cn-lite]

@@ -1,0 +1,7 @@
+suffix:ubisoft.com
+suffix:ea.com
+suffix:rockstargames.com
+suffix:origin.com
+suffix:ubi.com
+suffix:ubisoftconnect.com
+suffix:uplay.com

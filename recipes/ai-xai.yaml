@@ -1,0 +1,6 @@
+type: domain
+union: [dlc:xai]
+layer: 3
+polarity: proxy
+exclude_attrs: [ads, telemetry]
+allow_overrides: [comm-social]

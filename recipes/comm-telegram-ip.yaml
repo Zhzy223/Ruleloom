@@ -1,0 +1,5 @@
+type: ipcidr
+union: [net:bgptools, net:telegram_cidr]
+layer: 4
+polarity: proxy
+difference: [lan, reserved, cn-ip, cloudflare-neg, fastly-neg]

@@ -1,0 +1,10 @@
+type: domain
+union: [dlc:steam, dlc:epicgames, dlc:playstation, dlc:nintendo, dlc:xbox, dlc:riot, dlc:blizzard, custom:gaming]
+layer: 4
+polarity: proxy
+optional: true
+exclude_attrs: [ads, telemetry, cn]
+filter_unsafe: true
+tags: [gaming, control-plane]
+difference: [custom:gaming-exclude, bulk-direct, bulk-proxy, vendor-microsoft-cn, cn-direct-critical, dev, saas, comm-rtc, comm-social, media]
+allow_overrides: [vendor-microsoft-noncn, cn, cn-lite]

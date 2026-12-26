@@ -1,0 +1,8 @@
+suffix:apple.com
+suffix:icloud.com
+suffix:icloud.com.cn
+suffix:mzstatic.com
+suffix:cdn-apple.com
+suffix:aaplimg.com
+suffix:apple-dns.net
+suffix:icloud-content.com

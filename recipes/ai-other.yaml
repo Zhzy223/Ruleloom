@@ -1,0 +1,6 @@
+type: domain
+union: [dlc:perplexity, dlc:poe, dlc:groq, dlc:cerebras, dlc:elevenlabs, dlc:meta-ai, custom:ai-other]
+difference: [custom:model-download]
+layer: 3
+polarity: proxy
+exclude_attrs: [ads, telemetry]

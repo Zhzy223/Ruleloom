@@ -1,0 +1,5 @@
+full:wide-youtube.l.google.com
+full:youtubei.googleapis.com
+full:youtube.googleapis.com
+full:yt3.ggpht.com
+full:youtubeembeddedplayer.googleapis.com

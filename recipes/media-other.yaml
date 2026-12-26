@@ -1,0 +1,7 @@
+type: domain
+union: [dlc:twitch, dlc:hulu, dlc:bahamut, custom:media-other]
+layer: 4
+polarity: proxy
+exclude_attrs: [ads, telemetry, cn]
+filter_unsafe: true
+difference: [ai, dev, saas, comm-rtc, comm-social, bulk-direct, bulk-proxy, vendor-apple-noncn, academic-open, media-youtube, media-netflix, media-spotify, media-disney, media-appletv, media-hbo, media-primevideo, media-tiktok]

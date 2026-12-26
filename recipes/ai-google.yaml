@@ -1,0 +1,6 @@
+type: domain
+union: [dlc:google-deepmind, custom:ai-google]
+layer: 3
+polarity: proxy
+exclude_attrs: [ads, telemetry]
+allow_overrides: [vendor-google-noncn]

@@ -1,0 +1,3 @@
+suffix:t.me
+suffix:x.com
+suffix:web.telegram.org

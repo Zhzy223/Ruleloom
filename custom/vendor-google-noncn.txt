@@ -1,0 +1,14 @@
+suffix:google.com
+suffix:gmail.com
+full:withgoogle.com
+suffix:google.dev
+full:play.googleapis.com
+full:play-fe.googleapis.com
+full:accounts.googleapis.com
+full:oauth2.googleapis.com
+full:www.googleapis.com
+full:accounts.gstatic.com
+full:play-lh.googleusercontent.com
+full:www.gstatic.com
+full:ssl.gstatic.com
+full:fonts.gstatic.com

@@ -1,0 +1,9 @@
+type: domain
+union: [dlc:zoom, custom:comm-rtc]
+layer: 4
+polarity: neutral
+exclude_attrs: [ads, telemetry]
+filter_unsafe: true
+difference: [comm-social]
+allow_overrides: [vendor-google-noncn, vendor-microsoft-noncn]
+tags: [realtime]

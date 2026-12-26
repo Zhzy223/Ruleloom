@@ -1,0 +1,4 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/.."
+mkdir -p .local/tmp .local/logs .local/cache .local/reports src tests docs

@@ -1,0 +1,14 @@
+full:httpdns.alicdn.com
+full:httpdns.n.netease.com
+full:httpdns.bilivideo.com
+full:httpdns.baidubce.com
+full:httpdns.meituan.com
+full:httpdns.push.oppomobile.com
+full:dig.zjurl.cn
+full:dig.bdurl.net
+full:httpdns.qq.com
+full:resolvers-cn.httpdns.aliyuncs.com
+full:resolvers-hk.httpdns.aliyuncs.com
+full:resolvers-sg.httpdns.aliyuncs.com
+full:resolvers-us.httpdns.aliyuncs.com
+full:resolvers-de.httpdns.aliyuncs.com

@@ -1,0 +1,5 @@
+type: ipcidr
+union: [net:fastly]
+layer: 0
+polarity: direct
+publish: false

@@ -1,0 +1,37 @@
+# Apple software and App Store payloads
+full:swcdn.apple.com
+full:updates.cdn-apple.com
+full:osxapps.itunes.apple.com
+full:iosapps.itunes.apple.com
+full:appldnld.apple.com
+
+# Steam content delivery only
+suffix:trts.baishancdnx.cn
+suffix:dl.steam.clngaa.com
+suffix:dl.steam.ksyna.com
+suffix:st.dl.bscstorage.net
+suffix:st.dl.eccdnx.com
+suffix:st.dl.pinyuncloud.com
+suffix:xz.pphimalayanrt.com
+
+# Tools and Microsoft payloads
+full:download.jetbrains.com.cn
+full:cn.download.nvidia.com
+full:officecdn.microsoft.com
+suffix:dl.delivery.mp.microsoft.com
+full:emdl.ws.microsoft.com
+full:download-cdn.jetbrains.com.cn
+full:vscode.download.prss.microsoft.com
+full:download.visualstudio.microsoft.com
+full:dcn01.ps4.update.playstation.net
+full:dcn01.ps5.update.playstation.net
+full:gs2.ww.prod.dl.playstation.net
+full:gst.prod.dl.playstation.net
+full:sgst.prod.dl.playstation.net
+full:vulcan.dl.playstation.net
+full:alibaba.cdn.steampipe.steamcontent.com
+full:client-update.queniuqe.com
+full:steampowered.com.8686c.com
+full:steamstatic.com.8686c.com
+full:lv.queniujq.cn
+full:gstore.val.manlaxy.com

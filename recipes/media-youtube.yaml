@@ -1,0 +1,8 @@
+type: domain
+union: [dlc:youtube, custom:youtube-cdn, custom:media-youtube]
+layer: 4
+polarity: proxy
+exclude_attrs: [ads, telemetry, cn]
+filter_unsafe: true
+allow_overrides: [vendor-google-noncn, cn, cn-lite]
+difference: [ai, dev, saas, comm-rtc, comm-social, bulk-direct, bulk-proxy, vendor-apple-noncn, academic-open]

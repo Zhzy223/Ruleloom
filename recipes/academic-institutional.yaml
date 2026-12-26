@@ -1,0 +1,7 @@
+type: domain
+union: [custom:academic-institutional]
+layer: 2
+polarity: direct
+difference: [custom:academic-exclude]
+tags: [prefer_ipv4]
+bundle: true

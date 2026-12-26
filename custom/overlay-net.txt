@@ -1,0 +1,7 @@
+suffix:tailscale.com
+suffix:tailscale.io
+suffix:zerotier.com
+suffix:rustdesk.com
+suffix:parsec.app
+suffix:argotunnel.com
+suffix:cfargotunnel.com

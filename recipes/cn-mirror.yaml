@@ -1,0 +1,5 @@
+type: domain
+union: [custom:cn-mirror]
+layer: 2
+polarity: direct
+allow_overrides: [cn, cn-lite]

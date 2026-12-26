@@ -1,0 +1,6 @@
+type: domain
+union: [dlc:tailscale, custom:overlay-net]
+layer: 1
+polarity: direct
+exclude_attrs: [ads, telemetry]
+filter_unsafe: true

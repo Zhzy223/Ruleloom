@@ -1,0 +1,7 @@
+type: domain
+union: [dlc:primevideo, custom:media-primevideo]
+layer: 4
+polarity: proxy
+exclude_attrs: [ads, telemetry, cn]
+filter_unsafe: true
+difference: [ai, dev, saas, comm-rtc, comm-social, bulk-direct, bulk-proxy, vendor-apple-noncn, academic-open]

@@ -1,0 +1,9 @@
+type: domain
+union: [dlc:microsoft, custom:vendor-microsoft-noncn]
+layer: 6
+polarity: proxy
+exclude_attrs: [ads, telemetry, cn]
+filter_unsafe: true
+difference: [custom:ms-shared-exclude, bulk-proxy, dev, ai-coding, connectivity-cn, bulk-direct, comm-rtc, vendor-microsoft-cn]
+allow_overrides: [cn, cn-lite]
+exclude_dlc: [github, github-copilot]

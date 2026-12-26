@@ -1,0 +1,6 @@
+type: ipcidr
+union: [net:zoom, net:zoom6]
+layer: 4
+polarity: neutral
+difference: [lan, reserved, cn-ip, cloudflare-neg, fastly-neg, comm-telegram-ip]
+tags: [realtime]

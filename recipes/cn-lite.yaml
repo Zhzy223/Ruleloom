@@ -1,0 +1,6 @@
+type: domain
+union: [cn-tranco, custom:cn-must-have, cn-mirror, cn-direct-critical]
+layer: 7
+polarity: direct
+intersection: [cn]
+subset_of: cn

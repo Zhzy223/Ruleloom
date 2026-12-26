@@ -1,0 +1,8 @@
+type: domain
+union: [dlc:apple-tvplus, custom:media-appletv]
+layer: 4
+polarity: proxy
+exclude_attrs: [ads, telemetry, cn]
+filter_unsafe: true
+allow_overrides: [vendor-apple-cn, cn, cn-lite]
+difference: [ai, dev, saas, comm-rtc, comm-social, bulk-direct, bulk-proxy, vendor-apple-noncn, academic-open]

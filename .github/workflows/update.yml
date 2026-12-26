@@ -1,0 +1,97 @@
+name: Update rules
+on:
+  schedule:
+    - cron: '30 2 * * *'
+  workflow_dispatch:
+concurrency: ruleset-update
+jobs:
+  build:
+    permissions: { contents: read }
+    timeout-minutes: 30
+    if: github.event_name == 'schedule' || github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          fetch-depth: 0
+      - uses: astral-sh/setup-uv@d0cc045d04ccac9d8b7881df0226f9e82c39688e # v6
+        with:
+          version: "0.14.0"
+      - run: uv sync --locked
+      - run: uv run --locked ruleset-builder fetch-tools
+      - name: Restore shrink baseline
+        run: |
+          if git cat-file -e origin/release:dist/manifest.json 2>/dev/null; then
+            mkdir -p dist
+            git show origin/release:dist/manifest.json > dist/manifest.json
+            cp dist/manifest.json "$RUNNER_TEMP/prev-manifest.json"
+          fi
+      - run: uv run --locked ruleset-builder update
+        env:
+          BGPTOOLS_CONTACT: ${{ vars.BGPTOOLS_CONTACT || format('https://github.com/{0}', github.repository) }}
+      - run: uv run --locked ruleset-builder build --offline
+      - run: uv run --locked ruleset-builder verify --offline
+      - run: uv run --locked pytest -q
+      - run: uv run --locked ruff check src tests
+      - run: uv run --locked ruff format --check src tests
+      - run: uv run --locked ruleset-builder report --previous "$RUNNER_TEMP/prev-manifest.json" --repo "$GITHUB_REPOSITORY" --out release-docs
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: verified-rules
+          if-no-files-found: error
+          path: |
+            dist/
+            release-docs/
+            sources.lock.yaml
+
+  publish:
+    needs: build
+    permissions: { contents: write }
+    timeout-minutes: 10
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          fetch-depth: 0
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: verified-rules
+      - name: Publish lock and artifacts atomically
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add sources.lock.yaml
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh upstream snapshots'
+          fi
+          export GIT_INDEX_FILE="$RUNNER_TEMP/release.index"
+          cp release-docs/{CATALOG,PROBES}.md .
+          files=(dist sources.lock.yaml LICENSES NOTICE.md CATALOG.md PROBES.md)
+          git add -f "${files[@]}"
+          parent=()
+          if git show-ref --verify --quiet refs/remotes/origin/release; then
+            parent=(-p origin/release)
+          fi
+          release=$(git commit-tree "$(git write-tree)" "${parent[@]}" -m "Build $(git rev-parse HEAD)")
+          base="v$(date -u +%Y.%m.%d)"
+          tag="$base"
+          n=1
+          while git show-ref --verify --quiet "refs/tags/$tag"; do
+            tag="$base.$n"
+            n=$((n+1))
+          done
+          echo >> release-docs/release-notes.md
+          echo "[$tag](https://github.com/$GITHUB_REPOSITORY/tree/$tag) · [Build source](https://github.com/$GITHUB_REPOSITORY/tree/$(git rev-parse HEAD))" >> release-docs/release-notes.md
+          tar -czf "$RUNNER_TEMP/dist.tar.gz" "${files[@]}"
+          git push --atomic origin "HEAD:$GITHUB_REF" "$release:refs/heads/release" "$release:refs/tags/$tag" "+$release:refs/tags/latest"
+          assets=("$RUNNER_TEMP/dist.tar.gz" dist/manifest.json dist/SHA256SUMS sources.lock.yaml NOTICE.md LICENSES/*.txt CATALOG.md PROBES.md)
+          opts=(--title "Ruleloom · $tag" --notes-file release-docs/release-notes.md)
+          if gh release view latest >/dev/null 2>&1; then
+            gh release edit latest "${opts[@]}"
+            gh release upload latest "${assets[@]}" --clobber
+          else
+            gh release create latest --verify-tag "${assets[@]}" "${opts[@]}"
+          fi
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash

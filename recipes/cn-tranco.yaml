@@ -1,0 +1,6 @@
+type: domain
+union: [cn]
+layer: 7
+polarity: direct
+intersection: [tranco:top]
+publish: false

@@ -1,0 +1,7 @@
+type: domain
+union: [ai-openai, ai-anthropic, ai-google, ai-xai, ai-coding, ai-other]
+layer: 3
+polarity: proxy
+composite: true
+bundle: true
+allow_overrides: [comm-social, vendor-google-noncn, vendor-microsoft-noncn]

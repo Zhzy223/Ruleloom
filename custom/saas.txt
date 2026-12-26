@@ -1,0 +1,14 @@
+suffix:linear.app
+suffix:obsidian.md
+suffix:1password.com
+suffix:1password.eu
+suffix:1password.ca
+suffix:deepl.com
+suffix:grammarly.com
+suffix:proton.me
+suffix:protonmail.com
+suffix:segment.io
+suffix:addons.mozilla.org
+suffix:support.mozilla.org
+suffix:wiki.mozilla.org
+suffix:bugzilla.mozilla.org

@@ -1,0 +1,5 @@
+type: domain
+union: [custom:cn-direct-critical]
+layer: 2
+polarity: direct
+allow_overrides: [finance-global, cn, cn-lite]

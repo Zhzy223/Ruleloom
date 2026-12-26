@@ -1,0 +1,5 @@
+type: ipcidr
+union: [net:apnic]
+layer: 0
+polarity: direct
+publish: false

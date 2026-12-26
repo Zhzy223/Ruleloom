@@ -1,0 +1,12 @@
+# Overseas inference, dialogue and creative services
+suffix:mistral.ai
+suffix:midjourney.com
+suffix:suno.ai
+suffix:suno.com
+suffix:cohere.com
+suffix:cohere.ai
+suffix:jasper.ai
+suffix:arena.ai
+suffix:duck.ai
+suffix:novelai.net
+suffix:openart.ai

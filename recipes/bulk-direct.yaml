@@ -1,0 +1,6 @@
+type: domain
+union: [custom:bulk-direct]
+layer: 2
+polarity: direct
+tags: [bulk]
+allow_overrides: [gaming, vendor-microsoft-cn, vendor-apple-cn, vendor-microsoft-noncn, cn, cn-lite]

@@ -1,0 +1,4 @@
+# Shared TURN infrastructure and third-party reverse engineering
+suffix:host.livekit.cloud
+suffix:turn.livekit.cloud
+suffix:antspace.dev

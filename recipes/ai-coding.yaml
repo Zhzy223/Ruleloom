@@ -1,0 +1,6 @@
+type: domain
+union: [dlc:cursor, dlc:github-copilot, dlc:windsurf, dlc:jetbrains-ai, custom:ai-coding]
+layer: 3
+polarity: proxy
+exclude_attrs: [ads, telemetry]
+allow_overrides: [vendor-microsoft-noncn]

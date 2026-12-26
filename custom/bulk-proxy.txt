@@ -1,0 +1,49 @@
+# Keep signed Google redirects on the same egress.
+full:dl.google.com
+full:dl-ssl.google.com
+suffix:gvt1.com
+
+# HF LFS and Xet transfers
+full:transfer.xethub-eu.hf.co
+full:us.gcp.cdn.hf.co
+full:us.aws.cdn.hf.co
+full:cdn-lfs.huggingface.co
+full:cdn-lfs-us-1.huggingface.co
+full:cdn-lfs-eu-1.huggingface.co
+full:cdn-lfs.hf.co
+full:cdn-lfs-us-1.hf.co
+full:cdn-lfs-eu-1.hf.co
+full:transfer.xethub.hf.co
+
+# Recheck pinned R2 hosts against vendor allowlists when redirects change.
+full:civitai-delivery-worker-prod.5ac0637cfd0766c97916cefa3764fbdf.r2.cloudflarestorage.com
+full:dd20bb891979d25aebc8bec07b2b3bbc.r2.cloudflarestorage.com
+full:modeldelivery.civitai.com
+
+# GitHub archives, release assets, LFS and container transfers
+full:objects.githubusercontent.com
+full:objects-origin.githubusercontent.com
+full:release-assets.githubusercontent.com
+full:github-releases.githubusercontent.com
+full:codeload.github.com
+full:pkg-containers.githubusercontent.com
+full:media.githubusercontent.com
+
+# Registry indexes, npm, Go proxy and raw GitHub stay in dev.
+# Video streams and publisher PDFs retain their original egress.
+full:cdn01.quay.io
+full:production.cloudfront.docker.com
+full:production.cloudflare.docker.com
+# Check the Docker R2 account against the official allowlist on refresh.
+full:docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com
+full:files.pythonhosted.org
+full:static.crates.io
+
+# Large distribution hosts, including Conda indexes on the same hosts
+full:download.jetbrains.com
+full:download-cdn.jetbrains.com
+full:download.docker.com
+full:repo.anaconda.com
+full:conda.anaconda.org
+suffix:gallerycdn.vsassets.io
+full:static.rust-lang.org

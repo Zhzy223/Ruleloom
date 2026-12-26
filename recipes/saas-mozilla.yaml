@@ -1,0 +1,6 @@
+type: domain
+union: [dlc:mozilla]
+exclude_attrs: [ads, telemetry]
+filter_unsafe: true
+difference: [custom:saas-exclude]
+publish: false

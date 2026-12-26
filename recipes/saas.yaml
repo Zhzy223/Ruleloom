@@ -1,0 +1,8 @@
+type: domain
+union: [dlc:notion, dlc:slack, dlc:figma, dlc:bitwarden, dlc:dropbox, saas-mozilla, custom:saas]
+layer: 4
+polarity: proxy
+exclude_attrs: [ads, telemetry]
+filter_unsafe: true
+difference: [ai, ai-deps, dev, comm-social, comm-rtc, dns-endpoints]
+tags: [critical-auth]

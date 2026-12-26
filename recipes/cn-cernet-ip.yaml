@@ -1,0 +1,6 @@
+type: ipcidr
+union: [operator:cernet, operator:cernet6]
+layer: 8
+polarity: direct
+difference: [lan, reserved, cloudflare-neg, fastly-neg, hkmotw-neg]
+subset_of: cn-ip

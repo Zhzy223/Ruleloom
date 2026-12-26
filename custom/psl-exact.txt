@@ -1,0 +1,11 @@
+# DLC suffixes registered as shared hosting. Keep only the exact service host.
+full:ai.studio
+full:claude.app
+full:chatgpt.site
+full:windsurf.build
+full:claude.site
+full:claudepages.dev
+full:gemini.gstatic.com
+full:openai.com.cdn.cloudflare.net
+full:chatgpt.livekit.cloud
+full:dig.bdurl.net

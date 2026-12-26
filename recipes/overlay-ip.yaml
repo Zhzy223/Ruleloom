@@ -1,0 +1,6 @@
+type: ipcidr
+union: [custom:overlay-ip]
+layer: 1
+polarity: direct
+subset_of: reserved
+tags: [CGNAT, Tailscale]

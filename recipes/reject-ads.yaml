@@ -1,0 +1,7 @@
+type: domain
+union: [block:hagezi_multi, block:anti_ad, dlc:category-ads-all]
+layer: 3
+polarity: reject
+optional: true
+filter_unsafe: true
+difference: [reject-httpdns, reject-telemetry]

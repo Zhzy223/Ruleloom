@@ -1,0 +1,5 @@
+type: domain
+union: [custom:dev]
+layer: 4
+polarity: proxy
+allow_overrides: [vendor-google-noncn, vendor-microsoft-noncn]

@@ -1,0 +1,3 @@
+suffix:googlevideo.com
+suffix:ytimg.com
+suffix:ggpht.com

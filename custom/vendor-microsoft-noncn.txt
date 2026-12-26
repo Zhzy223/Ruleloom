@@ -1,0 +1,10 @@
+suffix:microsoft.com
+suffix:bing.com
+suffix:live.com
+suffix:microsoftonline.com
+suffix:office.com
+suffix:office365.com
+suffix:onedrive.com
+suffix:sharepoint.com
+suffix:msn.com
+suffix:xbox.com

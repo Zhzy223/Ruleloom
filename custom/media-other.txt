@@ -1,0 +1,5 @@
+suffix:vimeo.com
+suffix:soundcloud.com
+suffix:nicovideo.jp
+suffix:abema.tv
+suffix:dazn.com

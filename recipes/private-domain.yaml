@@ -1,0 +1,4 @@
+type: domain
+union: [iana:private-domain]
+layer: 1
+polarity: direct

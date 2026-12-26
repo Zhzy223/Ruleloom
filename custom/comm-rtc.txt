@@ -1,0 +1,6 @@
+full:meet.google.com
+suffix:teams.microsoft.com
+suffix:teams.live.com
+suffix:webex.com
+full:teams.cloud.microsoft
+suffix:lync.com

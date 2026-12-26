@@ -1,0 +1,6 @@
+full:tv.apple.com
+full:hls.itunes.apple.com
+full:hls-amt.itunes.apple.com
+full:uts-api.itunes.apple.com
+full:play-edge.itunes.apple.com
+full:np-edge.itunes.apple.com

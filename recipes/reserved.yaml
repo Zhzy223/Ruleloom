@@ -1,0 +1,6 @@
+type: ipcidr
+union: [iana:reserved]
+layer: 1
+polarity: direct
+optional: true
+tags: [198.18.0.0/15 Fake-IP, 100.64.0.0/10 CGNAT/Tailscale]

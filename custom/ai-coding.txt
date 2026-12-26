@@ -1,0 +1,17 @@
+# First-party assistants and coding gateways
+suffix:opencode.ai
+suffix:openrouter.ai
+suffix:cline.bot
+suffix:devin.ai
+suffix:coderabbit.ai
+suffix:deepwiki.com
+suffix:deepwiki.org
+suffix:copilot.microsoft.com
+suffix:copilot.cloud.microsoft
+suffix:copilot.com
+suffix:kiro.dev
+suffix:v0.dev
+suffix:v0.app
+suffix:bolt.new
+suffix:lovable.dev
+full:lovable.app

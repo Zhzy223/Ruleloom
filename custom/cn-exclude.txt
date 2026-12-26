@@ -1,0 +1,17 @@
+suffix:mask.icloud.com
+suffix:scholar.google.com
+suffix:mask-h2.icloud.com
+suffix:larksuite.com
+suffix:larksuitecdn.com
+suffix:larksuiteimg.com
+suffix:voovmeeting.com
+suffix:voovlive.com
+suffix:voovlive.net
+suffix:voovnow.com
+suffix:cn.sc.com
+suffix:dcn01.ps4.update.playstation.net
+suffix:dcn01.ps5.update.playstation.net
+suffix:gs2.ww.prod.dl.playstation.net
+suffix:gst.prod.dl.playstation.net
+suffix:sgst.prod.dl.playstation.net
+suffix:vulcan.dl.playstation.net

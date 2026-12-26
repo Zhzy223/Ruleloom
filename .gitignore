@@ -1,0 +1,12 @@
+.local/
+.DS_Store
+.env
+.env.*
+!.env.example
+dist/
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+custom/local-campus.txt
+release-docs/

@@ -1,0 +1,5 @@
+type: domain
+union: [custom:connectivity-cn]
+layer: 2
+polarity: direct
+allow_overrides: [vendor-apple-cn, vendor-microsoft-noncn, cn, cn-lite]

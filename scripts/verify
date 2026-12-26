@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/.."
+git diff --check HEAD
+git diff --cached --check
+git status --short

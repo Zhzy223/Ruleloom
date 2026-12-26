@@ -1,0 +1,9 @@
+type: domain
+union: [dlc:google, custom:vendor-google-noncn]
+layer: 6
+polarity: proxy
+exclude_attrs: [ads, telemetry, cn]
+filter_unsafe: true
+difference: [ai-google, bulk-proxy, comm-rtc, dev, dns-endpoints, vendor-google-cn]
+allow_overrides: [cn, cn-lite]
+exclude_dlc: [youtube, google-deepmind, blogspot]

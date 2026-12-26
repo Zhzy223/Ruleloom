@@ -1,0 +1,6 @@
+type: domain
+union: [custom:vendor-apple-cn]
+layer: 5
+polarity: direct
+difference: [connectivity-cn, bulk-direct, proxy-exceptions, vendor-apple-noncn]
+allow_overrides: [cn, cn-lite]

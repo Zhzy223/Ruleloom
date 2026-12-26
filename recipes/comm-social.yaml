@@ -1,0 +1,8 @@
+type: domain
+union: [dlc:telegram, dlc:discord, dlc:twitter, dlc:reddit, dlc:whatsapp, dlc:signal, custom:comm-social]
+layer: 4
+polarity: proxy
+exclude_attrs: [ads, telemetry]
+filter_unsafe: true
+difference: [ai, ai-deps, dev, bulk-direct, bulk-proxy, proxy-exceptions]
+bundle: true

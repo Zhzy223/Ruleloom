@@ -1,0 +1,5 @@
+type: domain
+union: [dlc:anthropic]
+layer: 3
+polarity: proxy
+exclude_attrs: [ads, telemetry]

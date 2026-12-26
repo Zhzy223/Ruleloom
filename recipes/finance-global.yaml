@@ -1,0 +1,9 @@
+type: domain
+union: [dlc:paypal, custom:finance-global]
+layer: 4
+polarity: proxy
+optional: true
+exclude_attrs: [ads, telemetry, cn]
+filter_unsafe: true
+tags: [region-sensitive, finance]
+difference: [custom:finance-exclude, cn-direct-critical, saas, dev]

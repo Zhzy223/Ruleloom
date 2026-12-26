@@ -1,0 +1,7 @@
+type: ipcidr
+union: [hkmotw-neg]
+layer: 8
+polarity: proxy
+optional: true
+tags: [HK, MO, TW, dual-stack]
+difference: [lan, reserved, cn-ip, comm-telegram-ip, comm-rtc-ip, cloudflare-neg, fastly-neg]

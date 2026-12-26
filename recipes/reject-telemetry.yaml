@@ -1,0 +1,7 @@
+type: domain
+union: [dlc:category-telemetry, custom:reject-telemetry]
+layer: 3
+polarity: reject
+optional: true
+filter_unsafe: true
+difference: [reject-httpdns]

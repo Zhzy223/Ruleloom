@@ -1,0 +1,4 @@
+suffix:warnermediacdn.com
+suffix:wbd.com
+full:hbo.com.edgesuite.net
+full:hbo.map.fastly.net

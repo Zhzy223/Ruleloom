@@ -1,0 +1,7 @@
+type: domain
+union: [reject-ads]
+intersection: [tranco:top]
+layer: 3
+polarity: reject
+publish: false
+subset_of: reject-ads

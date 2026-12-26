@@ -1,0 +1,7 @@
+type: domain
+union: [dlc:category-httpdns-cn, custom:reject-httpdns]
+layer: 3
+polarity: reject
+optional: true
+filter_unsafe: true
+allow_overrides: [cn, cn-lite]

@@ -1,0 +1,8 @@
+type: domain
+union: [reject-ads-tranco, dlc:category-ads-all, custom:reject-ads-must-have]
+layer: 3
+polarity: reject
+optional: true
+filter_unsafe: true
+intersection: [reject-ads]
+subset_of: reject-ads

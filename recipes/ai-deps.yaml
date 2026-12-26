@@ -1,0 +1,7 @@
+type: domain
+union: [custom:ai-deps]
+layer: 3
+polarity: proxy
+optional: true
+tags: [全局共享依赖，默认不并入主链]
+allow_overrides: [finance-global]

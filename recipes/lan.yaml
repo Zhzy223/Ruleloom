@@ -1,0 +1,4 @@
+type: ipcidr
+union: [iana:lan]
+layer: 1
+polarity: direct

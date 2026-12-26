@@ -1,0 +1,6 @@
+type: domain
+union: [custom:bulk-proxy]
+layer: 3
+polarity: proxy
+tags: [bulk]
+allow_overrides: [vendor-microsoft-noncn, vendor-google-noncn, dev]

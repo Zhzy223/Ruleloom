@@ -1,0 +1,8 @@
+type: domain
+union: [dlc:tiktok, custom:media-tiktok]
+layer: 4
+polarity: proxy
+exclude_attrs: [ads, telemetry, cn]
+filter_unsafe: true
+difference: [custom:tiktok-exclude]
+allow_overrides: [cn, cn-lite]

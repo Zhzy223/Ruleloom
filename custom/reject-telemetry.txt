@@ -1,0 +1,11 @@
+suffix:browser-intake-datadoghq.com
+suffix:telemetry.mozilla.org
+suffix:bytedapm.com
+suffix:cdn.segment.com
+suffix:browser-intake-datadoghq.eu
+suffix:logs.datadoghq.com
+suffix:metrics.agent.datadoghq.com
+suffix:iam-rum-intake.datadoghq.com
+suffix:webops-gtm.datadoghq.com
+suffix:session-replay-datadoghq.com
+suffix:datadoghq-browser-agent.com

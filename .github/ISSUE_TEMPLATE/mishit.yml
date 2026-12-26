@@ -1,0 +1,18 @@
+name: 误分流或漏分流
+description: 误分流或漏分流，请勿粘贴订阅链接、令牌或个人地址。
+body:
+  - type: textarea
+    attributes:
+      label: 客户端、版本、规则包与日期标签
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: 脱敏域名或公开 IP、命中顺序
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: 实际与预期策略、复现步骤
+    validations:
+      required: true

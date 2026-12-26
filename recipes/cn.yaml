@@ -1,0 +1,5 @@
+type: domain
+union: [dnsmasq:accelerated-domains, dlc:geolocation-cn, custom:cn-must-have, cn-mirror, cn-direct-critical]
+layer: 7
+polarity: direct
+difference: [media-tiktok, reject-httpdns, proxy-exceptions, ai, ai-deps, academic-institutional, academic-open, custom:cn-exclude, vendor-microsoft-noncn]

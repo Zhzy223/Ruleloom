@@ -1,0 +1,9 @@
+suffix:byteglb.com
+suffix:byteoversea.com
+suffix:byteoversea.net
+suffix:ibytedtos.com
+suffix:ibyteimg.com
+full:tiktokcdn-us.com.edgesuite.net
+full:tiktokcdn.com.akamaized.net
+full:tiktokcdn.com.edgesuite.net
+full:tiktokv.com.edgesuite.net

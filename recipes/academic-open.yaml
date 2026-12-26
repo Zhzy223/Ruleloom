@@ -1,0 +1,5 @@
+type: domain
+union: [custom:academic-open]
+layer: 4
+polarity: proxy
+bundle: true

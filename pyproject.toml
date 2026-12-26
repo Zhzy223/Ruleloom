@@ -1,0 +1,25 @@
+[project]
+name = "ruleset-builder"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "idna>=3.10",
+    "pyyaml>=6",
+    "zstandard>=0.26.0",
+]
+
+[project.scripts]
+ruleset-builder = "ruleset_builder.cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "ruff>=0.17.8",
+]
+
+[build-system]
+requires = ["uv_build>=0.10,<0.15"]
+build-backend = "uv_build"
+
+[tool.uv]
+cache-dir = ".local/cache/uv"
