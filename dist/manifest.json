@@ -10285,7 +10285,7 @@
     "attribute": 455,
     "excluded": 3,
     "excluded-dlc": 422,
-    "protected": 10815,
+    "protected": 10817,
     "psl-exact": 12,
     "regexp": 12,
     "reject-priority": 190,
@@ -10641,7 +10641,7 @@
       "source": "custom:reject-must-not-block"
     },
     {
-      "count": 10636,
+      "count": 10638,
       "package": "reject-ads",
       "reason": "protected",
       "source": "functional-packages"
@@ -15024,10 +15024,10 @@
     "cn-lite": {
       "behavior": "domain",
       "bytes": {
-        "mihomo/domain/cn-lite.mrs": 19541,
-        "mihomo/domain/cn-lite.txt": 42923,
-        "shadowrocket/domain/cn-lite.list": 77866,
-        "shadowrocket/domainset/cn-lite.list": 40014
+        "mihomo/domain/cn-lite.mrs": 19598,
+        "mihomo/domain/cn-lite.txt": 42889,
+        "shadowrocket/domain/cn-lite.list": 77808,
+        "shadowrocket/domainset/cn-lite.list": 39982
       },
       "clients": {
         "concord": "mihomo/domain/cn-lite.mrs",
@@ -15038,7 +15038,7 @@
         ]
       },
       "composed_of": [],
-      "count": 2914,
+      "count": 2912,
       "files": [
         "mihomo/domain/cn-lite.txt",
         "shadowrocket/domain/cn-lite.list",
@@ -15048,7 +15048,7 @@
       "format": "mrs",
       "layer": 7,
       "license": "LicenseRef-MITNC-1.1 AND LicenseRef-Tranco AND MIT AND WTFPL",
-      "mrs_count": 2914,
+      "mrs_count": 2912,
       "optional": false,
       "polarity": "direct",
       "recommended": "shadowrocket/domain/cn-lite.list",
@@ -15963,11 +15963,11 @@
     "reject-ads": {
       "behavior": "domain",
       "bytes": {
-        "mihomo/domain/reject-ads.mrs": 1964623,
-        "mihomo/domain/reject-ads.txt": 4726567,
-        "shadowrocket/domainset/reject-ads-2.list": 2050890,
-        "shadowrocket/domainset/reject-ads-3.list": 455898,
-        "shadowrocket/domainset/reject-ads.list": 1996270
+        "mihomo/domain/reject-ads.mrs": 1942594,
+        "mihomo/domain/reject-ads.txt": 4661435,
+        "shadowrocket/domainset/reject-ads-2.list": 2055592,
+        "shadowrocket/domainset/reject-ads-3.list": 391405,
+        "shadowrocket/domainset/reject-ads.list": 1994012
       },
       "clients": {
         "concord": "mihomo/domain/reject-ads.mrs",
@@ -15979,7 +15979,7 @@
         ]
       },
       "composed_of": [],
-      "count": 223509,
+      "count": 220426,
       "domainset_parts": [
         "shadowrocket/domainset/reject-ads.list",
         "shadowrocket/domainset/reject-ads-2.list",
@@ -15996,7 +15996,7 @@
       "layer": 3,
       "license": "GPL-3.0-only",
       "mobile_alternative": "reject-ads-lite",
-      "mrs_count": 223509,
+      "mrs_count": 220426,
       "optional": true,
       "polarity": "reject",
       "recommended": "shadowrocket/domainset/reject-ads.list",
@@ -16012,10 +16012,10 @@
     "reject-ads-lite": {
       "behavior": "domain",
       "bytes": {
-        "mihomo/domain/reject-ads-lite.mrs": 30115,
-        "mihomo/domain/reject-ads-lite.txt": 60251,
-        "shadowrocket/domain/reject-ads-lite.list": 105089,
-        "shadowrocket/domainset/reject-ads-lite.list": 56567
+        "mihomo/domain/reject-ads-lite.mrs": 30037,
+        "mihomo/domain/reject-ads-lite.txt": 60134,
+        "shadowrocket/domain/reject-ads-lite.list": 104864,
+        "shadowrocket/domainset/reject-ads-lite.list": 56459
       },
       "clients": {
         "concord": "mihomo/domain/reject-ads-lite.mrs",
@@ -16026,7 +16026,7 @@
         ]
       },
       "composed_of": [],
-      "count": 3774,
+      "count": 3765,
       "files": [
         "mihomo/domain/reject-ads-lite.txt",
         "shadowrocket/domain/reject-ads-lite.list",
@@ -16036,7 +16036,7 @@
       "format": "mrs",
       "layer": 3,
       "license": "GPL-3.0-only",
-      "mrs_count": 3774,
+      "mrs_count": 3765,
       "optional": true,
       "polarity": "reject",
       "recommended": "shadowrocket/domain/reject-ads-lite.list",
@@ -16394,11 +16394,11 @@
       "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/87ecaab199af369ead068829dae9f2e950e86365/anti-ad-domains.txt"
     },
     "apnic": {
-      "sha256": "313258e3bf14f854685e96632bf3f839dbfb26ac0e96ffe14fc2fb34ec6aae4c",
-      "url": "https://ftp.apnic.net/stats/apnic/2026/delegated-apnic-20261225.gz"
+      "sha256": "547733d58ae0e4bd0d650664e1632a9d6db85aaa90a4173d4b228edcc832efcc",
+      "url": "https://ftp.apnic.net/stats/apnic/2026/delegated-apnic-20261226.gz"
     },
     "bgptools": {
-      "sha256": "6a03f85fc28dfe59f9f32f97a8be451ea75737aab49ebd3d29afd0c9b3b3a433",
+      "sha256": "469c0304332768f6b4177cbf4fab07dcb2f4f042cc1a09bb14f79c617278d717",
       "url": "https://bgp.tools/table.txt"
     },
     "cf4": {
@@ -16422,8 +16422,8 @@
       "url": "https://api.fastly.com/public-ip-list"
     },
     "hagezi_multi": {
-      "sha256": "b86c1836c46ef8f6e34783b25b77e1861e25c16a0102ec712bdc9a82843bbe8a",
-      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/d4e5583a4777858b70f09827c6739f07d54adb5b/wildcard/multi-onlydomains.txt"
+      "sha256": "9fd91b655144535c9dcd5569ff2b3583950f12f56b590a9a80fd077b60664b15",
+      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/02af329c15494abf313b6798c9a870bc05009e3b/wildcard/multi-onlydomains.txt"
     },
     "operator": {
       "sha256": "d21b8467c2d06a0de52d91646f7cdf943dfaef3ee5211219d595a900eb4de2c0",
@@ -16442,8 +16442,8 @@
       "url": "https://core.telegram.org/resources/cidr.txt"
     },
     "tranco": {
-      "sha256": "9d7a549ce68a4a437ff522a05c938b1e8013762f87f5ca30fc1f9a8628ca93ab",
-      "url": "https://tranco-list.eu/download/ZZ79G/1000000"
+      "sha256": "49e64da4cc20c6e6fd1948a5ea55e4689e3cfa80fce937e98121e00d71945013",
+      "url": "https://tranco-list.eu/download/49PKX/1000000"
     },
     "v4": {
       "sha256": "eb6a86019369dfaa928ce6122a9ffa64a60478654ea3122efd146892695d955b",

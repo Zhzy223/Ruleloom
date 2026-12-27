@@ -460,7 +460,6 @@ agency-adv.ozon.ru
 +.agl006.host
 +.agl007.site
 +.agl008.shop
-+.agl010.pro
 +.agl011.art
 +.agma-analytics.de
 +.agrvt.com
@@ -868,7 +867,6 @@ bs.mail.ru
 +.byroundprince.com
 +.bytebrew.io
 +.bytes.media
-+.byzixibyvusagi.com
 +.c212.net
 +.c3tag.com
 +.c81358859121583b7adf2ace89cb39f44.com
@@ -917,7 +915,6 @@ bs.mail.ru
 +.cdnfimgs.com
 +.cdnrtbsape.ru
 +.cdnsynd.com
-+.cdntrf.com
 +.cdnwidget.com
 +.cdp.cloud.unity3d.com
 +.cedexis.com
@@ -995,6 +992,7 @@ clck.yango.com
 click.rustore.ru
 +.clickadu.io
 +.clickadu.net
++.clickadu.tech
 +.clickagy.com
 +.clickcease.com
 +.clickfuse.com
@@ -1054,7 +1052,6 @@ click.rustore.ru
 +.consentmanager.net
 +.consequentlys.com
 +.contaboserver.net
-+.contactmonkey.com
 +.contanuity.com
 +.content-settings.com
 +.content-square.net
@@ -1120,6 +1117,7 @@ click.rustore.ru
 +.ctv.house
 +.cuculireactor.qpon
 +.cuebiq.com
++.cumception.com
 +.curalate.com
 +.curator.io
 +.customer.io
@@ -1426,7 +1424,6 @@ click.rustore.ru
 +.firstpromoter.com
 +.fishboardcrew.com
 +.fivecdm.com
-+.fixedfold.com
 +.fksnk.com
 +.flagcounter.com
 +.flairadscpc.com
@@ -1450,7 +1447,6 @@ click.rustore.ru
 +.fnyfeds.com
 +.foggymorningmist.com
 +.footerfont.com
-+.forroundprince.com
 +.forscprts.com
 +.forseasky.com
 +.forter.com
@@ -1689,6 +1685,7 @@ google-analytics-suite.ozon.ru
 +.heukmsactivator.com
 +.hexagon-analytics.com
 +.hhkld.com
++.high-on-ads.com
 +.highperformanceformat.com
 +.hightouch-events.com
 +.hiibel.com
@@ -1696,7 +1693,6 @@ google-analytics-suite.ozon.ru
 +.hillscodger.qpon
 +.histats.com
 +.hitwebcounter.com
-+.hlserve.com
 +.hockeystack.com
 +.holahupa.com
 +.holid.io
@@ -1764,7 +1760,6 @@ google-analytics-suite.ozon.ru
 +.im-apps.net
 +.imedia.cz
 +.imganalytics.com
-+.imgfeedbuzz.com
 +.imghst-de.com
 +.imgkcdn.com
 +.imglnkc.com
@@ -1812,7 +1807,6 @@ informer.yandex.ru
 +.inmobicdn.net
 +.inner-active.mobi
 +.innity.com
-+.innocraft.cloud
 +.innovid.com
 +.insiad.com
 +.inside-graph.com
@@ -1967,7 +1961,6 @@ informer.yandex.ru
 +.leadfamly.com
 +.leadfeeder.com
 +.leadforensics.com
-+.leadhit.io
 +.leadid.com
 +.leadinfo.net
 +.leadsrx.com
@@ -2284,7 +2277,6 @@ marketing-info.wildberries.ru
 +.netinsight.co.kr
 +.netmera-web.com
 +.netmera.com
-+.netmng.com
 +.network-n.com
 new-adv.ozon.ru
 +.new-programmatic.com
@@ -2443,6 +2435,7 @@ openai.qualtrics.com
 +.outbrainimg.com
 +.outbyte.com
 +.outcomes.net
++.overplantovervaluetwine.com
 +.owneriq.net
 +.ozlinedsp.com
 +.p-n.io
@@ -2660,7 +2653,6 @@ prodvizhenie-adv.ozon.ru
 +.pushwoosh.com
 +.pushy.ai
 +.pvd.to
-+.pvdpix.com
 +.pxaction.com
 +.pxf.io
 +.pxltag.com
@@ -2668,6 +2660,7 @@ prodvizhenie-adv.ozon.ru
 +.qbk1.com
 +.qchannel01.cn
 +.qflm.net
++.qhigh.com
 +.qip.ru
 +.qksrv.net
 +.qntm.pro
@@ -2829,7 +2822,6 @@ report.ap.yandex-net.ru
 rs.mail.ru
 +.rtactivate.com
 +.rtb-stack.com
-+.rtb123.com
 +.rtbanalytics.com
 +.rtbbhub.com
 +.rtbbidedge.com
@@ -2902,6 +2894,7 @@ rs.mail.ru
 +.scashwl.com
 +.scoop.it
 +.scorecardresearch.com
++.scores24.live
 +.screencore.io
 +.script.ac
 +.scriptwrapper.com
@@ -3146,7 +3139,6 @@ stacks.vk-portal.net
 +.stroeerdigitalmedia.de
 +.studiostack.com
 +.stuins.com
-+.subduepaler.cyou
 +.sufae.com
 +.sumome.com
 +.sundaysky.com
@@ -3175,7 +3167,6 @@ stacks.vk-portal.net
 +.svtrd.com
 +.swaven.com
 +.sweetbeat.net
-+.swoop.com
 +.swrve.com
 +.sync-transcend-cdn.com
 +.syncbm.com
@@ -3277,7 +3268,6 @@ target.vk.com
 +.tlauncher.ru
 +.tldw.me
 +.tm-banners.gamingadult.com
-+.tmadsrv.com
 +.tmmp.io
 +.tncid.app
 +.tnkfactory.com
@@ -3302,6 +3292,7 @@ top-staging.mail.ru
 +.topsy.com
 +.totaladblock.com
 +.totaldrive.com
++.toythieves.com
 +.tp.media
 +.tpbid.com
 +.tpcserve.com
@@ -3636,7 +3627,6 @@ whiteline.mail.ru
 +.widgetbe.com
 +.wifelovers.com
 +.wifly.net
-+.wikifx.com
 +.wildtangent.com
 +.wingsmob.com
 +.wipe.de
@@ -3752,6 +3742,7 @@ xray.mail.ru
 +.zerads.com
 +.zergnet.com
 +.zerocha.jp
++.zerodayromance.com
 +.zetaglobal.com
 +.zeustechnology.com
 +.zhangyuyidong.cn

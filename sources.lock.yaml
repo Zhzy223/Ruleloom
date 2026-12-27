@@ -9,7 +9,7 @@ sources:
     url: https://bgp.tools/table.txt
     user_agent: 'ruleset-builder/1.0 (contact: {BGPTOOLS_CONTACT})'
     min_interval_sec: 1800
-    sha256: 6a03f85fc28dfe59f9f32f97a8be451ea75737aab49ebd3d29afd0c9b3b3a433
+    sha256: 469c0304332768f6b4177cbf4fab07dcb2f4f042cc1a09bb14f79c617278d717
   zoom6:
     url: https://assets.zoom.us/docs/ipranges/ZoomMeetings-IPv6.txt
     sha256: c262a1a2c13eec27294f44f9e2b7f2c0ae1c76cb1ffb856cec241d2e28103b98
@@ -21,9 +21,9 @@ sources:
     sha256: 2aac4c5fff85d6f91a3b9de14205c1e18e70f2dcf57761a2f4feaf0d7b6c81d7
   apnic:
     latest: https://ftp.apnic.net/stats/apnic/
-    snapshot: '20261225'
+    snapshot: '20261226'
     url: https://ftp.apnic.net/stats/apnic/{year}/delegated-apnic-{snapshot}.gz
-    sha256: 313258e3bf14f854685e96632bf3f839dbfb26ac0e96ffe14fc2fb34ec6aae4c
+    sha256: 547733d58ae0e4bd0d650664e1632a9d6db85aaa90a4173d4b228edcc832efcc
   fastly:
     url: https://api.fastly.com/public-ip-list
     sha256: b5e8800ff76c2a8fdcedb7d9b27f23b6cb3158034b157540e594651d42b60bc6
@@ -35,9 +35,9 @@ sources:
     sha256: f02c6d83bc01ab0ae8577160e036d700c7455359bce054df884e5d7d9e4e9e7b
   tranco:
     latest: https://tranco-list.eu/top-1m-id
-    snapshot: ZZ79G
+    snapshot: 49PKX
     url: https://tranco-list.eu/download/{snapshot}/1000000
-    sha256: 9d7a549ce68a4a437ff522a05c938b1e8013762f87f5ca30fc1f9a8628ca93ab
+    sha256: 49e64da4cc20c6e6fd1948a5ea55e4689e3cfa80fce937e98121e00d71945013
   dnsmasq:
     repo: https://github.com/felixonmars/dnsmasq-china-list
     ref: HEAD
@@ -80,9 +80,9 @@ sources:
   hagezi_multi:
     repo: https://github.com/hagezi/dns-blocklists
     ref: HEAD
-    snapshot: d4e5583a4777858b70f09827c6739f07d54adb5b
+    snapshot: 02af329c15494abf313b6798c9a870bc05009e3b
     url: https://raw.githubusercontent.com/hagezi/dns-blocklists/{snapshot}/wildcard/multi-onlydomains.txt
-    sha256: b86c1836c46ef8f6e34783b25b77e1861e25c16a0102ec712bdc9a82843bbe8a
+    sha256: 9fd91b655144535c9dcd5569ff2b3583950f12f56b590a9a80fd077b60664b15
   anti_ad:
     repo: https://github.com/privacy-protection-tools/anti-AD
     ref: HEAD

@@ -1,4 +1,4 @@
-d18df0cbe9cff03c7722245a431fa750cbfceb9cb694ada8be95b158a99e9297  ./manifest.json
+73bc5b06dcf036d5789932038c41babc2dc84fc5ae7641d21c1899548bfda556  ./manifest.json
 2ecb1ef8b9c1fb0b9e1e8f00ac8086ccd1c5c83945dfc8d7c244b031c878b45c  ./mihomo/domain/academic-institutional.mrs
 8dc4c7e6cdcba3421539d951e1999ecebc19cc31dabd046c67a229241e56e95d  ./mihomo/domain/academic-institutional.txt
 7ccb6ffbfc717e4c3f01424600bce9254fe6b86c2b00fb713a97223534f02203  ./mihomo/domain/academic-open.mrs
@@ -25,8 +25,8 @@ e9c7eb7d333a7036018c3ce4b7ed81da5170ac7d965e579c4f2c6d5b5ec9f1d7  ./mihomo/domai
 73f62d53bc4ef2649135224226628b61ab91198f48dd0f8efb4ef26584910bfb  ./mihomo/domain/bulk-proxy.txt
 1f1e6dd4416815ae576983a1bd7b4aa21764367b42c6e89eac14ebd94d87ef15  ./mihomo/domain/cn-direct-critical.mrs
 9da8177fe527304f061de3c3174e05d2ba4626af7ce59773347d35fd4ecf3a26  ./mihomo/domain/cn-direct-critical.txt
-41be2954dfaf5a9a4d50413c2c0ee5129b0c3f993ae291cf8d61bf3c3bf655c8  ./mihomo/domain/cn-lite.mrs
-93d4043a743a263bcabeb8f376123a595e3e60e1cfc32872c4569462a73e2d0c  ./mihomo/domain/cn-lite.txt
+88c86fd7ea126ef42cb4362c16f8df3078060f0778425107d65660a435aae349  ./mihomo/domain/cn-lite.mrs
+0e46419eaa7dfa343894b9e1ae7cfe8a262c320db571ed7036ad345d3b93df23  ./mihomo/domain/cn-lite.txt
 61526c10ddaef59bf90b528ffc4edb993dd7a5f2ece8f9e5de51bbc460a368aa  ./mihomo/domain/cn-mirror.mrs
 7f0d45056c6870818bea4a77c697cac2ca5e24d68b9cd28ab769e48d03011d57  ./mihomo/domain/cn-mirror.txt
 28cd2803275d90f83296db90fb34573fe87f1ea7e4bbf4fdcfec811b75c45ae3  ./mihomo/domain/cn.mrs
@@ -71,10 +71,10 @@ ec8799e298f3ad7f51633b4b55722f36bf1c6a43bab39b0fb1ff4c177bdad337  ./mihomo/domai
 2fd04ca7bd4cbfefd226472506f4b57aea11a2148e900f2c76dad0b34551158f  ./mihomo/domain/private-domain.txt
 1d21a8e47736b6deea37e1c22bc3af22e9a0121feb40297779eaa766d770c4ed  ./mihomo/domain/proxy-exceptions.mrs
 2f5b5038d86ee9ac09c64d9c3513995f4841a19a32937dc2eeac41bdd8881645  ./mihomo/domain/proxy-exceptions.txt
-0dc64c1c8dfedc30928ffe375648dd93e7dff7595e52d3df88ad9af7f291098d  ./mihomo/domain/reject-ads-lite.mrs
-f7e2587576f87250b4c286ab82a77cc8676c2ae5c81c6b2ace066fce58f2248d  ./mihomo/domain/reject-ads-lite.txt
-e96a26b22273fe625c3ae992610d79c57a10f9679bec9e37636d7e612ffbfa28  ./mihomo/domain/reject-ads.mrs
-0ff9ee138737f93a190171ef6980d3c824add924cc80fbc8144597ca30496fe2  ./mihomo/domain/reject-ads.txt
+5fc8d9e08292c7f8b878e15ca9f69ae2d583b6dafbe62bc8c8a23ffcbdba4920  ./mihomo/domain/reject-ads-lite.mrs
+fa7d0606b06f10d53bdda38a8fc0d0192e80b6cdd6937780f50c8217777bfd81  ./mihomo/domain/reject-ads-lite.txt
+ab6a65aedf343fc435e9cbf2ff1cf1b7457acc8027eeea3086033171d1ed318b  ./mihomo/domain/reject-ads.mrs
+d794a2f761b6768dae70766e5f35d42aa4e3ecd00c79a54423453d4f5ad16ba7  ./mihomo/domain/reject-ads.txt
 f5d600bb0dea3316cac1b10d2505b1e817d41e9df566bf4941a67bbf47c3dd10  ./mihomo/domain/reject-httpdns.mrs
 30c5b9a21310b68f6c9a9b619fa833a01a2767a842f150647436234a2e739178  ./mihomo/domain/reject-httpdns.txt
 b45290b76b1b526e66f3a2026a87f6e23ab885570fc24ea09a9a6ccc8052efca  ./mihomo/domain/reject-telemetry.mrs
@@ -127,7 +127,7 @@ e34ce7ee22061889d74537d515c0ba2fefae0ebb059190444bf8d0200ec55126  ./shadowrocket
 563afea3b77a9d93f5b10303ebc6c777826108c31085970aea2bb6658d0f1d73  ./shadowrocket/domain/bulk-direct.list
 c3e5475fa2f9175dd2ec0104e8b7a0d7f9c9efa7018b5b387a699fedf430b425  ./shadowrocket/domain/bulk-proxy.list
 cebd721472cc2ee3ecd978695a52cdf349e392872604a33284e7db5a89b8da9b  ./shadowrocket/domain/cn-direct-critical.list
-f9cf994f3b8c95c33f45d54215e7b20c539e6be30236a4e3c9a363b43b66c6dc  ./shadowrocket/domain/cn-lite.list
+1c4f82e4e8ba01abcfe3271d302197de942c04324f42094a15f61a6228546a88  ./shadowrocket/domain/cn-lite.list
 44bfcc048643f75edf4b4929eee8e060382fb9f2c7b775c73b6297b452f873f3  ./shadowrocket/domain/cn-mirror.list
 767c891f1769903bcc90e03a317e028345cfa54a11978ac97dc0506fcb082163  ./shadowrocket/domain/comm-rtc.list
 4e1d4f0690cb00d76944ec140fb95ab2158ab85f8b2cf7b8b62e90b13205dd31  ./shadowrocket/domain/comm-social.list
@@ -149,7 +149,7 @@ b7dc173bfc5a1c0fb307cd8e202ab75ec9a632bba71f699cbf023301f9e374f3  ./shadowrocket
 f8119f2e8a69ee81e5a07dd1b4f3c71634e30c5eb35adc25eae87a49fa9fd80a  ./shadowrocket/domain/overlay-net.list
 95dac541bb53b24c3ce674a9a3ad03a0a04eae0b42ce947e5665e186cc4ec475  ./shadowrocket/domain/private-domain.list
 f66bd4aa88498db568749decb6801269be4a6e7503bd9c80a53eb3efbe8678e5  ./shadowrocket/domain/proxy-exceptions.list
-412b6e4ffbc44e5eb51f280b3377da38d745b926912e7489810622d225f4ee19  ./shadowrocket/domain/reject-ads-lite.list
+fa18c07f1f0b74ae011cface5a0c1ab401df04f744eb69f5bee5067f6d067ac2  ./shadowrocket/domain/reject-ads-lite.list
 a2b84060a4ecb5ffe5e9ef8bc7c6c3b4a37e0087cd7ac3a205acf2a629e60663  ./shadowrocket/domain/reject-httpdns.list
 8519d3dd0f72453ab65665bf8133dfb000a3558438ca484fd4393488906407ec  ./shadowrocket/domain/reject-telemetry.list
 c5903b27b32e3caa490b3595a2acfca704b9277884f3eca5468f951c7124de0f  ./shadowrocket/domain/saas.list
@@ -173,7 +173,7 @@ b6ff2caf7c037ca1b6053ea04d3da1751474ea5fac145368fc9caa31a203b17e  ./shadowrocket
 2e8bce6033851e553b007c0c3bbcf61910a99a0ef79b07c3a80564dc60978126  ./shadowrocket/domainset/bulk-proxy.list
 2b869a922836dd6ebf2306534e6bbaf6eff39f950194e91b14806f9a87719f6b  ./shadowrocket/domainset/cn-2.list
 35f14c021eb54aa224fc84419aee2a103824f0e02c1136b95e98efdfa86734fb  ./shadowrocket/domainset/cn-direct-critical.list
-09eeacd4641942deb3a4b3a318aea93d16adee15c2de3685a2b439b686c73683  ./shadowrocket/domainset/cn-lite.list
+da195c2677ed7591ec9edd0afa00bfbe9c7fbda1e541dc3c5c6c1c235448082b  ./shadowrocket/domainset/cn-lite.list
 188ac06a77da6b137b28cf241841db0317ef0a53ca73b3aaacc46d8ca3cd80ad  ./shadowrocket/domainset/cn-mirror.list
 efb03e0a1d7b31a29fc5701db49c2e23eb6ace283e1620eb0047c5361de0818a  ./shadowrocket/domainset/cn.list
 226050ecb71553c8fb7506afcb2ef543e057c57c51c2047be6b42c416204107f  ./shadowrocket/domainset/comm-rtc.list
@@ -196,10 +196,10 @@ f95f842ff2beda91987c5fb9625475a6e2534c39f213b3d66532550f5d3b15f1  ./shadowrocket
 f56bd5622d14a6c622e5a9a5caec429ec77ae8aff24ebbc5669f330202ded613  ./shadowrocket/domainset/overlay-net.list
 98764794761fe1d5a4e84aec2253783ca3fb7f0a67e858428c1d922ebbb98844  ./shadowrocket/domainset/private-domain.list
 b7fb6674cc89e43af61b4cbc09ac5c9d2ae80cac6ebfce27b3ad41d01d590b86  ./shadowrocket/domainset/proxy-exceptions.list
-bbfa6c90ef6330792806425dd98e7be77ba135ac983e1ba7ce5e0a84e0288637  ./shadowrocket/domainset/reject-ads-2.list
-baf3bb2f7f1e4ee4695877450fa4375dcf7f9661c01b63028ed6a0f957f658c0  ./shadowrocket/domainset/reject-ads-3.list
-a022d6b7cec1474cc20a2f45eea5c2197a2d2d59a8b89c5e44262c99162b268c  ./shadowrocket/domainset/reject-ads-lite.list
-21149bc52aa3166b1735b1ba9fd7162951decb0507ea2246ab9e15458a442b37  ./shadowrocket/domainset/reject-ads.list
+8cae2d383fec4bff3a135e494daf361877e4a1a3d6f1034d2011527b240eaf86  ./shadowrocket/domainset/reject-ads-2.list
+3cbe27b814be1c622c6c771828df9104507f61739c5fd17fa3abcec74764ba8b  ./shadowrocket/domainset/reject-ads-3.list
+ab8906597a60e4a445ba643032362faba79ec8e018fc65daf08098e6528b7b7c  ./shadowrocket/domainset/reject-ads-lite.list
+1f5f1aa99d0e9c10167ef51d40ee9a1d9b0885f37a58fbbe3753ea8011e73862  ./shadowrocket/domainset/reject-ads.list
 f2011218e815f0849ff533a859e8ae4c0cb4aa634a4428b1243ed0920138fb6b  ./shadowrocket/domainset/reject-httpdns.list
 373c141ab260a82b0068e165fbbbe73339a168a46c3f32cb1de7076a3c35b4b3  ./shadowrocket/domainset/reject-telemetry.list
 f64c2b78df2c3855b8b1a48cc137c258ca791a899ec5687b42a2ebf53934f46a  ./shadowrocket/domainset/saas.list
