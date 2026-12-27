@@ -23,6 +23,7 @@ from .sources.update import update
 from .verify import check_parts, parse_shadowrocket, probes, roundtrip
 
 DIST = Path("dist")
+ALLOWANCES = Path("shrink-allowances.yaml")
 
 
 BASELINE = Path(".local/cache/previous-manifest.json")
@@ -45,11 +46,39 @@ def verify_checksums(root, expected):
         raise ValueError(f"Incomplete SHA256SUMS: {expected ^ seen}")
 
 
-def check_shrink(previous, current):
+def load_allowances(path=ALLOWANCES):
+    if not path.exists():
+        return {}
+    data = yaml.safe_load(path.read_text()) or {}
+    if not isinstance(data, dict):
+        raise TypeError(path)
+    for name, item in data.items():
+        if (
+            not isinstance(name, str)
+            or not isinstance(item, dict)
+            or type(item.get("from")) is not int
+            or type(item.get("to")) is not int
+            or item["from"] < item["to"]
+        ):
+            raise ValueError(f"Invalid shrink allowance: {name}")
+    return data
+
+
+def check_shrink(previous, current, allowances=None):
+    allowances = allowances or {}
     for name, pkg in previous["packages"].items():
         if name not in current["packages"]:
             raise ValueError(f"Removed package: {name}")
-        if current["packages"][name]["count"] * 10 < pkg["count"] * 9:
+        current_count = current["packages"][name]["count"]
+        previous_count = pkg["count"]
+        if current_count * 10 < previous_count * 9:
+            allowed = allowances.get(name)
+            if (
+                isinstance(allowed, dict)
+                and allowed.get("from") == previous_count
+                and current_count >= allowed["to"]
+            ):
+                continue
             raise ValueError(f"{name} shrank >10%, review before --skip-shrink-check")
 
 
@@ -178,7 +207,7 @@ def run(root, paths, build, skip=False, sources=SOURCES):
         raise ValueError(f"Unexpected inventory: {actual ^ expected}")
     baseline = DIST / "manifest.json" if build else BASELINE
     if baseline.exists() and not skip:
-        check_shrink(json.loads(baseline.read_text()), manifest)
+        check_shrink(json.loads(baseline.read_text()), manifest, load_allowances())
     data = (json.dumps(manifest, indent=2, sort_keys=True) + "\n").encode()
     path = root / "manifest.json"
     if build:

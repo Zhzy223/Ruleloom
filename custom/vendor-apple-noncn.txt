@@ -4,4 +4,3 @@ suffix:news-edge.apple.com
 suffix:news-events.apple.com
 suffix:books.apple.com
 suffix:testflight.apple.com
-suffix:apple-cloudkit.com

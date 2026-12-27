@@ -1,0 +1,4 @@
+# Mainland China iCloud. Not part of vendor-apple-cn.
+suffix:icloud.com.cn
+suffix:icloud-content.com.cn
+full:gs-loc-cn.apple.com

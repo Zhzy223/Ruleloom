@@ -7,7 +7,7 @@ Route sign-ins, downloads and streams separately. Keep your existing client conf
 [![Latest Release](https://img.shields.io/badge/Release-latest-586574)](https://github.com/Zhzy223/Ruleloom/releases/tag/latest)
 [![MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-586574)](LICENSE)
 
-[中文](README.md) · English　|　55 rulesets · Mihomo / Concord `.mrs` · Shadowrocket `.list` · Pinned snapshots · Daily verified builds
+[中文](README.md) · English　|　58 rulesets · Mihomo / Concord `.mrs` · Shadowrocket `.list` · Pinned snapshots · Daily verified builds
 
 [Catalog](https://github.com/Zhzy223/Ruleloom/blob/release/CATALOG.md) · [Routing probes](https://github.com/Zhzy223/Ruleloom/blob/release/PROBES.md) · [Manifest](https://raw.githubusercontent.com/Zhzy223/Ruleloom/release/dist/manifest.json) · [jsDelivr](https://cdn.jsdelivr.net/gh/Zhzy223/Ruleloom@release/dist/) · [dist.tar.gz](https://github.com/Zhzy223/Ruleloom/releases/download/latest/dist.tar.gz)
 
@@ -58,6 +58,7 @@ FINAL,PROXY
 | Campus + AI | Add `academic-institutional` to L2 for direct access only on institutional IP ranges. Disable it at home or off campus. Optionally proxy `academic-open` at L4. |
 | Streaming by region | Before `cn`, assign separate regional exits to `media-hbo`, `media-tiktok` and `media-netflix`. `geo-hkmotw` classifies IPs in Hong Kong, Macao and Taiwan. It cannot unlock content. |
 | Shadowrocket · iOS · 5 | `lan` → `private-domain` → `reject-ads-lite` → `ai` → `cn-lite` |
+| International iCloud / Apple Intelligence | After this upgrade, load `ai-apple`, `vendor-icloud` (proxy) and `vendor-icloud-cn` (direct) before `cn`. Updating only `vendor-apple-cn` leaves `icloud.com`, `icloud.com.cn` and CloudKit without a domain rule, so they follow the final policy. |
 
 ## What the checks protect
 
@@ -65,16 +66,16 @@ FINAL,PROXY
 |---|---|
 | Monolithic lists | Service-specific sets subtract conflicts. Layer order resolves intentional parent-domain overlaps. |
 | Large downloads | Separate download hosts observed after HTTP 302 redirects. `bulk-proxy` matches `release-assets.githubusercontent.com` and excludes `github.com`. |
-| Upstream drift | `sources.lock.yaml` pins snapshots. A drop over 10% in any package blocks publication. Daily checks cover MRS round trips and `SHA256SUMS`. |
+| Upstream drift | `sources.lock.yaml` pins snapshots. A drop over 10% in any package blocks publication. Reviewed splits are listed in `shrink-allowances.yaml` and apply only to the recorded previous count. Daily checks cover MRS round trips and `SHA256SUMS`. |
 | Overblocking | Negative probes protect functional endpoints. See [PROBES.md](https://github.com/Zhzy223/Ruleloom/blob/release/PROBES.md) |
 
 <details>
-<summary>All 55 rulesets in eight layers</summary>
+<summary>All 58 rulesets in eight layers</summary>
 
 - L1 `dns-endpoints`, `lan`, `overlay-ip`, `overlay-net`, `private-domain`, `reserved`
 - L2 `academic-institutional`, `bulk-direct`, `cn-direct-critical`, `cn-mirror`, `connectivity-cn`
-- L3 `ai-anthropic`, `ai-coding`, `ai-deps`, `ai-google`, `ai-openai`, `ai-other`, `ai-xai`, `bulk-proxy`, `proxy-exceptions`, `reject-ads`, `reject-ads-lite`, `reject-httpdns`, `reject-telemetry`, `ai`
-- L4 `academic-open`, `comm-rtc`, `comm-rtc-ip`, `comm-social`, `comm-telegram-ip`, `dev`, `finance-global`, `gaming`, `media-appletv`, `media-disney`, `media-hbo`, `media-netflix`, `media-other`, `media-primevideo`, `media-spotify`, `media-tiktok`, `media-youtube`, `saas`, `vendor-apple-noncn`, `media`
+- L3 `ai-anthropic`, `ai-apple`, `ai-coding`, `ai-deps`, `ai-google`, `ai-openai`, `ai-other`, `ai-xai`, `bulk-proxy`, `proxy-exceptions`, `reject-ads`, `reject-ads-lite`, `reject-httpdns`, `reject-telemetry`, `ai`
+- L4 `academic-open`, `comm-rtc`, `comm-rtc-ip`, `comm-social`, `comm-telegram-ip`, `dev`, `finance-global`, `gaming`, `media-appletv`, `media-disney`, `media-hbo`, `media-netflix`, `media-other`, `media-primevideo`, `media-spotify`, `media-tiktok`, `media-youtube`, `saas`, `vendor-apple-noncn`, `vendor-icloud`, `vendor-icloud-cn`, `media`
 - L5 `vendor-apple-cn`, `vendor-google-cn`, `vendor-microsoft-cn`
 - L6 `vendor-google-noncn`, `vendor-microsoft-noncn`
 - L7 `cn`, `cn-lite`
@@ -85,7 +86,7 @@ FINAL,PROXY
 <details>
 <summary>Client checklist</summary>
 
-- First match wins. Follow layer order and put individual services first. Choose `ai` or its six members. `ai-deps` is independent.
+- First match wins. Follow layer order and put individual services first. Choose `ai` or its six members. `ai-deps` and `ai-apple` are outside that bundle and load separately.
 - Choose `media` or individual platforms. Pick one of full and lite.
 - Mihomo and Concord share MRS files. Append `no-resolve` to IP rules. Shadowrocket IP lists include it.
 - Use the Shadowrocket rule type shown in the catalog. Load every part in `required_files`.

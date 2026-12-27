@@ -2,6 +2,6 @@ type: domain
 union: [dlc:category-cn-expat, custom:proxy-exceptions]
 layer: 3
 polarity: proxy
-allow_overrides: [vendor-apple-cn, cn, cn-lite]
+allow_overrides: [vendor-apple-cn, vendor-icloud, vendor-icloud-cn, cn, cn-lite]
 exclude_dlc: [tiktok]
 difference: [media-tiktok]

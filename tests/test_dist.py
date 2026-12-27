@@ -14,7 +14,7 @@ def test_real_outputs():
     manifest = json.loads((DIST / "manifest.json").read_text())
     packages = manifest["packages"]
     assert "overlay-ip" in packages and "overlay-ip" not in manifest["optional"]
-    assert len(packages) == 55
+    assert len(packages) == 58
     assert all(
         p["clients"]["concord"] == p["clients"]["mihomo"] for p in packages.values()
     )
@@ -94,7 +94,29 @@ def test_first_match_order():
         "accounts.googleapis.com": "vendor-google-noncn",
         "play.googleapis.com": "vendor-google-noncn",
         "mask.icloud.com": "proxy-exceptions",
-        "www.icloud.com": "vendor-apple-cn",
+        "mask-api.icloud.com": "proxy-exceptions",
+        "www.icloud.com": "vendor-icloud",
+        "gateway.icloud.com": "vendor-icloud",
+        "icloud.apple.com": "vendor-icloud",
+        "api.apple-cloudkit.com": "vendor-icloud",
+        "p217-contacts.icloud.com.cn": "vendor-icloud-cn",
+        "gs-loc-cn.apple.com": "vendor-icloud-cn",
+        "guzzoni.apple.com": "ai-apple",
+        "guzzoni.smoot.apple.com": "ai-apple",
+        "apple-relay.cloudflare.com": "ai-apple",
+        "icloud-content.com": "vendor-icloud",
+        "icloud-content.com.cn": "vendor-icloud-cn",
+        "icloud.com.cn": "vendor-icloud-cn",
+        "imap.mail.me.com": "vendor-icloud",
+        "apple-relay.apple.com": "ai-apple",
+        "apple-relay.fastly-edge.com": "ai-apple",
+        "cp4.cloudflare.com": "ai-apple",
+        "mask-h2.icloud.com": "proxy-exceptions",
+        "apple.cn": "connectivity-cn",
+        "time.apple.com": "connectivity-cn",
+        "ocsp2.apple.com": "connectivity-cn",
+        "www.apple.com": "vendor-apple-cn",
+        "mzstatic.com": "vendor-apple-cn",
         "swcdn.apple.com": "bulk-direct",
         "dl.google.com": "bulk-proxy",
         "teams.microsoft.com": "comm-rtc",

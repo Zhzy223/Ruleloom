@@ -1,0 +1,5 @@
+type: domain
+union: [custom:ai-apple]
+layer: 3
+polarity: proxy
+allow_overrides: [vendor-apple-cn, cn, cn-lite]

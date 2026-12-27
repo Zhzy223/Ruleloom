@@ -1,0 +1,7 @@
+# Apple Intelligence, Siri and Private Cloud Compute
+full:guzzoni.apple.com
+suffix:smoot.apple.com
+full:apple-relay.apple.com
+full:apple-relay.cloudflare.com
+full:apple-relay.fastly-edge.com
+full:cp4.cloudflare.com

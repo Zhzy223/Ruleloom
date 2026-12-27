@@ -11,12 +11,12 @@
 
 ## 正式发布顺序
 
-按首匹配顺序发布 55 包。合成包与原子包、完整版与精简版按需择一。L4 的 `vendor-apple-noncn` 优先覆盖 L5 的 `vendor-apple-cn` 父域。
+按首匹配顺序发布 58 包。合成包与原子包、完整版与精简版按需择一。L3 的 `ai-apple`、L4 的 `vendor-icloud`、`vendor-icloud-cn` 和 `vendor-apple-noncn` 优先覆盖 L5 的 `vendor-apple-cn` 父域。父域后缀仍留在较晚的包里，验收看首匹配，不要求从生成结果里挖掉单个子域。
 
 - L1 `dns-endpoints`、`lan`、`overlay-ip`、`overlay-net`、`private-domain`、`reserved`
 - L2 `academic-institutional`、`bulk-direct`、`cn-direct-critical`、`cn-mirror`、`connectivity-cn`
-- L3 `ai-anthropic`、`ai-coding`、`ai-deps`、`ai-google`、`ai-openai`、`ai-other`、`ai-xai`、`bulk-proxy`、`proxy-exceptions`、`reject-ads`、`reject-ads-lite`、`reject-httpdns`、`reject-telemetry`、`ai`
-- L4 `academic-open`、`comm-rtc`、`comm-rtc-ip`、`comm-social`、`comm-telegram-ip`、`dev`、`finance-global`、`gaming`、`media-appletv`、`media-disney`、`media-hbo`、`media-netflix`、`media-other`、`media-primevideo`、`media-spotify`、`media-tiktok`、`media-youtube`、`saas`、`vendor-apple-noncn`、`media`
+- L3 `ai-anthropic`、`ai-apple`、`ai-coding`、`ai-deps`、`ai-google`、`ai-openai`、`ai-other`、`ai-xai`、`bulk-proxy`、`proxy-exceptions`、`reject-ads`、`reject-ads-lite`、`reject-httpdns`、`reject-telemetry`、`ai`
+- L4 `academic-open`、`comm-rtc`、`comm-rtc-ip`、`comm-social`、`comm-telegram-ip`、`dev`、`finance-global`、`gaming`、`media-appletv`、`media-disney`、`media-hbo`、`media-netflix`、`media-other`、`media-primevideo`、`media-spotify`、`media-tiktok`、`media-youtube`、`saas`、`vendor-apple-noncn`、`vendor-icloud`、`vendor-icloud-cn`、`media`
 - L5 `vendor-apple-cn`、`vendor-google-cn`、`vendor-microsoft-cn`
 - L6 `vendor-google-noncn`、`vendor-microsoft-noncn`
 - L7 `cn`、`cn-lite`

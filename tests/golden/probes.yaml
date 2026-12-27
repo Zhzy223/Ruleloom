@@ -7,8 +7,8 @@ private-domain:
   match: [localhost, printer.local, home.arpa, invalid, test]
   miss: [onion, example.onion]
 connectivity-cn:
-  match: [www.apple.com.cn, update.microsoft.com, ipv6.msftconnecttest.com, captive.apple.com, www.msftconnecttest.com]
-  miss: [mask-h2.icloud.com, mask.icloud.com]
+  match: [www.apple.com.cn, apple.cn, www.apple.cn, ocsp2.apple.com, time.apple.com, update.microsoft.com, ipv6.msftconnecttest.com, captive.apple.com, www.msftconnecttest.com]
+  miss: [mask-h2.icloud.com, mask.icloud.com, mask-api.icloud.com]
 lan:
   match: [192.168.1.1, 10.0.0.1, '::1', 'fc00::1', 'fe80::1']
   miss: [8.8.8.8, 100.64.0.1, '2001:3::1']
@@ -47,12 +47,12 @@ cn-direct-critical:
   miss: [www.google.com]
 cn:
   match: [www.baidu.com, api.deepseek.com, www.chaoxing.com, www.zhihuishu.com, www.icourse163.org, meeting.tencent.com, www.dingtalk.com, www.feishu.cn, www.cnki.net, ds.carsi.edu.cn, kimi.moonshot.cn, qwen.aliyun.com, hunyuan.tencent.com, mirrors.tuna.tsinghua.edu.cn, www.12306.cn, qq.com, www.qq.com, mp.weixin.qq.com, login.weixin.qq.com, docs.qq.com, www.weibo.com, www.mi.com, www.xiaomi.com, cos.ap-beijing.myqcloud.com, cn-hangzhou.log.aliyuncs.com, sts.aliyuncs.com, www.tsinghua.edu.cn, jwxt.tsinghua.edu.cn, www.gov.cn, stepfun.com, baichuan-ai.com, siliconflow.cn, neea.cn, www.taobao.com, www.jd.com, www.bilibili.com]
-  miss: [chatgpt.com, claude.ai, www.google.com, mask.icloud.com, cloudfront.net, www.sciencedirect.com, arxiv.org, larksuite.com, voovmeeting.com, cloudflareanycast.net, cloudflareglobal.net]
+  miss: [chatgpt.com, claude.ai, www.google.com, mask.icloud.com, mask-api.icloud.com, cloudfront.net, www.sciencedirect.com, arxiv.org, larksuite.com, voovmeeting.com, cloudflareanycast.net, cloudflareglobal.net]
 cn-lite:
   match: [www.baidu.com, api.deepseek.com, www.chaoxing.com, www.zhihuishu.com, www.icourse163.org, meeting.tencent.com, www.dingtalk.com, www.feishu.cn, www.cnki.net, ds.carsi.edu.cn, kimi.moonshot.cn, qwen.aliyun.com, hunyuan.tencent.com, mirrors.tuna.tsinghua.edu.cn, www.12306.cn, qq.com, www.qq.com, mp.weixin.qq.com, login.weixin.qq.com, docs.qq.com, www.weibo.com, www.mi.com, www.xiaomi.com, cos.ap-beijing.myqcloud.com, cn-hangzhou.log.aliyuncs.com, sts.aliyuncs.com, www.tsinghua.edu.cn, jwxt.tsinghua.edu.cn, www.gov.cn, stepfun.com, baichuan-ai.com, siliconflow.cn, neea.cn, www.taobao.com, www.jd.com, www.bilibili.com]
-  miss: [chatgpt.com, claude.ai, www.google.com, mask.icloud.com, cloudfront.net, www.sciencedirect.com, arxiv.org, larksuite.com, voovmeeting.com, cloudflareanycast.net, cloudflareglobal.net]
+  miss: [chatgpt.com, claude.ai, www.google.com, mask.icloud.com, mask-api.icloud.com, cloudfront.net, www.sciencedirect.com, arxiv.org, larksuite.com, voovmeeting.com, cloudflareanycast.net, cloudflareglobal.net]
 proxy-exceptions:
-  match: [wetv.qq.com, us.weibo.com, community.oneplus.com, mask.icloud.com, mask-h2.icloud.com, larksuite.com, voovmeeting.com, oss-ap-southeast-1.aliyuncs.com]
+  match: [wetv.qq.com, us.weibo.com, community.oneplus.com, mask.icloud.com, mask-h2.icloud.com, mask-api.icloud.com, larksuite.com, voovmeeting.com, oss-ap-southeast-1.aliyuncs.com]
   miss: [mp.weixin.qq.com, www.weibo.com, sts.aliyuncs.com, byteglb.com, byteoversea.com, byteoversea.net, ibytedtos.com, ibyteimg.com]
 cn-ip:
   match: [202.96.128.86, 202.106.0.20, 211.136.192.6, 166.111.4.100, "2001:da8:200::1"]
@@ -95,12 +95,22 @@ saas:
   match: [addons.mozilla.org, support.mozilla.org, www.notion.so, app.slack.com, www.figma.com, linear.app, obsidian.md, my.1password.com, vault.bitwarden.com, www.deepl.com, www.dropbox.com, segment.io]
   miss: [mozilla.cloudflare-dns.com, github.com, chatgpt.com, dropboxusercontent.com, notionusercontent.com, tenant.notion.site, developer.mozilla.org]
 vendor-apple-noncn:
-  match: [apple-cloudkit.com, apple.news, books.apple.com]
-  miss: [tv.apple.com, www.apple.com, mask.icloud.com]
+  match: [apple.news, books.apple.com, testflight.apple.com]
+  miss: [tv.apple.com, www.apple.com, mask.icloud.com, apple-cloudkit.com, gateway.icloud.com]
+vendor-icloud:
+  match: [gateway.icloud.com, www.icloud.com, icloud-content.com, icloud.apple.com, apple-cloudkit.com, apple-livephotoskit.com, imap.mail.me.com, www.mac.com]
+  miss: [icloud.com.cn, p217-contacts.icloud.com.cn, gs-loc-cn.apple.com, www.apple.com]
+  first_miss: [mask.icloud.com, mask-h2.icloud.com, mask-api.icloud.com]
+vendor-icloud-cn:
+  match: [icloud.com.cn, icloud-content.com.cn, p217-contacts.icloud.com.cn, gs-loc-cn.apple.com]
+  miss: [gateway.icloud.com, www.icloud.com, icloud.apple.com]
+ai-apple:
+  match: [guzzoni.apple.com, guzzoni.smoot.apple.com, apple-relay.apple.com, apple-relay.cloudflare.com, apple-relay.fastly-edge.com, cp4.cloudflare.com]
+  miss: [www.apple.com, gateway.icloud.com, api.smoot.apple.cn]
 vendor-apple-cn:
-  match: [play.itunes.apple.com, www.apple.com, www.icloud.com, icloud.com.cn, mzstatic.com, cdn-apple.com, aaplimg.com]
-  miss: [www.apple.com.cn]
-  first_miss: [swcdn.apple.com, mask.icloud.com]
+  match: [play.itunes.apple.com, www.apple.com, mzstatic.com, cdn-apple.com, aaplimg.com, apple-dns.net]
+  miss: [www.apple.com.cn, www.icloud.com, icloud.com.cn, gateway.icloud.com]
+  first_miss: [swcdn.apple.com, guzzoni.apple.com, guzzoni.smoot.apple.com, apple-relay.apple.com, icloud.apple.com, gs-loc-cn.apple.com, ocsp2.apple.com]
 vendor-google-cn:
   match: [www.google.cn, g.cn, googleapis.cn]
   miss: [www.google.com, google-analytics.com]
@@ -147,16 +157,16 @@ media:
   miss: [chatgpt.com, dl.google.com, play.itunes.apple.com]
 reject-ads:
   match: [doubleclick.net, googleadservices.com, pagead2.googlesyndication.com, adchina.com]
-  miss: [chatgpt.com, api.openai.com, claude.ai, challenges.cloudflare.com, js.stripe.com, login.microsoftonline.com, accounts.google.com, appleid.apple.com, ocsp.apple.com, ocsp.digicert.com, www.alipay.com, pay.weixin.qq.com, www.paypal.com, ieeexplore.ieee.org, ds.carsi.edu.cn, www.cnki.net, dns.google, cloudflare-dns.com, dns.alidns.com, doh.pub, dot.pub, www.youtube.com, www.netflix.com, github.com, meet.google.com, httpdns.alicdn.com, httpdns.n.netease.com, httpdns.bilivideo.com, httpdns.baidubce.com, httpdns.meituan.com, httpdns.push.oppomobile.com, browser-intake-datadoghq.com, telemetry.mozilla.org, featuregates.org, statsigapi.net, assetsconfigcdn.org, featureassets.org, prodregistryv2.org, xapi.ozon.ru, xapi.ozon.com, xapi.ozon.kz, xapi.ozon.by, xapi.ozon.com.kz, xapi.ozon.com.by, xapi.ozonru.me, api.us-east-1.aiv-delivery.net, api.eu-west-1.aiv-delivery.net, api.us-west-2.aiv-delivery.net, s.youtube.com, sentry-cdn.com, getsentry.com, sentry.dev, app.segment.com, segment.io, datadoghq.eu]
+  miss: [chatgpt.com, api.openai.com, claude.ai, challenges.cloudflare.com, js.stripe.com, login.microsoftonline.com, accounts.google.com, appleid.apple.com, ocsp.apple.com, ocsp2.apple.com, ocsp.digicert.com, www.alipay.com, pay.weixin.qq.com, www.paypal.com, ieeexplore.ieee.org, ds.carsi.edu.cn, www.cnki.net, dns.google, cloudflare-dns.com, dns.alidns.com, doh.pub, dot.pub, www.youtube.com, www.netflix.com, github.com, meet.google.com, httpdns.alicdn.com, httpdns.n.netease.com, httpdns.bilivideo.com, httpdns.baidubce.com, httpdns.meituan.com, httpdns.push.oppomobile.com, browser-intake-datadoghq.com, telemetry.mozilla.org, featuregates.org, statsigapi.net, assetsconfigcdn.org, featureassets.org, prodregistryv2.org, xapi.ozon.ru, xapi.ozon.com, xapi.ozon.kz, xapi.ozon.by, xapi.ozon.com.kz, xapi.ozon.com.by, xapi.ozonru.me, api.us-east-1.aiv-delivery.net, api.eu-west-1.aiv-delivery.net, api.us-west-2.aiv-delivery.net, s.youtube.com, sentry-cdn.com, getsentry.com, sentry.dev, app.segment.com, segment.io, datadoghq.eu]
 reject-ads-lite:
   match: [doubleclick.net, googleadservices.com, pagead2.googlesyndication.com, adchina.com]
-  miss: [chatgpt.com, api.openai.com, claude.ai, challenges.cloudflare.com, js.stripe.com, login.microsoftonline.com, accounts.google.com, appleid.apple.com, ocsp.apple.com, ocsp.digicert.com, www.alipay.com, pay.weixin.qq.com, www.paypal.com, ieeexplore.ieee.org, ds.carsi.edu.cn, www.cnki.net, dns.google, cloudflare-dns.com, dns.alidns.com, doh.pub, dot.pub, www.youtube.com, www.netflix.com, github.com, meet.google.com, httpdns.alicdn.com, httpdns.n.netease.com, httpdns.bilivideo.com, httpdns.baidubce.com, httpdns.meituan.com, httpdns.push.oppomobile.com, browser-intake-datadoghq.com, telemetry.mozilla.org, featuregates.org, statsigapi.net, assetsconfigcdn.org, featureassets.org, prodregistryv2.org, xapi.ozon.ru, xapi.ozon.com, xapi.ozon.kz, xapi.ozon.by, xapi.ozon.com.kz, xapi.ozon.com.by, xapi.ozonru.me, api.us-east-1.aiv-delivery.net, api.eu-west-1.aiv-delivery.net, api.us-west-2.aiv-delivery.net, s.youtube.com, sentry-cdn.com, getsentry.com, sentry.dev, app.segment.com, segment.io, datadoghq.eu]
+  miss: [chatgpt.com, api.openai.com, claude.ai, challenges.cloudflare.com, js.stripe.com, login.microsoftonline.com, accounts.google.com, appleid.apple.com, ocsp.apple.com, ocsp2.apple.com, ocsp.digicert.com, www.alipay.com, pay.weixin.qq.com, www.paypal.com, ieeexplore.ieee.org, ds.carsi.edu.cn, www.cnki.net, dns.google, cloudflare-dns.com, dns.alidns.com, doh.pub, dot.pub, www.youtube.com, www.netflix.com, github.com, meet.google.com, httpdns.alicdn.com, httpdns.n.netease.com, httpdns.bilivideo.com, httpdns.baidubce.com, httpdns.meituan.com, httpdns.push.oppomobile.com, browser-intake-datadoghq.com, telemetry.mozilla.org, featuregates.org, statsigapi.net, assetsconfigcdn.org, featureassets.org, prodregistryv2.org, xapi.ozon.ru, xapi.ozon.com, xapi.ozon.kz, xapi.ozon.by, xapi.ozon.com.kz, xapi.ozon.com.by, xapi.ozonru.me, api.us-east-1.aiv-delivery.net, api.eu-west-1.aiv-delivery.net, api.us-west-2.aiv-delivery.net, s.youtube.com, sentry-cdn.com, getsentry.com, sentry.dev, app.segment.com, segment.io, datadoghq.eu]
 reject-httpdns:
   match: [httpdns.alicdn.com, httpdns.n.netease.com, httpdns.bilivideo.com, httpdns.baidubce.com, httpdns.meituan.com, httpdns.push.oppomobile.com, dig.zjurl.cn, dig.bdurl.net, httpdns.qq.com, resolvers-cn.httpdns.aliyuncs.com, resolvers-hk.httpdns.aliyuncs.com, resolvers-sg.httpdns.aliyuncs.com, resolvers-us.httpdns.aliyuncs.com, resolvers-de.httpdns.aliyuncs.com]
-  miss: [chatgpt.com, api.openai.com, claude.ai, challenges.cloudflare.com, js.stripe.com, login.microsoftonline.com, accounts.google.com, appleid.apple.com, ocsp.apple.com, ocsp.digicert.com, www.alipay.com, pay.weixin.qq.com, www.paypal.com, ieeexplore.ieee.org, ds.carsi.edu.cn, www.cnki.net, dns.google, cloudflare-dns.com, dns.alidns.com, doh.pub, dot.pub, www.youtube.com, www.netflix.com, github.com, meet.google.com, doubleclick.net, googleadservices.com, pagead2.googlesyndication.com, adchina.com, browser-intake-datadoghq.com, telemetry.mozilla.org]
+  miss: [chatgpt.com, api.openai.com, claude.ai, challenges.cloudflare.com, js.stripe.com, login.microsoftonline.com, accounts.google.com, appleid.apple.com, ocsp.apple.com, ocsp2.apple.com, ocsp.digicert.com, www.alipay.com, pay.weixin.qq.com, www.paypal.com, ieeexplore.ieee.org, ds.carsi.edu.cn, www.cnki.net, dns.google, cloudflare-dns.com, dns.alidns.com, doh.pub, dot.pub, www.youtube.com, www.netflix.com, github.com, meet.google.com, doubleclick.net, googleadservices.com, pagead2.googlesyndication.com, adchina.com, browser-intake-datadoghq.com, telemetry.mozilla.org]
 reject-telemetry:
   match: [browser-intake-datadoghq.com, telemetry.mozilla.org, cdn.segment.com, browser-intake-datadoghq.eu, logs.datadoghq.com, metrics.agent.datadoghq.com, iam-rum-intake.datadoghq.com, webops-gtm.datadoghq.com, session-replay-datadoghq.com, datadoghq-browser-agent.com]
-  miss: [chatgpt.com, api.openai.com, claude.ai, challenges.cloudflare.com, js.stripe.com, login.microsoftonline.com, accounts.google.com, appleid.apple.com, ocsp.apple.com, ocsp.digicert.com, www.alipay.com, pay.weixin.qq.com, www.paypal.com, ieeexplore.ieee.org, ds.carsi.edu.cn, www.cnki.net, dns.google, cloudflare-dns.com, dns.alidns.com, doh.pub, dot.pub, www.youtube.com, www.netflix.com, github.com, meet.google.com, doubleclick.net, googleadservices.com, pagead2.googlesyndication.com, adchina.com, httpdns.alicdn.com, httpdns.n.netease.com, httpdns.bilivideo.com, httpdns.baidubce.com, httpdns.meituan.com, httpdns.push.oppomobile.com, app.segment.com, datadoghq.eu]
+  miss: [chatgpt.com, api.openai.com, claude.ai, challenges.cloudflare.com, js.stripe.com, login.microsoftonline.com, accounts.google.com, appleid.apple.com, ocsp.apple.com, ocsp2.apple.com, ocsp.digicert.com, www.alipay.com, pay.weixin.qq.com, www.paypal.com, ieeexplore.ieee.org, ds.carsi.edu.cn, www.cnki.net, dns.google, cloudflare-dns.com, dns.alidns.com, doh.pub, dot.pub, www.youtube.com, www.netflix.com, github.com, meet.google.com, doubleclick.net, googleadservices.com, pagead2.googlesyndication.com, adchina.com, httpdns.alicdn.com, httpdns.n.netease.com, httpdns.bilivideo.com, httpdns.baidubce.com, httpdns.meituan.com, httpdns.push.oppomobile.com, app.segment.com, datadoghq.eu]
 finance-global:
   match: [www.paypal.com, wise.com, ibkr.com, stripe.com, chase.com, citi.com, bankofamerica.com, wellsfargo.com, capitalone.com, sc.com, robinhood.com, adyen.com, checkout.com]
   miss: [www.alipay.com, pay.weixin.qq.com, anfutong.com, beibao.com]

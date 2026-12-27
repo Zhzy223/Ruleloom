@@ -1,0 +1,8 @@
+# Reviewed moves into vendor-icloud, vendor-icloud-cn, and ai-apple.
+# An entry applies only when the previous published count equals `from`.
+vendor-apple-cn:
+  from: 8
+  to: 5
+vendor-apple-noncn:
+  from: 7
+  to: 6

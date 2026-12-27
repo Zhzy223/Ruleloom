@@ -7,6 +7,7 @@ suffix:login.microsoftonline.com
 suffix:accounts.google.com
 suffix:appleid.apple.com
 suffix:ocsp.apple.com
+full:ocsp2.apple.com
 suffix:ocsp.digicert.com
 suffix:crl3.digicert.com
 suffix:crl4.digicert.com

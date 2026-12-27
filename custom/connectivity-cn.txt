@@ -2,6 +2,7 @@
 full:captive.apple.com
 full:time.apple.com
 full:ocsp.apple.com
+full:ocsp2.apple.com
 full:gs.apple.com
 full:gsa.apple.com
 full:mesu.apple.com
@@ -11,6 +12,8 @@ full:www.msftncsi.com
 full:connectivitycheck.platform.hicloud.com
 full:connect.rom.miui.com
 suffix:apple.com.cn
+# Entire apple.cn zone stays direct, ahead of any later proxy package.
+suffix:apple.cn
 suffix:windowsupdate.com
 suffix:update.microsoft.com
 full:ipv6.msftconnecttest.com

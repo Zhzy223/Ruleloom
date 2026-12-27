@@ -1,0 +1,5 @@
+type: domain
+union: [custom:vendor-icloud-cn]
+layer: 4
+polarity: direct
+allow_overrides: [vendor-apple-cn, cn, cn-lite]

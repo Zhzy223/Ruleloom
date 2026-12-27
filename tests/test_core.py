@@ -284,6 +284,12 @@ def test_shrink():
     check_shrink(snapshot(10), snapshot(9))
     with pytest.raises(ValueError):
         check_shrink(snapshot(10), snapshot(8))
+    allowance = {"x": {"from": 10, "to": 5}}
+    check_shrink(snapshot(10), snapshot(5), allowance)
+    with pytest.raises(ValueError):
+        check_shrink(snapshot(10), snapshot(4), allowance)
+    with pytest.raises(ValueError):
+        check_shrink(snapshot(5), snapshot(4), allowance)
 
 
 def test_regional_lists():
@@ -1148,7 +1154,7 @@ def test_package_licenses():
         for n, s in specs.items()
         if s.get("publish", True)
     }
-    assert len(packages) == 55
+    assert len(packages) == 58
     assert {n for n, p in packages.items() if p["license"] == "GPL-3.0-only"} == {
         "reject-ads",
         "reject-ads-lite",

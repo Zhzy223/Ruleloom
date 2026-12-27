@@ -1,6 +1,7 @@
 suffix:mask.icloud.com
 suffix:scholar.google.com
 suffix:mask-h2.icloud.com
+suffix:mask-api.icloud.com
 suffix:larksuite.com
 suffix:larksuitecdn.com
 suffix:larksuiteimg.com

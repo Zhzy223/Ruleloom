@@ -1,0 +1,8 @@
+# International iCloud. icloud.com does not match icloud.com.cn.
+suffix:icloud.com
+suffix:icloud-content.com
+suffix:icloud.apple.com
+suffix:apple-cloudkit.com
+suffix:apple-livephotoskit.com
+suffix:me.com
+suffix:mac.com
