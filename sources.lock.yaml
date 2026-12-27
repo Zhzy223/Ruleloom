@@ -9,7 +9,7 @@ sources:
     url: https://bgp.tools/table.txt
     user_agent: 'ruleset-builder/1.0 (contact: {BGPTOOLS_CONTACT})'
     min_interval_sec: 1800
-    sha256: 469c0304332768f6b4177cbf4fab07dcb2f4f042cc1a09bb14f79c617278d717
+    sha256: 597b3d796da0172af7099c5c17884606d673f7ae5310d3a698bcd3b91628ef20
   zoom6:
     url: https://assets.zoom.us/docs/ipranges/ZoomMeetings-IPv6.txt
     sha256: c262a1a2c13eec27294f44f9e2b7f2c0ae1c76cb1ffb856cec241d2e28103b98
@@ -49,16 +49,16 @@ sources:
   operator:
     repo: https://github.com/gaoyifan/china-operator-ip
     ref: refs/heads/ip-lists
-    snapshot: d3b9d8d54f1394aa66e73f422cb9a2cb6e1c8687
+    snapshot: 6666ecadb4f4742a342d73dc5a46a492f06a9a22
     url: https://github.com/gaoyifan/china-operator-ip/archive/{snapshot}.tar.gz
-    sha256: d21b8467c2d06a0de52d91646f7cdf943dfaef3ee5211219d595a900eb4de2c0
+    sha256: e8c4e70a651ce93db1c974aa6644b3362410cd82a7c778776a21e73053229bb4
     members:
-      china.txt: 3e42eca5ad3a692cf987a7ece733a1e062f2813472a0610c332b6428a0feee5b
-      china6.txt: 1d69f118ef6c2860f30bf7eb0b84b929fd9214bdd80cbf1e2b8f76b039055402
-      china-rir.txt: ac37dbc390445b58a3d0680b30c79bb7ff8e9640e922f6006b0636d834d8cd6c
-      china-rir6.txt: f79cd96c399d90be9da2fe52194e706f654e4bb9df802105714b2bce4c4ddca5
+      china.txt: f88639e2f878bef619024f800bf4ab69e44a1a54e2cc600586a2ccc6d6b5327b
+      china6.txt: 6326abf7dcaa099cf6acd9e4dae7f8777d4236ca078af280244ee149673d3bbd
+      china-rir.txt: f3206587598a60e3964a39068eb0421ee0fd429e4c43090d30f69175cc457263
+      china-rir6.txt: cfe01814f8b260d060083246510969f2f2ae45afc611b277c800ca0bf2056d50
       cernet.txt: e7b160816e52a662f08440d79d46ad9c03c6f5517d48715bddbb8d76696825d0
-      cernet6.txt: 37d528613d0a45541bd94f30f5481115577ea932f6f3bb19ea6fd71a7ea72fdc
+      cernet6.txt: 5d86c88df79463c9e1e89704d300522b4cc2eb0291b0584b0ef9bdc8a34047ec
   dlc:
     repo: https://github.com/v2fly/domain-list-community
     ref: HEAD
@@ -80,9 +80,9 @@ sources:
   hagezi_multi:
     repo: https://github.com/hagezi/dns-blocklists
     ref: HEAD
-    snapshot: 02af329c15494abf313b6798c9a870bc05009e3b
+    snapshot: e3ecf06ea1f0fb55d552796dcfc1ac38c73a4bef
     url: https://raw.githubusercontent.com/hagezi/dns-blocklists/{snapshot}/wildcard/multi-onlydomains.txt
-    sha256: 9fd91b655144535c9dcd5569ff2b3583950f12f56b590a9a80fd077b60664b15
+    sha256: 27042f0caf419c3525f83b8ee09a0212a52a348acaf19308199d3e60f8a1efb3
   anti_ad:
     repo: https://github.com/privacy-protection-tools/anti-AD
     ref: HEAD
