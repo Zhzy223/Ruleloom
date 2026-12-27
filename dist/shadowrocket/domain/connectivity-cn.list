@@ -1,3 +1,4 @@
+DOMAIN-SUFFIX,apple.cn
 DOMAIN-SUFFIX,apple.com.cn
 DOMAIN,captive.apple.com
 DOMAIN,connect.rom.miui.com
@@ -8,6 +9,7 @@ DOMAIN,gsa.apple.com
 DOMAIN,ipv6.msftconnecttest.com
 DOMAIN,mesu.apple.com
 DOMAIN,ocsp.apple.com
+DOMAIN,ocsp2.apple.com
 DOMAIN,time.apple.com
 DOMAIN-SUFFIX,update.microsoft.com
 DOMAIN-SUFFIX,windowsupdate.com

@@ -10905,6 +10905,7 @@
     ],
     [
       "ai-anthropic",
+      "ai-apple",
       "ai-coding",
       "ai-deps",
       "ai-google",
@@ -10939,6 +10940,8 @@
       "media-youtube",
       "saas",
       "vendor-apple-noncn",
+      "vendor-icloud",
+      "vendor-icloud-cn",
       "media"
     ],
     [
@@ -11105,6 +11108,21 @@
       "overrides": "vendor-microsoft-noncn",
       "package": "ai",
       "witness": "production-copilot-host-westus.webpubsub.azure.com"
+    },
+    {
+      "overrides": "vendor-apple-cn",
+      "package": "ai-apple",
+      "witness": "apple-relay.apple.com"
+    },
+    {
+      "overrides": "vendor-apple-cn",
+      "package": "ai-apple",
+      "witness": "guzzoni.apple.com"
+    },
+    {
+      "overrides": "vendor-apple-cn",
+      "package": "ai-apple",
+      "witness": "smoot.apple.com"
     },
     {
       "overrides": "vendor-microsoft-noncn",
@@ -12040,6 +12058,11 @@
       "overrides": "vendor-apple-cn",
       "package": "connectivity-cn",
       "witness": "ocsp.apple.com"
+    },
+    {
+      "overrides": "vendor-apple-cn",
+      "package": "connectivity-cn",
+      "witness": "ocsp2.apple.com"
     },
     {
       "overrides": "vendor-apple-cn",
@@ -13837,12 +13860,17 @@
       "witness": "wetv.qq.com"
     },
     {
-      "overrides": "vendor-apple-cn",
+      "overrides": "vendor-icloud",
+      "package": "proxy-exceptions",
+      "witness": "mask-api.icloud.com"
+    },
+    {
+      "overrides": "vendor-icloud",
       "package": "proxy-exceptions",
       "witness": "mask-h2.icloud.com"
     },
     {
-      "overrides": "vendor-apple-cn",
+      "overrides": "vendor-icloud",
       "package": "proxy-exceptions",
       "witness": "mask.icloud.com"
     },
@@ -14417,6 +14445,16 @@
       "witness": "qiao-cn.com"
     },
     {
+      "overrides": "vendor-apple-cn",
+      "package": "vendor-icloud",
+      "witness": "icloud.apple.com"
+    },
+    {
+      "overrides": "vendor-apple-cn",
+      "package": "vendor-icloud-cn",
+      "witness": "gs-loc-cn.apple.com"
+    },
+    {
       "overrides": "cn",
       "package": "vendor-microsoft-cn",
       "witness": "21vbc.com"
@@ -14599,6 +14637,40 @@
       "optional": false,
       "polarity": "proxy",
       "recommended": "shadowrocket/domain/ai-anthropic.list",
+      "tags": [],
+      "type": "domain"
+    },
+    "ai-apple": {
+      "behavior": "domain",
+      "bytes": {
+        "mihomo/domain/ai-apple.mrs": 146,
+        "mihomo/domain/ai-apple.txt": 132,
+        "shadowrocket/domain/ai-apple.list": 179,
+        "shadowrocket/domainset/ai-apple.list": 131
+      },
+      "clients": {
+        "concord": "mihomo/domain/ai-apple.mrs",
+        "mihomo": "mihomo/domain/ai-apple.mrs",
+        "shadowrocket": [
+          "shadowrocket/domain/ai-apple.list",
+          "shadowrocket/domainset/ai-apple.list"
+        ]
+      },
+      "composed_of": [],
+      "count": 6,
+      "files": [
+        "mihomo/domain/ai-apple.txt",
+        "shadowrocket/domain/ai-apple.list",
+        "shadowrocket/domainset/ai-apple.list",
+        "mihomo/domain/ai-apple.mrs"
+      ],
+      "format": "mrs",
+      "layer": 3,
+      "license": "LicenseRef-MITNC-1.1",
+      "mrs_count": 6,
+      "optional": false,
+      "polarity": "proxy",
+      "recommended": "shadowrocket/domain/ai-apple.list",
       "tags": [],
       "type": "domain"
     },
@@ -14927,9 +14999,9 @@
     "cn-cernet-ip": {
       "behavior": "ipcidr",
       "bytes": {
-        "mihomo/ipcidr/cn-cernet-ip.mrs": 951,
-        "mihomo/ipcidr/cn-cernet-ip.txt": 3574,
-        "shadowrocket/ip/cn-cernet-ip.list": 7990
+        "mihomo/ipcidr/cn-cernet-ip.mrs": 968,
+        "mihomo/ipcidr/cn-cernet-ip.txt": 3799,
+        "shadowrocket/ip/cn-cernet-ip.list": 8515
       },
       "clients": {
         "concord": "mihomo/ipcidr/cn-cernet-ip.mrs",
@@ -14939,7 +15011,7 @@
         ]
       },
       "composed_of": [],
-      "count": 225,
+      "count": 240,
       "files": [
         "mihomo/ipcidr/cn-cernet-ip.txt",
         "shadowrocket/ip/cn-cernet-ip.list",
@@ -14948,7 +15020,7 @@
       "format": "mrs",
       "layer": 8,
       "license": "LicenseRef-IANA AND LicenseRef-NetworkData AND MIT",
-      "mrs_count": 225,
+      "mrs_count": 240,
       "optional": false,
       "polarity": "direct",
       "recommended": "shadowrocket/ip/cn-cernet-ip.list",
@@ -14993,9 +15065,9 @@
     "cn-ip": {
       "behavior": "ipcidr",
       "bytes": {
-        "mihomo/ipcidr/cn-ip.mrs": 37374,
-        "mihomo/ipcidr/cn-ip.txt": 153070,
-        "shadowrocket/ip/cn-ip.list": 339099
+        "mihomo/ipcidr/cn-ip.mrs": 37400,
+        "mihomo/ipcidr/cn-ip.txt": 153015,
+        "shadowrocket/ip/cn-ip.list": 338983
       },
       "clients": {
         "concord": "mihomo/ipcidr/cn-ip.mrs",
@@ -15005,7 +15077,7 @@
         ]
       },
       "composed_of": [],
-      "count": 9612,
+      "count": 9609,
       "files": [
         "mihomo/ipcidr/cn-ip.txt",
         "shadowrocket/ip/cn-ip.list",
@@ -15014,7 +15086,7 @@
       "format": "mrs",
       "layer": 8,
       "license": "LicenseRef-IANA AND LicenseRef-NetworkData AND MIT",
-      "mrs_count": 9612,
+      "mrs_count": 9609,
       "optional": false,
       "polarity": "direct",
       "recommended": "shadowrocket/ip/cn-ip.list",
@@ -15230,10 +15302,10 @@
     "connectivity-cn": {
       "behavior": "domain",
       "bytes": {
-        "mihomo/domain/connectivity-cn.mrs": 231,
-        "mihomo/domain/connectivity-cn.txt": 291,
-        "shadowrocket/domain/connectivity-cn.list": 411,
-        "shadowrocket/domainset/connectivity-cn.list": 288
+        "mihomo/domain/connectivity-cn.mrs": 240,
+        "mihomo/domain/connectivity-cn.txt": 318,
+        "shadowrocket/domain/connectivity-cn.list": 457,
+        "shadowrocket/domainset/connectivity-cn.list": 314
       },
       "clients": {
         "concord": "mihomo/domain/connectivity-cn.mrs",
@@ -15244,7 +15316,7 @@
         ]
       },
       "composed_of": [],
-      "count": 15,
+      "count": 17,
       "files": [
         "mihomo/domain/connectivity-cn.txt",
         "shadowrocket/domain/connectivity-cn.list",
@@ -15254,7 +15326,7 @@
       "format": "mrs",
       "layer": 2,
       "license": "LicenseRef-MITNC-1.1",
-      "mrs_count": 15,
+      "mrs_count": 17,
       "optional": false,
       "polarity": "direct",
       "recommended": "shadowrocket/domain/connectivity-cn.list",
@@ -15929,10 +16001,10 @@
     "proxy-exceptions": {
       "behavior": "domain",
       "bytes": {
-        "mihomo/domain/proxy-exceptions.mrs": 3305,
-        "mihomo/domain/proxy-exceptions.txt": 7151,
-        "shadowrocket/domain/proxy-exceptions.list": 11319,
-        "shadowrocket/domainset/proxy-exceptions.list": 6806
+        "mihomo/domain/proxy-exceptions.mrs": 3225,
+        "mihomo/domain/proxy-exceptions.txt": 7173,
+        "shadowrocket/domain/proxy-exceptions.list": 11353,
+        "shadowrocket/domainset/proxy-exceptions.list": 6827
       },
       "clients": {
         "concord": "mihomo/domain/proxy-exceptions.mrs",
@@ -15943,7 +16015,7 @@
         ]
       },
       "composed_of": [],
-      "count": 349,
+      "count": 350,
       "files": [
         "mihomo/domain/proxy-exceptions.txt",
         "shadowrocket/domain/proxy-exceptions.list",
@@ -15953,7 +16025,7 @@
       "format": "mrs",
       "layer": 3,
       "license": "LicenseRef-MITNC-1.1 AND MIT",
-      "mrs_count": 349,
+      "mrs_count": 350,
       "optional": false,
       "polarity": "proxy",
       "recommended": "shadowrocket/domain/proxy-exceptions.list",
@@ -15963,11 +16035,11 @@
     "reject-ads": {
       "behavior": "domain",
       "bytes": {
-        "mihomo/domain/reject-ads.mrs": 1942594,
-        "mihomo/domain/reject-ads.txt": 4661435,
-        "shadowrocket/domainset/reject-ads-2.list": 2055592,
-        "shadowrocket/domainset/reject-ads-3.list": 391405,
-        "shadowrocket/domainset/reject-ads.list": 1994012
+        "mihomo/domain/reject-ads.mrs": 1942970,
+        "mihomo/domain/reject-ads.txt": 4662239,
+        "shadowrocket/domainset/reject-ads-2.list": 2055987,
+        "shadowrocket/domainset/reject-ads-3.list": 391603,
+        "shadowrocket/domainset/reject-ads.list": 1994216
       },
       "clients": {
         "concord": "mihomo/domain/reject-ads.mrs",
@@ -15979,7 +16051,7 @@
         ]
       },
       "composed_of": [],
-      "count": 220426,
+      "count": 220433,
       "domainset_parts": [
         "shadowrocket/domainset/reject-ads.list",
         "shadowrocket/domainset/reject-ads-2.list",
@@ -15996,7 +16068,7 @@
       "layer": 3,
       "license": "GPL-3.0-only",
       "mobile_alternative": "reject-ads-lite",
-      "mrs_count": 220426,
+      "mrs_count": 220433,
       "optional": true,
       "polarity": "reject",
       "recommended": "shadowrocket/domainset/reject-ads.list",
@@ -16012,10 +16084,10 @@
     "reject-ads-lite": {
       "behavior": "domain",
       "bytes": {
-        "mihomo/domain/reject-ads-lite.mrs": 30037,
-        "mihomo/domain/reject-ads-lite.txt": 60134,
-        "shadowrocket/domain/reject-ads-lite.list": 104864,
-        "shadowrocket/domainset/reject-ads-lite.list": 56459
+        "mihomo/domain/reject-ads-lite.mrs": 30100,
+        "mihomo/domain/reject-ads-lite.txt": 60087,
+        "shadowrocket/domain/reject-ads-lite.list": 104781,
+        "shadowrocket/domainset/reject-ads-lite.list": 56415
       },
       "clients": {
         "concord": "mihomo/domain/reject-ads-lite.mrs",
@@ -16026,7 +16098,7 @@
         ]
       },
       "composed_of": [],
-      "count": 3765,
+      "count": 3762,
       "files": [
         "mihomo/domain/reject-ads-lite.txt",
         "shadowrocket/domain/reject-ads-lite.list",
@@ -16036,7 +16108,7 @@
       "format": "mrs",
       "layer": 3,
       "license": "GPL-3.0-only",
-      "mrs_count": 3765,
+      "mrs_count": 3762,
       "optional": true,
       "polarity": "reject",
       "recommended": "shadowrocket/domain/reject-ads-lite.list",
@@ -16185,10 +16257,10 @@
     "vendor-apple-cn": {
       "behavior": "domain",
       "bytes": {
-        "mihomo/domain/vendor-apple-cn.mrs": 152,
-        "mihomo/domain/vendor-apple-cn.txt": 123,
-        "shadowrocket/domain/vendor-apple-cn.list": 219,
-        "shadowrocket/domainset/vendor-apple-cn.list": 115
+        "mihomo/domain/vendor-apple-cn.mrs": 113,
+        "mihomo/domain/vendor-apple-cn.txt": 73,
+        "shadowrocket/domain/vendor-apple-cn.list": 133,
+        "shadowrocket/domainset/vendor-apple-cn.list": 68
       },
       "clients": {
         "concord": "mihomo/domain/vendor-apple-cn.mrs",
@@ -16199,7 +16271,7 @@
         ]
       },
       "composed_of": [],
-      "count": 8,
+      "count": 5,
       "files": [
         "mihomo/domain/vendor-apple-cn.txt",
         "shadowrocket/domain/vendor-apple-cn.list",
@@ -16209,7 +16281,7 @@
       "format": "mrs",
       "layer": 5,
       "license": "LicenseRef-MITNC-1.1 AND MIT",
-      "mrs_count": 8,
+      "mrs_count": 5,
       "optional": false,
       "polarity": "direct",
       "recommended": "shadowrocket/domain/vendor-apple-cn.list",
@@ -16219,10 +16291,10 @@
     "vendor-apple-noncn": {
       "behavior": "domain",
       "bytes": {
-        "mihomo/domain/vendor-apple-noncn.mrs": 151,
-        "mihomo/domain/vendor-apple-noncn.txt": 138,
-        "shadowrocket/domain/vendor-apple-noncn.list": 222,
-        "shadowrocket/domainset/vendor-apple-noncn.list": 131
+        "mihomo/domain/vendor-apple-noncn.mrs": 138,
+        "mihomo/domain/vendor-apple-noncn.txt": 117,
+        "shadowrocket/domain/vendor-apple-noncn.list": 189,
+        "shadowrocket/domainset/vendor-apple-noncn.list": 111
       },
       "clients": {
         "concord": "mihomo/domain/vendor-apple-noncn.mrs",
@@ -16233,7 +16305,7 @@
         ]
       },
       "composed_of": [],
-      "count": 7,
+      "count": 6,
       "files": [
         "mihomo/domain/vendor-apple-noncn.txt",
         "shadowrocket/domain/vendor-apple-noncn.list",
@@ -16243,7 +16315,7 @@
       "format": "mrs",
       "layer": 4,
       "license": "LicenseRef-MITNC-1.1",
-      "mrs_count": 7,
+      "mrs_count": 6,
       "optional": false,
       "polarity": "proxy",
       "recommended": "shadowrocket/domain/vendor-apple-noncn.list",
@@ -16315,6 +16387,74 @@
       "optional": false,
       "polarity": "proxy",
       "recommended": "shadowrocket/domain/vendor-google-noncn.list",
+      "tags": [],
+      "type": "domain"
+    },
+    "vendor-icloud": {
+      "behavior": "domain",
+      "bytes": {
+        "mihomo/domain/vendor-icloud.mrs": 148,
+        "mihomo/domain/vendor-icloud.txt": 119,
+        "shadowrocket/domain/vendor-icloud.list": 203,
+        "shadowrocket/domainset/vendor-icloud.list": 112
+      },
+      "clients": {
+        "concord": "mihomo/domain/vendor-icloud.mrs",
+        "mihomo": "mihomo/domain/vendor-icloud.mrs",
+        "shadowrocket": [
+          "shadowrocket/domain/vendor-icloud.list",
+          "shadowrocket/domainset/vendor-icloud.list"
+        ]
+      },
+      "composed_of": [],
+      "count": 7,
+      "files": [
+        "mihomo/domain/vendor-icloud.txt",
+        "shadowrocket/domain/vendor-icloud.list",
+        "shadowrocket/domainset/vendor-icloud.list",
+        "mihomo/domain/vendor-icloud.mrs"
+      ],
+      "format": "mrs",
+      "layer": 4,
+      "license": "LicenseRef-MITNC-1.1",
+      "mrs_count": 7,
+      "optional": false,
+      "polarity": "proxy",
+      "recommended": "shadowrocket/domain/vendor-icloud.list",
+      "tags": [],
+      "type": "domain"
+    },
+    "vendor-icloud-cn": {
+      "behavior": "domain",
+      "bytes": {
+        "mihomo/domain/vendor-icloud-cn.mrs": 112,
+        "mihomo/domain/vendor-icloud-cn.txt": 60,
+        "shadowrocket/domain/vendor-icloud-cn.list": 91,
+        "shadowrocket/domainset/vendor-icloud-cn.list": 58
+      },
+      "clients": {
+        "concord": "mihomo/domain/vendor-icloud-cn.mrs",
+        "mihomo": "mihomo/domain/vendor-icloud-cn.mrs",
+        "shadowrocket": [
+          "shadowrocket/domain/vendor-icloud-cn.list",
+          "shadowrocket/domainset/vendor-icloud-cn.list"
+        ]
+      },
+      "composed_of": [],
+      "count": 3,
+      "files": [
+        "mihomo/domain/vendor-icloud-cn.txt",
+        "shadowrocket/domain/vendor-icloud-cn.list",
+        "shadowrocket/domainset/vendor-icloud-cn.list",
+        "mihomo/domain/vendor-icloud-cn.mrs"
+      ],
+      "format": "mrs",
+      "layer": 4,
+      "license": "LicenseRef-MITNC-1.1",
+      "mrs_count": 3,
+      "optional": false,
+      "polarity": "direct",
+      "recommended": "shadowrocket/domain/vendor-icloud-cn.list",
       "tags": [],
       "type": "domain"
     },
@@ -16398,7 +16538,7 @@
       "url": "https://ftp.apnic.net/stats/apnic/2026/delegated-apnic-20261226.gz"
     },
     "bgptools": {
-      "sha256": "469c0304332768f6b4177cbf4fab07dcb2f4f042cc1a09bb14f79c617278d717",
+      "sha256": "597b3d796da0172af7099c5c17884606d673f7ae5310d3a698bcd3b91628ef20",
       "url": "https://bgp.tools/table.txt"
     },
     "cf4": {
@@ -16422,12 +16562,12 @@
       "url": "https://api.fastly.com/public-ip-list"
     },
     "hagezi_multi": {
-      "sha256": "9fd91b655144535c9dcd5569ff2b3583950f12f56b590a9a80fd077b60664b15",
-      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/02af329c15494abf313b6798c9a870bc05009e3b/wildcard/multi-onlydomains.txt"
+      "sha256": "27042f0caf419c3525f83b8ee09a0212a52a348acaf19308199d3e60f8a1efb3",
+      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/e3ecf06ea1f0fb55d552796dcfc1ac38c73a4bef/wildcard/multi-onlydomains.txt"
     },
     "operator": {
-      "sha256": "d21b8467c2d06a0de52d91646f7cdf943dfaef3ee5211219d595a900eb4de2c0",
-      "url": "https://github.com/gaoyifan/china-operator-ip/archive/d3b9d8d54f1394aa66e73f422cb9a2cb6e1c8687.tar.gz"
+      "sha256": "e8c4e70a651ce93db1c974aa6644b3362410cd82a7c778776a21e73053229bb4",
+      "url": "https://github.com/gaoyifan/china-operator-ip/archive/6666ecadb4f4742a342d73dc5a46a492f06a9a22.tar.gz"
     },
     "psl": {
       "sha256": "1e517643606d13f3eff2f0b10e76e2617a257784f0737cd1e75e11134b6b52c7",
