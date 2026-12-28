@@ -1,5 +1,5 @@
 {
-  "dlc_commit": "2c22408bf551d648cad456c14499ca7a508e8952",
+  "dlc_commit": "a7c1bf078fcf19d9853a74b913b1be8acbf2b9e6",
   "excluded_rules": [
     {
       "attrs": [],
@@ -1539,45 +1539,18 @@
     {
       "attrs": [],
       "kind": "domain",
-      "line": 8,
+      "line": 7,
       "package": "media-youtube",
       "reason": "unsafe-suffix",
       "source": "youtube",
       "value": "withyoutube.com"
     },
     {
-      "attrs": [],
-      "kind": "domain",
-      "line": 108,
-      "package": "media-youtube",
-      "reason": "unsafe-suffix",
-      "source": "youtube",
-      "value": "youtube.googleapis.com"
-    },
-    {
-      "attrs": [],
-      "kind": "domain",
-      "line": 166,
-      "package": "media-youtube",
-      "reason": "unsafe-suffix",
-      "source": "youtube",
-      "value": "youtubeembeddedplayer.googleapis.com"
-    },
-    {
-      "attrs": [],
-      "kind": "domain",
-      "line": 175,
-      "package": "media-youtube",
-      "reason": "unsafe-suffix",
-      "source": "youtube",
-      "value": "youtubei.googleapis.com"
-    },
-    {
       "attrs": [
         "ads"
       ],
       "kind": "domain",
-      "line": 184,
+      "line": 199,
       "package": "media-youtube",
       "reason": "attribute",
       "source": "youtube",
@@ -5475,7 +5448,25 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "google-deepmind",
+      "value": "stitch.google.com"
+    },
+    {
+      "attrs": [],
+      "kind": "domain",
+      "line": 90,
+      "package": "vendor-google-noncn",
+      "reason": "excluded-dlc",
+      "source": "google-deepmind",
       "value": "stitch.withgoogle.com"
+    },
+    {
+      "attrs": [],
+      "kind": "full",
+      "line": 91,
+      "package": "vendor-google-noncn",
+      "reason": "excluded-dlc",
+      "source": "google-deepmind",
+      "value": "stitch.googleapis.com"
     },
     {
       "attrs": [],
@@ -5677,7 +5668,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "wide-youtube.l.google.com"
+      "value": "withyoutube.com"
     },
     {
       "attrs": [],
@@ -5686,7 +5677,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "withyoutube.com"
+      "value": "youtu.be"
     },
     {
       "attrs": [],
@@ -5695,7 +5686,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtu.be"
+      "value": "youtube-3rd-party.com"
     },
     {
       "attrs": [],
@@ -5704,7 +5695,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube-3rd-party.com"
+      "value": "youtube-nocookie.com"
     },
     {
       "attrs": [],
@@ -5713,7 +5704,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube-nocookie.com"
+      "value": "youtube.ae"
     },
     {
       "attrs": [],
@@ -5722,7 +5713,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube-ui.l.google.com"
+      "value": "youtube.al"
     },
     {
       "attrs": [],
@@ -5731,7 +5722,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.ae"
+      "value": "youtube.am"
     },
     {
       "attrs": [],
@@ -5740,7 +5731,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.al"
+      "value": "youtube.at"
     },
     {
       "attrs": [],
@@ -5749,7 +5740,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.am"
+      "value": "youtube.az"
     },
     {
       "attrs": [],
@@ -5758,7 +5749,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.at"
+      "value": "youtube.ba"
     },
     {
       "attrs": [],
@@ -5767,7 +5758,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.az"
+      "value": "youtube.be"
     },
     {
       "attrs": [],
@@ -5776,7 +5767,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.ba"
+      "value": "youtube.bg"
     },
     {
       "attrs": [],
@@ -5785,7 +5776,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.be"
+      "value": "youtube.bh"
     },
     {
       "attrs": [],
@@ -5794,7 +5785,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.bg"
+      "value": "youtube.bo"
     },
     {
       "attrs": [],
@@ -5803,7 +5794,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.bh"
+      "value": "youtube.by"
     },
     {
       "attrs": [],
@@ -5812,7 +5803,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.bo"
+      "value": "youtube.ca"
     },
     {
       "attrs": [],
@@ -5821,7 +5812,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.by"
+      "value": "youtube.cat"
     },
     {
       "attrs": [],
@@ -5830,7 +5821,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.ca"
+      "value": "youtube.ch"
     },
     {
       "attrs": [],
@@ -5839,7 +5830,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.cat"
+      "value": "youtube.cl"
     },
     {
       "attrs": [],
@@ -5848,7 +5839,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.ch"
+      "value": "youtube.co"
     },
     {
       "attrs": [],
@@ -5857,7 +5848,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.cl"
+      "value": "youtube.co.ae"
     },
     {
       "attrs": [],
@@ -5866,7 +5857,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.co"
+      "value": "youtube.co.at"
     },
     {
       "attrs": [],
@@ -5875,7 +5866,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.co.ae"
+      "value": "youtube.co.cr"
     },
     {
       "attrs": [],
@@ -5884,7 +5875,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.co.at"
+      "value": "youtube.co.hu"
     },
     {
       "attrs": [],
@@ -5893,7 +5884,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.co.cr"
+      "value": "youtube.co.id"
     },
     {
       "attrs": [],
@@ -5902,7 +5893,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.co.hu"
+      "value": "youtube.co.il"
     },
     {
       "attrs": [],
@@ -5911,7 +5902,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.co.id"
+      "value": "youtube.co.in"
     },
     {
       "attrs": [],
@@ -5920,7 +5911,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.co.il"
+      "value": "youtube.co.it"
     },
     {
       "attrs": [],
@@ -5929,7 +5920,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.co.in"
+      "value": "youtube.co.jp"
     },
     {
       "attrs": [],
@@ -5938,7 +5929,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.co.jp"
+      "value": "youtube.co.ke"
     },
     {
       "attrs": [],
@@ -5947,7 +5938,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.co.ke"
+      "value": "youtube.co.kr"
     },
     {
       "attrs": [],
@@ -5956,7 +5947,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.co.kr"
+      "value": "youtube.co.ma"
     },
     {
       "attrs": [],
@@ -5965,7 +5956,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.co.ma"
+      "value": "youtube.co.me"
     },
     {
       "attrs": [],
@@ -5974,7 +5965,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.co.nz"
+      "value": "youtube.co.ni"
     },
     {
       "attrs": [],
@@ -5983,7 +5974,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.co.th"
+      "value": "youtube.co.nl"
     },
     {
       "attrs": [],
@@ -5992,7 +5983,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.co.tz"
+      "value": "youtube.co.nz"
     },
     {
       "attrs": [],
@@ -6001,7 +5992,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.co.ug"
+      "value": "youtube.co.rs"
     },
     {
       "attrs": [],
@@ -6010,7 +6001,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.co.uk"
+      "value": "youtube.co.th"
     },
     {
       "attrs": [],
@@ -6019,7 +6010,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.co.ve"
+      "value": "youtube.co.tz"
     },
     {
       "attrs": [],
@@ -6028,7 +6019,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.co.za"
+      "value": "youtube.co.ug"
     },
     {
       "attrs": [],
@@ -6037,7 +6028,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.co.zw"
+      "value": "youtube.co.uk"
     },
     {
       "attrs": [],
@@ -6046,7 +6037,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com"
+      "value": "youtube.co.ve"
     },
     {
       "attrs": [],
@@ -6055,7 +6046,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com.ar"
+      "value": "youtube.co.za"
     },
     {
       "attrs": [],
@@ -6064,7 +6055,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com.au"
+      "value": "youtube.co.zw"
     },
     {
       "attrs": [],
@@ -6073,7 +6064,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com.az"
+      "value": "youtube.com"
     },
     {
       "attrs": [],
@@ -6082,7 +6073,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com.bd"
+      "value": "youtube.com.ar"
     },
     {
       "attrs": [],
@@ -6091,7 +6082,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com.bh"
+      "value": "youtube.com.au"
     },
     {
       "attrs": [],
@@ -6100,7 +6091,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com.bo"
+      "value": "youtube.com.az"
     },
     {
       "attrs": [],
@@ -6109,7 +6100,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com.br"
+      "value": "youtube.com.bd"
     },
     {
       "attrs": [],
@@ -6118,7 +6109,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com.by"
+      "value": "youtube.com.bh"
     },
     {
       "attrs": [],
@@ -6127,7 +6118,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com.co"
+      "value": "youtube.com.bo"
     },
     {
       "attrs": [],
@@ -6136,7 +6127,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com.do"
+      "value": "youtube.com.br"
     },
     {
       "attrs": [],
@@ -6145,7 +6136,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com.ec"
+      "value": "youtube.com.by"
     },
     {
       "attrs": [],
@@ -6154,7 +6145,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com.ee"
+      "value": "youtube.com.co"
     },
     {
       "attrs": [],
@@ -6163,7 +6154,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com.eg"
+      "value": "youtube.com.cy"
     },
     {
       "attrs": [],
@@ -6172,7 +6163,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com.es"
+      "value": "youtube.com.do"
     },
     {
       "attrs": [],
@@ -6181,7 +6172,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com.gh"
+      "value": "youtube.com.ec"
     },
     {
       "attrs": [],
@@ -6190,7 +6181,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com.gr"
+      "value": "youtube.com.ee"
     },
     {
       "attrs": [],
@@ -6199,7 +6190,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com.gt"
+      "value": "youtube.com.eg"
     },
     {
       "attrs": [],
@@ -6208,7 +6199,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com.hk"
+      "value": "youtube.com.es"
     },
     {
       "attrs": [],
@@ -6217,7 +6208,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com.hn"
+      "value": "youtube.com.gh"
     },
     {
       "attrs": [],
@@ -6226,7 +6217,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com.hr"
+      "value": "youtube.com.gr"
     },
     {
       "attrs": [],
@@ -6235,7 +6226,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com.jm"
+      "value": "youtube.com.gt"
     },
     {
       "attrs": [],
@@ -6244,7 +6235,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com.jo"
+      "value": "youtube.com.hk"
     },
     {
       "attrs": [],
@@ -6253,7 +6244,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com.kw"
+      "value": "youtube.com.hn"
     },
     {
       "attrs": [],
@@ -6262,7 +6253,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com.lb"
+      "value": "youtube.com.hr"
     },
     {
       "attrs": [],
@@ -6271,7 +6262,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com.lv"
+      "value": "youtube.com.jm"
     },
     {
       "attrs": [],
@@ -6280,7 +6271,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com.ly"
+      "value": "youtube.com.jo"
     },
     {
       "attrs": [],
@@ -6289,7 +6280,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com.mk"
+      "value": "youtube.com.kh"
     },
     {
       "attrs": [],
@@ -6298,7 +6289,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com.mt"
+      "value": "youtube.com.kw"
     },
     {
       "attrs": [],
@@ -6307,7 +6298,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com.mx"
+      "value": "youtube.com.lb"
     },
     {
       "attrs": [],
@@ -6316,7 +6307,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com.my"
+      "value": "youtube.com.lv"
     },
     {
       "attrs": [],
@@ -6325,7 +6316,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com.ng"
+      "value": "youtube.com.ly"
     },
     {
       "attrs": [],
@@ -6334,7 +6325,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com.ni"
+      "value": "youtube.com.mk"
     },
     {
       "attrs": [],
@@ -6343,7 +6334,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com.om"
+      "value": "youtube.com.mt"
     },
     {
       "attrs": [],
@@ -6352,7 +6343,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com.pa"
+      "value": "youtube.com.mx"
     },
     {
       "attrs": [],
@@ -6361,7 +6352,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com.pe"
+      "value": "youtube.com.my"
     },
     {
       "attrs": [],
@@ -6370,7 +6361,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com.ph"
+      "value": "youtube.com.ng"
     },
     {
       "attrs": [],
@@ -6379,7 +6370,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com.pk"
+      "value": "youtube.com.ni"
     },
     {
       "attrs": [],
@@ -6388,7 +6379,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com.pt"
+      "value": "youtube.com.om"
     },
     {
       "attrs": [],
@@ -6397,7 +6388,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com.py"
+      "value": "youtube.com.pa"
     },
     {
       "attrs": [],
@@ -6406,7 +6397,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com.qa"
+      "value": "youtube.com.pe"
     },
     {
       "attrs": [],
@@ -6415,7 +6406,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com.ro"
+      "value": "youtube.com.ph"
     },
     {
       "attrs": [],
@@ -6424,7 +6415,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com.sa"
+      "value": "youtube.com.pk"
     },
     {
       "attrs": [],
@@ -6433,7 +6424,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com.sg"
+      "value": "youtube.com.pt"
     },
     {
       "attrs": [],
@@ -6442,7 +6433,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com.sv"
+      "value": "youtube.com.py"
     },
     {
       "attrs": [],
@@ -6451,7 +6442,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com.tn"
+      "value": "youtube.com.qa"
     },
     {
       "attrs": [],
@@ -6460,7 +6451,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com.tr"
+      "value": "youtube.com.ro"
     },
     {
       "attrs": [],
@@ -6469,7 +6460,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com.tw"
+      "value": "youtube.com.sa"
     },
     {
       "attrs": [],
@@ -6478,7 +6469,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com.ua"
+      "value": "youtube.com.sg"
     },
     {
       "attrs": [],
@@ -6487,7 +6478,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com.uy"
+      "value": "youtube.com.sv"
     },
     {
       "attrs": [],
@@ -6496,7 +6487,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.com.ve"
+      "value": "youtube.com.tn"
     },
     {
       "attrs": [],
@@ -6505,7 +6496,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.cr"
+      "value": "youtube.com.tr"
     },
     {
       "attrs": [],
@@ -6514,7 +6505,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.cz"
+      "value": "youtube.com.tw"
     },
     {
       "attrs": [],
@@ -6523,7 +6514,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.de"
+      "value": "youtube.com.ua"
     },
     {
       "attrs": [],
@@ -6532,7 +6523,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.dk"
+      "value": "youtube.com.uy"
     },
     {
       "attrs": [],
@@ -6541,7 +6532,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.ee"
+      "value": "youtube.com.ve"
     },
     {
       "attrs": [],
@@ -6550,7 +6541,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.es"
+      "value": "youtube.cr"
     },
     {
       "attrs": [],
@@ -6559,7 +6550,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.fi"
+      "value": "youtube.cz"
     },
     {
       "attrs": [],
@@ -6568,7 +6559,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.fr"
+      "value": "youtube.de"
     },
     {
       "attrs": [],
@@ -6577,7 +6568,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.ge"
+      "value": "youtube.dk"
     },
     {
       "attrs": [],
@@ -6586,7 +6577,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.googleapis.com"
+      "value": "youtube.ec"
     },
     {
       "attrs": [],
@@ -6595,7 +6586,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.gr"
+      "value": "youtube.ee"
     },
     {
       "attrs": [],
@@ -6604,7 +6595,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.gt"
+      "value": "youtube.es"
     },
     {
       "attrs": [],
@@ -6613,7 +6604,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.hk"
+      "value": "youtube.fi"
     },
     {
       "attrs": [],
@@ -6622,7 +6613,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.hr"
+      "value": "youtube.fr"
     },
     {
       "attrs": [],
@@ -6631,7 +6622,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.hu"
+      "value": "youtube.ge"
     },
     {
       "attrs": [],
@@ -6640,7 +6631,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.ie"
+      "value": "youtube.gr"
     },
     {
       "attrs": [],
@@ -6649,7 +6640,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.in"
+      "value": "youtube.gt"
     },
     {
       "attrs": [],
@@ -6658,7 +6649,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.iq"
+      "value": "youtube.hk"
     },
     {
       "attrs": [],
@@ -6667,7 +6658,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.is"
+      "value": "youtube.hn"
     },
     {
       "attrs": [],
@@ -6676,7 +6667,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.it"
+      "value": "youtube.hr"
     },
     {
       "attrs": [],
@@ -6685,7 +6676,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.jo"
+      "value": "youtube.hu"
     },
     {
       "attrs": [],
@@ -6694,7 +6685,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.jp"
+      "value": "youtube.id"
     },
     {
       "attrs": [],
@@ -6703,7 +6694,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.kr"
+      "value": "youtube.ie"
     },
     {
       "attrs": [],
@@ -6712,7 +6703,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.kz"
+      "value": "youtube.in"
     },
     {
       "attrs": [],
@@ -6721,7 +6712,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.la"
+      "value": "youtube.iq"
     },
     {
       "attrs": [],
@@ -6730,7 +6721,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.lk"
+      "value": "youtube.is"
     },
     {
       "attrs": [],
@@ -6739,7 +6730,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.lt"
+      "value": "youtube.it"
     },
     {
       "attrs": [],
@@ -6748,7 +6739,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.lu"
+      "value": "youtube.jo"
     },
     {
       "attrs": [],
@@ -6757,7 +6748,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.lv"
+      "value": "youtube.jp"
     },
     {
       "attrs": [],
@@ -6766,7 +6757,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.ly"
+      "value": "youtube.kr"
     },
     {
       "attrs": [],
@@ -6775,7 +6766,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.ma"
+      "value": "youtube.kz"
     },
     {
       "attrs": [],
@@ -6784,7 +6775,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.md"
+      "value": "youtube.la"
     },
     {
       "attrs": [],
@@ -6793,7 +6784,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.me"
+      "value": "youtube.li"
     },
     {
       "attrs": [],
@@ -6802,7 +6793,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.mk"
+      "value": "youtube.lk"
     },
     {
       "attrs": [],
@@ -6811,7 +6802,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.mn"
+      "value": "youtube.lt"
     },
     {
       "attrs": [],
@@ -6820,7 +6811,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.mx"
+      "value": "youtube.lu"
     },
     {
       "attrs": [],
@@ -6829,7 +6820,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.my"
+      "value": "youtube.lv"
     },
     {
       "attrs": [],
@@ -6838,7 +6829,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.ng"
+      "value": "youtube.ly"
     },
     {
       "attrs": [],
@@ -6847,7 +6838,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.ni"
+      "value": "youtube.ma"
     },
     {
       "attrs": [],
@@ -6856,7 +6847,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.nl"
+      "value": "youtube.md"
     },
     {
       "attrs": [],
@@ -6865,7 +6856,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.no"
+      "value": "youtube.me"
     },
     {
       "attrs": [],
@@ -6874,7 +6865,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.pa"
+      "value": "youtube.mk"
     },
     {
       "attrs": [],
@@ -6883,7 +6874,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.pe"
+      "value": "youtube.mn"
     },
     {
       "attrs": [],
@@ -6892,7 +6883,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.ph"
+      "value": "youtube.mx"
     },
     {
       "attrs": [],
@@ -6901,7 +6892,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.pk"
+      "value": "youtube.my"
     },
     {
       "attrs": [],
@@ -6910,7 +6901,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.pl"
+      "value": "youtube.ng"
     },
     {
       "attrs": [],
@@ -6919,7 +6910,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.pr"
+      "value": "youtube.ni"
     },
     {
       "attrs": [],
@@ -6928,7 +6919,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.pt"
+      "value": "youtube.nl"
     },
     {
       "attrs": [],
@@ -6937,7 +6928,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.qa"
+      "value": "youtube.no"
     },
     {
       "attrs": [],
@@ -6946,7 +6937,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.ro"
+      "value": "youtube.pa"
     },
     {
       "attrs": [],
@@ -6955,7 +6946,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.rs"
+      "value": "youtube.pe"
     },
     {
       "attrs": [],
@@ -6964,7 +6955,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.ru"
+      "value": "youtube.ph"
     },
     {
       "attrs": [],
@@ -6973,7 +6964,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.sa"
+      "value": "youtube.pk"
     },
     {
       "attrs": [],
@@ -6982,7 +6973,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.se"
+      "value": "youtube.pl"
     },
     {
       "attrs": [],
@@ -6991,7 +6982,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.sg"
+      "value": "youtube.pr"
     },
     {
       "attrs": [],
@@ -7000,7 +6991,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.si"
+      "value": "youtube.pt"
     },
     {
       "attrs": [],
@@ -7009,7 +7000,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.sk"
+      "value": "youtube.qa"
     },
     {
       "attrs": [],
@@ -7018,7 +7009,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.sn"
+      "value": "youtube.ro"
     },
     {
       "attrs": [],
@@ -7027,7 +7018,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.soy"
+      "value": "youtube.rs"
     },
     {
       "attrs": [],
@@ -7036,7 +7027,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.sv"
+      "value": "youtube.ru"
     },
     {
       "attrs": [],
@@ -7045,7 +7036,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.tn"
+      "value": "youtube.sa"
     },
     {
       "attrs": [],
@@ -7054,7 +7045,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.tv"
+      "value": "youtube.se"
     },
     {
       "attrs": [],
@@ -7063,7 +7054,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.ua"
+      "value": "youtube.sg"
     },
     {
       "attrs": [],
@@ -7072,7 +7063,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.ug"
+      "value": "youtube.si"
     },
     {
       "attrs": [],
@@ -7081,7 +7072,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.uy"
+      "value": "youtube.sk"
     },
     {
       "attrs": [],
@@ -7090,7 +7081,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtube.vn"
+      "value": "youtube.sn"
     },
     {
       "attrs": [],
@@ -7099,7 +7090,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtubeeducation.com"
+      "value": "youtube.soy"
     },
     {
       "attrs": [],
@@ -7108,7 +7099,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtubeembeddedplayer.googleapis.com"
+      "value": "youtube.sv"
     },
     {
       "attrs": [],
@@ -7117,7 +7108,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtubefanfest.com"
+      "value": "youtube.tn"
     },
     {
       "attrs": [],
@@ -7126,7 +7117,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtubegaming.com"
+      "value": "youtube.tv"
     },
     {
       "attrs": [],
@@ -7135,7 +7126,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtubego.co.id"
+      "value": "youtube.ua"
     },
     {
       "attrs": [],
@@ -7144,7 +7135,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtubego.co.in"
+      "value": "youtube.ug"
     },
     {
       "attrs": [],
@@ -7153,7 +7144,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtubego.com"
+      "value": "youtube.uy"
     },
     {
       "attrs": [],
@@ -7162,7 +7153,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtubego.com.br"
+      "value": "youtube.vn"
     },
     {
       "attrs": [],
@@ -7171,7 +7162,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtubego.id"
+      "value": "youtubebrandcast.com"
     },
     {
       "attrs": [],
@@ -7180,7 +7171,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtubego.in"
+      "value": "youtubeeducation.com"
     },
     {
       "attrs": [],
@@ -7189,7 +7180,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtubei.googleapis.com"
+      "value": "youtubefanfest.com"
     },
     {
       "attrs": [],
@@ -7198,7 +7189,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtubekids.com"
+      "value": "youtubegaming.com"
     },
     {
       "attrs": [],
@@ -7207,7 +7198,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "youtubemobilesupport.com"
+      "value": "youtubego.co.id"
     },
     {
       "attrs": [],
@@ -7216,7 +7207,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
-      "value": "yt.be"
+      "value": "youtubego.co.in"
     },
     {
       "attrs": [],
@@ -7225,12 +7216,147 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
+      "value": "youtubego.com"
+    },
+    {
+      "attrs": [],
+      "kind": "domain",
+      "line": 180,
+      "package": "vendor-google-noncn",
+      "reason": "excluded-dlc",
+      "source": "youtube",
+      "value": "youtubego.com.br"
+    },
+    {
+      "attrs": [],
+      "kind": "domain",
+      "line": 181,
+      "package": "vendor-google-noncn",
+      "reason": "excluded-dlc",
+      "source": "youtube",
+      "value": "youtubego.id"
+    },
+    {
+      "attrs": [],
+      "kind": "domain",
+      "line": 182,
+      "package": "vendor-google-noncn",
+      "reason": "excluded-dlc",
+      "source": "youtube",
+      "value": "youtubego.in"
+    },
+    {
+      "attrs": [],
+      "kind": "domain",
+      "line": 183,
+      "package": "vendor-google-noncn",
+      "reason": "excluded-dlc",
+      "source": "youtube",
+      "value": "youtubekids.com"
+    },
+    {
+      "attrs": [],
+      "kind": "domain",
+      "line": 184,
+      "package": "vendor-google-noncn",
+      "reason": "excluded-dlc",
+      "source": "youtube",
+      "value": "youtubemobilesupport.com"
+    },
+    {
+      "attrs": [],
+      "kind": "domain",
+      "line": 185,
+      "package": "vendor-google-noncn",
+      "reason": "excluded-dlc",
+      "source": "youtube",
+      "value": "youtubemusic.com"
+    },
+    {
+      "attrs": [],
+      "kind": "domain",
+      "line": 186,
+      "package": "vendor-google-noncn",
+      "reason": "excluded-dlc",
+      "source": "youtube",
+      "value": "youtubetv.com"
+    },
+    {
+      "attrs": [],
+      "kind": "domain",
+      "line": 187,
+      "package": "vendor-google-noncn",
+      "reason": "excluded-dlc",
+      "source": "youtube",
+      "value": "yt.be"
+    },
+    {
+      "attrs": [],
+      "kind": "domain",
+      "line": 188,
+      "package": "vendor-google-noncn",
+      "reason": "excluded-dlc",
+      "source": "youtube",
       "value": "ytimg.com"
     },
     {
       "attrs": [],
       "kind": "full",
-      "line": 181,
+      "line": 190,
+      "package": "vendor-google-noncn",
+      "reason": "excluded-dlc",
+      "source": "youtube",
+      "value": "jnn-pa.googleapis.com"
+    },
+    {
+      "attrs": [],
+      "kind": "full",
+      "line": 191,
+      "package": "vendor-google-noncn",
+      "reason": "excluded-dlc",
+      "source": "youtube",
+      "value": "wide-youtube.l.google.com"
+    },
+    {
+      "attrs": [],
+      "kind": "full",
+      "line": 192,
+      "package": "vendor-google-noncn",
+      "reason": "excluded-dlc",
+      "source": "youtube",
+      "value": "youtube-ui.l.google.com"
+    },
+    {
+      "attrs": [],
+      "kind": "full",
+      "line": 193,
+      "package": "vendor-google-noncn",
+      "reason": "excluded-dlc",
+      "source": "youtube",
+      "value": "youtube.googleapis.com"
+    },
+    {
+      "attrs": [],
+      "kind": "full",
+      "line": 194,
+      "package": "vendor-google-noncn",
+      "reason": "excluded-dlc",
+      "source": "youtube",
+      "value": "youtubeembeddedplayer.googleapis.com"
+    },
+    {
+      "attrs": [],
+      "kind": "full",
+      "line": 195,
+      "package": "vendor-google-noncn",
+      "reason": "excluded-dlc",
+      "source": "youtube",
+      "value": "youtubei.googleapis.com"
+    },
+    {
+      "attrs": [],
+      "kind": "full",
+      "line": 196,
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
@@ -7241,7 +7367,7 @@
         "ads"
       ],
       "kind": "domain",
-      "line": 184,
+      "line": 199,
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube",
@@ -10284,12 +10410,12 @@
   "exclusion_counts": {
     "attribute": 455,
     "excluded": 3,
-    "excluded-dlc": 422,
-    "protected": 10817,
+    "excluded-dlc": 439,
+    "protected": 10857,
     "psl-exact": 12,
     "regexp": 12,
-    "reject-priority": 190,
-    "unsafe-suffix": 6037
+    "reject-priority": 188,
+    "unsafe-suffix": 5997
   },
   "exclusion_summary": [
     {
@@ -10623,7 +10749,7 @@
       "source": "youtube"
     },
     {
-      "count": 5,
+      "count": 2,
       "package": "media-youtube",
       "reason": "unsafe-suffix",
       "source": "youtube"
@@ -10635,13 +10761,13 @@
       "source": "tiktok"
     },
     {
-      "count": 41,
+      "count": 46,
       "package": "reject-ads",
       "reason": "protected",
       "source": "custom:reject-must-not-block"
     },
     {
-      "count": 10638,
+      "count": 10673,
       "package": "reject-ads",
       "reason": "protected",
       "source": "functional-packages"
@@ -10659,7 +10785,7 @@
       "source": "ookla-speedtest"
     },
     {
-      "count": 26,
+      "count": 24,
       "package": "reject-ads",
       "reason": "reject-priority",
       "source": "reject-httpdns"
@@ -10677,7 +10803,7 @@
       "source": "block:anti_ad"
     },
     {
-      "count": 4508,
+      "count": 4471,
       "package": "reject-ads",
       "reason": "unsafe-suffix",
       "source": "block:hagezi_multi"
@@ -10755,13 +10881,13 @@
       "source": "blogspot"
     },
     {
-      "count": 61,
+      "count": 63,
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "google-deepmind"
     },
     {
-      "count": 179,
+      "count": 194,
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "youtube"
@@ -11092,6 +11218,11 @@
     {
       "overrides": "vendor-google-noncn",
       "package": "ai",
+      "witness": "stitch.google.com"
+    },
+    {
+      "overrides": "vendor-google-noncn",
+      "package": "ai",
       "witness": "webchannel-alkalimakersuite-pa.clients.google.com"
     },
     {
@@ -11268,6 +11399,11 @@
       "overrides": "vendor-google-noncn",
       "package": "ai-google",
       "witness": "opal.google.com"
+    },
+    {
+      "overrides": "vendor-google-noncn",
+      "package": "ai-google",
+      "witness": "stitch.google.com"
     },
     {
       "overrides": "vendor-google-noncn",
@@ -14565,11 +14701,11 @@
     "ai": {
       "behavior": "domain",
       "bytes": {
-        "mihomo/domain/ai.mrs": 1911,
-        "mihomo/domain/ai.txt": 3661,
-        "shadowrocket/bundle/ai.list": 5449,
-        "shadowrocket/domain/ai.list": 5449,
-        "shadowrocket/domainset/ai.list": 3547
+        "mihomo/domain/ai.mrs": 1923,
+        "mihomo/domain/ai.txt": 3703,
+        "shadowrocket/bundle/ai.list": 5510,
+        "shadowrocket/domain/ai.list": 5510,
+        "shadowrocket/domainset/ai.list": 3588
       },
       "clients": {
         "concord": "mihomo/domain/ai.mrs",
@@ -14588,7 +14724,7 @@
         "ai-other",
         "ai-xai"
       ],
-      "count": 174,
+      "count": 176,
       "files": [
         "mihomo/domain/ai.txt",
         "shadowrocket/domain/ai.list",
@@ -14599,7 +14735,7 @@
       "format": "mrs",
       "layer": 3,
       "license": "LicenseRef-MITNC-1.1 AND MIT",
-      "mrs_count": 174,
+      "mrs_count": 176,
       "optional": false,
       "polarity": "proxy",
       "recommended": "shadowrocket/domain/ai.list",
@@ -14747,10 +14883,10 @@
     "ai-google": {
       "behavior": "domain",
       "bytes": {
-        "mihomo/domain/ai-google.mrs": 798,
-        "mihomo/domain/ai-google.txt": 1770,
-        "shadowrocket/domain/ai-google.list": 2379,
-        "shadowrocket/domainset/ai-google.list": 1742
+        "mihomo/domain/ai-google.mrs": 814,
+        "mihomo/domain/ai-google.txt": 1812,
+        "shadowrocket/domain/ai-google.list": 2440,
+        "shadowrocket/domainset/ai-google.list": 1783
       },
       "clients": {
         "concord": "mihomo/domain/ai-google.mrs",
@@ -14761,7 +14897,7 @@
         ]
       },
       "composed_of": [],
-      "count": 67,
+      "count": 69,
       "files": [
         "mihomo/domain/ai-google.txt",
         "shadowrocket/domain/ai-google.list",
@@ -14771,7 +14907,7 @@
       "format": "mrs",
       "layer": 3,
       "license": "LicenseRef-MITNC-1.1 AND MIT",
-      "mrs_count": 67,
+      "mrs_count": 69,
       "optional": false,
       "polarity": "proxy",
       "recommended": "shadowrocket/domain/ai-google.list",
@@ -15096,10 +15232,10 @@
     "cn-lite": {
       "behavior": "domain",
       "bytes": {
-        "mihomo/domain/cn-lite.mrs": 19598,
-        "mihomo/domain/cn-lite.txt": 42889,
-        "shadowrocket/domain/cn-lite.list": 77808,
-        "shadowrocket/domainset/cn-lite.list": 39982
+        "mihomo/domain/cn-lite.mrs": 19583,
+        "mihomo/domain/cn-lite.txt": 42939,
+        "shadowrocket/domain/cn-lite.list": 77918,
+        "shadowrocket/domainset/cn-lite.list": 40027
       },
       "clients": {
         "concord": "mihomo/domain/cn-lite.mrs",
@@ -15110,7 +15246,7 @@
         ]
       },
       "composed_of": [],
-      "count": 2912,
+      "count": 2917,
       "files": [
         "mihomo/domain/cn-lite.txt",
         "shadowrocket/domain/cn-lite.list",
@@ -15120,7 +15256,7 @@
       "format": "mrs",
       "layer": 7,
       "license": "LicenseRef-MITNC-1.1 AND LicenseRef-Tranco AND MIT AND WTFPL",
-      "mrs_count": 2912,
+      "mrs_count": 2917,
       "optional": false,
       "polarity": "direct",
       "recommended": "shadowrocket/domain/cn-lite.list",
@@ -15545,11 +15681,11 @@
     "media": {
       "behavior": "domain",
       "bytes": {
-        "mihomo/domain/media.mrs": 6127,
-        "mihomo/domain/media.txt": 11141,
-        "shadowrocket/bundle/media.list": 18243,
-        "shadowrocket/domain/media.list": 18243,
-        "shadowrocket/domainset/media.list": 10590
+        "mihomo/domain/media.mrs": 6254,
+        "mihomo/domain/media.txt": 11383,
+        "shadowrocket/bundle/media.list": 18650,
+        "shadowrocket/domain/media.list": 18650,
+        "shadowrocket/domainset/media.list": 10820
       },
       "clients": {
         "concord": "mihomo/domain/media.mrs",
@@ -15571,7 +15707,7 @@
         "media-tiktok",
         "media-youtube"
       ],
-      "count": 621,
+      "count": 636,
       "files": [
         "mihomo/domain/media.txt",
         "shadowrocket/domain/media.list",
@@ -15582,7 +15718,7 @@
       "format": "mrs",
       "layer": 4,
       "license": "LicenseRef-MITNC-1.1 AND MIT",
-      "mrs_count": 621,
+      "mrs_count": 636,
       "optional": false,
       "polarity": "proxy",
       "recommended": "shadowrocket/domain/media.list",
@@ -15864,10 +16000,10 @@
     "media-youtube": {
       "behavior": "domain",
       "bytes": {
-        "mihomo/domain/media-youtube.mrs": 1330,
-        "mihomo/domain/media-youtube.txt": 2705,
-        "shadowrocket/domain/media-youtube.list": 4785,
-        "shadowrocket/domainset/media-youtube.list": 2534
+        "mihomo/domain/media-youtube.mrs": 1434,
+        "mihomo/domain/media-youtube.txt": 2947,
+        "shadowrocket/domain/media-youtube.list": 5192,
+        "shadowrocket/domainset/media-youtube.list": 2764
       },
       "clients": {
         "concord": "mihomo/domain/media-youtube.mrs",
@@ -15878,7 +16014,7 @@
         ]
       },
       "composed_of": [],
-      "count": 175,
+      "count": 190,
       "files": [
         "mihomo/domain/media-youtube.txt",
         "shadowrocket/domain/media-youtube.list",
@@ -15888,7 +16024,7 @@
       "format": "mrs",
       "layer": 4,
       "license": "LicenseRef-MITNC-1.1 AND MIT",
-      "mrs_count": 175,
+      "mrs_count": 190,
       "optional": false,
       "polarity": "proxy",
       "recommended": "shadowrocket/domain/media-youtube.list",
@@ -16035,11 +16171,11 @@
     "reject-ads": {
       "behavior": "domain",
       "bytes": {
-        "mihomo/domain/reject-ads.mrs": 1942970,
-        "mihomo/domain/reject-ads.txt": 4662239,
-        "shadowrocket/domainset/reject-ads-2.list": 2055987,
-        "shadowrocket/domainset/reject-ads-3.list": 391603,
-        "shadowrocket/domainset/reject-ads.list": 1994216
+        "mihomo/domain/reject-ads.mrs": 1947339,
+        "mihomo/domain/reject-ads.txt": 4674324,
+        "shadowrocket/domainset/reject-ads-2.list": 2054731,
+        "shadowrocket/domainset/reject-ads-3.list": 404551,
+        "shadowrocket/domainset/reject-ads.list": 1993972
       },
       "clients": {
         "concord": "mihomo/domain/reject-ads.mrs",
@@ -16051,7 +16187,7 @@
         ]
       },
       "composed_of": [],
-      "count": 220433,
+      "count": 221070,
       "domainset_parts": [
         "shadowrocket/domainset/reject-ads.list",
         "shadowrocket/domainset/reject-ads-2.list",
@@ -16068,7 +16204,7 @@
       "layer": 3,
       "license": "GPL-3.0-only",
       "mobile_alternative": "reject-ads-lite",
-      "mrs_count": 220433,
+      "mrs_count": 221070,
       "optional": true,
       "polarity": "reject",
       "recommended": "shadowrocket/domainset/reject-ads.list",
@@ -16084,10 +16220,10 @@
     "reject-ads-lite": {
       "behavior": "domain",
       "bytes": {
-        "mihomo/domain/reject-ads-lite.mrs": 30100,
-        "mihomo/domain/reject-ads-lite.txt": 60087,
-        "shadowrocket/domain/reject-ads-lite.list": 104781,
-        "shadowrocket/domainset/reject-ads-lite.list": 56415
+        "mihomo/domain/reject-ads-lite.mrs": 30129,
+        "mihomo/domain/reject-ads-lite.txt": 60380,
+        "shadowrocket/domain/reject-ads-lite.list": 105302,
+        "shadowrocket/domainset/reject-ads-lite.list": 56689
       },
       "clients": {
         "concord": "mihomo/domain/reject-ads-lite.mrs",
@@ -16098,7 +16234,7 @@
         ]
       },
       "composed_of": [],
-      "count": 3762,
+      "count": 3781,
       "files": [
         "mihomo/domain/reject-ads-lite.txt",
         "shadowrocket/domain/reject-ads-lite.list",
@@ -16108,7 +16244,7 @@
       "format": "mrs",
       "layer": 3,
       "license": "GPL-3.0-only",
-      "mrs_count": 3762,
+      "mrs_count": 3781,
       "optional": true,
       "polarity": "reject",
       "recommended": "shadowrocket/domain/reject-ads-lite.list",
@@ -16534,11 +16670,11 @@
       "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/87ecaab199af369ead068829dae9f2e950e86365/anti-ad-domains.txt"
     },
     "apnic": {
-      "sha256": "547733d58ae0e4bd0d650664e1632a9d6db85aaa90a4173d4b228edcc832efcc",
-      "url": "https://ftp.apnic.net/stats/apnic/2026/delegated-apnic-20261226.gz"
+      "sha256": "8758dc9e90a6e1f3dce878235754bf8477c50c74413a03d16399c6af39dd50ee",
+      "url": "https://ftp.apnic.net/stats/apnic/2026/delegated-apnic-20261227.gz"
     },
     "bgptools": {
-      "sha256": "597b3d796da0172af7099c5c17884606d673f7ae5310d3a698bcd3b91628ef20",
+      "sha256": "1a5956e28c1fcd4f2723534b2dee8b07ee59652c6fc4a35c7ef7927804a61158",
       "url": "https://bgp.tools/table.txt"
     },
     "cf4": {
@@ -16550,8 +16686,8 @@
       "url": "https://www.cloudflare.com/ips-v6"
     },
     "dlc": {
-      "sha256": "37cc894226be084796de1a7b67ecaf4c550a5c05d915eb8778cb871fd4a20096",
-      "url": "https://github.com/v2fly/domain-list-community/archive/2c22408bf551d648cad456c14499ca7a508e8952.tar.gz"
+      "sha256": "c815d0f19c7d23945018c9cff1bd29d4ce31e2b06f4dd75a4ec1aab5e7786924",
+      "url": "https://github.com/v2fly/domain-list-community/archive/a7c1bf078fcf19d9853a74b913b1be8acbf2b9e6.tar.gz"
     },
     "dnsmasq": {
       "sha256": "0e1cedaab3d657d00ca72ef0e6816314906f2bffeca18f227a84e1ae3f4d63c9",
@@ -16562,8 +16698,8 @@
       "url": "https://api.fastly.com/public-ip-list"
     },
     "hagezi_multi": {
-      "sha256": "27042f0caf419c3525f83b8ee09a0212a52a348acaf19308199d3e60f8a1efb3",
-      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/e3ecf06ea1f0fb55d552796dcfc1ac38c73a4bef/wildcard/multi-onlydomains.txt"
+      "sha256": "b208bcf7739705cbea9ffe0c90907588025b79fd84d62ca34cfb6011d924d930",
+      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/8c91a7b252da73bbb8ab1449f8e6e377c1de55bd/wildcard/multi-onlydomains.txt"
     },
     "operator": {
       "sha256": "e8c4e70a651ce93db1c974aa6644b3362410cd82a7c778776a21e73053229bb4",
@@ -16582,8 +16718,8 @@
       "url": "https://core.telegram.org/resources/cidr.txt"
     },
     "tranco": {
-      "sha256": "49e64da4cc20c6e6fd1948a5ea55e4689e3cfa80fce937e98121e00d71945013",
-      "url": "https://tranco-list.eu/download/49PKX/1000000"
+      "sha256": "979519fc3eea1f1f42606e97da383dfff8457267c6c965f03ac700078d19beab",
+      "url": "https://tranco-list.eu/download/X8LJN/1000000"
     },
     "v4": {
       "sha256": "eb6a86019369dfaa928ce6122a9ffa64a60478654ea3122efd146892695d955b",

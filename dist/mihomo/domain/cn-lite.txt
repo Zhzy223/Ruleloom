@@ -169,7 +169,6 @@
 +.accio.com
 +.account.htcvive.com
 +.acfun.cn
-+.activity-wbsj.com
 +.addpv.com
 +.adkwai.com
 +.admile.xyz
@@ -316,6 +315,7 @@ app.moegirl.org.cn
 +.avaryholding.com
 +.avatar.razerzone.com
 +.avlyun.com
++.awsdns-cn-00.com
 +.awsdns-cn-00.net
 +.awsdns-cn-01.biz
 +.awsdns-cn-03.biz
@@ -325,7 +325,6 @@ app.moegirl.org.cn
 +.awsdns-cn-06.net
 +.awsdns-cn-07.biz
 +.awsdns-cn-07.com
-+.awsdns-cn-09.biz
 +.awsdns-cn-10.com
 +.awsdns-cn-11.biz
 +.awsdns-cn-11.com
@@ -396,7 +395,6 @@ app.moegirl.org.cn
 +.awsdns-cn-52.com
 +.awsdns-cn-52.net
 +.awsdns-cn-53.com
-+.awsdns-cn-54.biz
 +.awsdns-cn-54.net
 +.awsdns-cn-55.biz
 +.awsdns-cn-55.com
@@ -1061,6 +1059,7 @@ app.moegirl.org.cn
 +.eefocus.com
 +.eeo.com.cn
 +.effirst.com
++.ehsy.com
 +.ejoy.com
 +.ele.me
 +.elecfans.com
@@ -1241,6 +1240,7 @@ app.moegirl.org.cn
 +.guazi.com
 +.guidechem.com
 +.guokr.com
++.gvoiceplat.com
 +.gxcould.com
 +.gxnews.com.cn
 +.gzidc.com
@@ -1400,6 +1400,7 @@ app.moegirl.org.cn
 +.imile.com
 +.immomo.com
 +.imolive.tv
++.imoo.com
 +.imooc.com
 +.imtmp.net
 +.in-en.com
@@ -1702,6 +1703,7 @@ izattime.qcomgeo2.com
 +.made-in-china.com
 +.mafengwo.cn
 +.maff.com
++.maiche.com
 +.maigoo.com
 +.makepolo.com
 +.mama.cn
@@ -1828,6 +1830,7 @@ izattime.qcomgeo2.com
 +.myqcloud.com
 +.myquark.cn
 +.mysteel.com
++.myubbs.com
 +.myviewcloud.com
 +.myxypt.com
 +.myzaker.com
@@ -1920,6 +1923,7 @@ izattime.qcomgeo2.com
 +.ottcn.com
 +.oulehdtv.com
 +.oupeng.com
++.ourdvsssvip.com
 +.outfit7.com
 +.ovscdns.com
 +.ovscdns.net
@@ -1937,7 +1941,6 @@ izattime.qcomgeo2.com
 +.pc6.com
 +.pcauto.com.cn
 +.pchome.net
-+.pchouse.com.cn
 +.pconline.com.cn
 +.pcpop.com
 +.pddcdn.com
@@ -1975,6 +1978,7 @@ izattime.qcomgeo2.com
 +.portal101.cn
 +.pplive.com
 +.pptv.com
++.ppzhan.com
 +.processon.com
 +.profile.globalsign.com
 +.proximabeta.com
@@ -2049,7 +2053,6 @@ izattime.qcomgeo2.com
 +.qq.com
 +.qq.com.cn
 +.qqmail.com
-+.qqmaoyi.com
 +.qqopenapp.com
 +.qrstuvwxyzab.com
 +.qss-lb.com
@@ -2332,6 +2335,7 @@ storage.moegirl.org.cn
 +.tbcdn.cn
 +.tcdnlive.com
 +.tcl.com
++.tclai.top
 +.tclclouds.com
 +.tcljd.com
 +.tclking.com
@@ -2442,6 +2446,7 @@ time.xtracloud.net
 +.trpcdn.net
 +.trustasia.com
 +.trustexporter.com
++.tssns.net
 +.ttdnsa.com
 +.ttlock.com
 +.ttwebview.com

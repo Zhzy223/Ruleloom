@@ -95,7 +95,6 @@
 +.accdab.net
 +.accessdomain.com
 +.accesstrade.net
-+.acecounter.com
 +.acexedge.com
 +.acint.net
 +.acrosspf.com
@@ -144,6 +143,7 @@ ad4.mail.ru
 adblogger.vk.com
 adblogger.vk.ru
 +.adbro.me
++.adbustr.com
 +.adbutter.net
 +.adcanvas.com
 +.adcell.com
@@ -159,7 +159,6 @@ adblogger.vk.ru
 +.adelement.com
 +.adentifi.com
 +.adeptmind.ai
-+.aderserve.com
 +.adespresso.com
 +.adexo.ir
 +.adfenix.com
@@ -195,7 +194,6 @@ adfstat.yandex.ru
 +.adjust.world
 +.adkaora.space
 +.adkernel.com
-+.adklip.net
 +.adleadevent.com
 +.adlightning.com
 +.adlook.online
@@ -275,13 +273,16 @@ adfstat.yandex.ru
 +.adrsbl.io
 +.adrta.com
 +.ads-api.duolingo.com
++.ads-bidstrade.io
 +.ads-flipp.com
 ads-gate.wildberries.ru
 ads-img.mozilla.org
 ads-integration.rustore.ru
 ads-media.wildberries.ru
 +.ads-pixiv.net
++.ads-pubsfusion.com
 +.ads-smoot.com
++.ads-tinyorbit.com
 +.ads-twitter.com
 ads.dahlmessenger.com
 ads.icq.com
@@ -300,6 +301,7 @@ ads.x5media.ru
 ads.yandex.com
 +.ads.yandex.ru
 ads.yango.com
++.ads2.bid
 +.adsadvisor.io
 +.adsafee.io
 +.adsafeprotected.com
@@ -467,7 +469,6 @@ agency-adv.ozon.ru
 +.ahrefs.com
 +.aichouphaugn.com
 +.aidata.io
-+.aidemsrv.com
 +.aimatch.com
 +.aimedads.com
 +.aimerce.ai
@@ -544,7 +545,6 @@ analytics.vk.ru
 +.anura.io
 +.anym8.com
 +.anymind360.com
-+.anyrtb.com
 +.anytrack.io
 +.anzu-rtb.live
 +.anzu.io
@@ -654,6 +654,7 @@ api.mindbox.ru
 +.attraqt.io
 +.atwebpages.com
 +.atwola.com
++.aucey.com
 +.auctionr.org
 +.audrte.com
 +.auqot.com
@@ -661,6 +662,7 @@ api.mindbox.ru
 +.avads.net
 +.avantisvideo.com
 +.avantlink.com
++.avct.cloud
 +.aviatorreproducesauciness.com
 +.avmws.com
 +.avo.app
@@ -715,6 +717,7 @@ beginners-adv.ozon.ru
 +.bescornsummas.cyou
 +.bestcontentsite.top
 +.bestcrongreenfunnel.com
++.bestonlinecams.com
 +.bestsrv.de
 +.bet-links.com
 +.betamountwo.com
@@ -745,11 +748,13 @@ beginners-adv.ozon.ru
 +.bids.ws
 +.bidster.net
 +.bidswitch.net
++.bidsystem.ai
 +.bidtheatre.com
 +.bidvertiser.com
 +.bidvol.com
 +.bigbrain.me
 +.bigcrunch.com
++.bighappy.co
 +.bigidcmp.cloud
 +.bigmir.net
 +.bildirt.com
@@ -849,6 +854,7 @@ bs.mail.ru
 +.bttn.io
 +.bttrack.com
 +.btttag.com
++.bubblyrabbit.pro
 +.budgingtusseh.qpon
 +.bufingarribes.com
 +.bugherd.com
@@ -935,7 +941,6 @@ bs.mail.ru
 +.chartboost.com
 +.chaseherbalpasty.com
 +.chavoads.com
-+.cheetahmail.com
 +.cheftoondiligord.site
 +.cheqzone.com
 +.chestgoingpunch.com
@@ -1020,12 +1025,12 @@ click.rustore.ru
 +.cnnx.link
 +.cnt.my
 +.co.cc
-+.coconts.com
 +.codeanyapp.com
 +.cognitivlabs.com
 +.cohesionapps.com
 +.coinadster.com
 +.collectiveaudience.co
++.colorfulcandle.info
 +.coloroptimizer.com
 +.colossusssp.com
 +.comagic.ru
@@ -1042,7 +1047,6 @@ click.rustore.ru
 +.confirmit.com
 +.confirmsubscription.com
 +.connectad.io
-+.connected-stories.com
 +.connectif.cloud
 +.connextra.com
 +.consensu.org
@@ -1113,6 +1117,7 @@ click.rustore.ru
 +.cryptogold.exchange
 +.ctjdmar.com
 +.ctnsnet.com
++.ctrltech.ai
 +.ctrtraffic.com
 +.ctv.house
 +.cuculireactor.qpon
@@ -1149,7 +1154,6 @@ click.rustore.ru
 +.datareporter.eu
 +.dataroid.com
 +.datas3ntinel.com
-+.dataseat.com
 +.datasteam.io
 +.datazoom.io
 +.dauup.com
@@ -1195,7 +1199,6 @@ click.rustore.ru
 +.didna.io
 +.digidip.net
 +.diginpat.com
-+.digiseg.io
 +.digitalaudience.io
 +.digitalcamp.co.kr
 +.digitalcaramel.com
@@ -1204,6 +1207,7 @@ click.rustore.ru
 +.directadvert.ru
 +.directcrm.ru
 +.directyp.org
++.dismal-library.pro
 +.disneyadvertising.com
 +.display.io
 +.displayio.cloud
@@ -1215,6 +1219,7 @@ click.rustore.ru
 +.dmpxs.com
 +.dmsik.com
 +.dmxleo.com
++.dnacdn.net
 +.dns-finder.com
 +.dnsdelegation.io
 +.dnset.com
@@ -1302,6 +1307,7 @@ click.rustore.ru
 +.egotisticexcavateplywood.com
 +.ehealthcaresolutions.com
 +.ehub.cz
++.eiscprts.com
 +.eizzih.com
 +.ejd1s4io.com
 +.elitealb.com
@@ -1312,6 +1318,7 @@ click.rustore.ru
 +.emjcd.com
 +.emltrk.com
 +.emogi.com
++.empower.net
 +.empowerlocal.co
 +.emxdgt.com
 +.endlesshandbaglinked.com
@@ -1361,6 +1368,7 @@ click.rustore.ru
 +.excavatenearbywand.com
 +.excellentwave.me
 +.exchange4media.com
++.exco-pb.com
 +.excuditcycle.cfd
 +.exelator.com
 +.exelbid.com
@@ -1380,7 +1388,6 @@ click.rustore.ru
 +.ezmob.com
 +.ezoic.com
 +.ezoicanalytics.com
-+.ezoicns.com
 +.f11-ads.com
 +.f11-ads.net
 +.f8824e712f4b4a9114f13c173ccf90987716b7612c5d93eeaa883fed.com
@@ -1400,10 +1407,12 @@ click.rustore.ru
 +.fbthirdpartypixel.com
 +.fdgcore.com
 +.feathr.co
++.februaent.com
 +.fedoq.com
 +.feedad.com
 +.feedaty.com
 +.feedblitz.com
++.feedmob.com
 +.ffb7df5a878b59e42e257c042f54bed2.com
 +.ffbbbdc6d3c353211fe2ba39c9f744cd.com
 +.ffe390afd658c19dcbf707e0597b846d.de
@@ -1446,6 +1455,7 @@ click.rustore.ru
 +.fnyfeds.com
 +.foggymorningmist.com
 +.footerfont.com
++.foresee.com
 +.forscprts.com
 +.forseasky.com
 +.forter.com
@@ -1485,6 +1495,7 @@ click.rustore.ru
 +.fstrk.net
 +.ftd.agency
 +.ftlaunchpad.ai
++.ftstatic.com
 +.fullstory.com
 +.fundraiseup.com
 +.funnelytics.io
@@ -1532,6 +1543,7 @@ click.rustore.ru
 +.geniee.jp
 +.genieedmp.com
 +.genieesspv.jp
++.geniusmonkey.com
 +.genleads.com
 +.geo-loadbalanced.com
 +.geoedge.be
@@ -1614,7 +1626,6 @@ google-analytics-suite.ozon.ru
 +.gosquared.com
 +.gotoda.co
 +.gotrackier.com
-+.gotrackier.io
 +.gozendata.com
 +.grabo.bg
 +.grainporn.com
@@ -1647,7 +1658,6 @@ google-analytics-suite.ozon.ru
 +.gsspat.jp
 +.gsspcln.jp
 +.gssprt.jp
-+.guarantee-cdn.com
 +.guidepaparazzisurface.com
 +.gumgum.com
 +.gwallet.com
@@ -1658,7 +1668,6 @@ google-analytics-suite.ozon.ru
 +.hadronid.net
 +.hai8g.com
 +.haloapps.com
-+.hashcounts.com
 +.hashvault.pro
 +.havasedge.com
 +.havenclick.com
@@ -1803,6 +1812,7 @@ informer.yandex.ru
 +.inhousedsp.com
 +.inkvm.com
 +.inmobi.com
++.inmobiapis.com
 +.inmobicdn.net
 +.inner-active.mobi
 +.innity.com
@@ -1852,7 +1862,6 @@ informer.yandex.ru
 +.ipromote.com
 +.ipzmarketing.com
 +.iqm.com
-+.iqzonertb.live
 +.irbisforcing.qpon
 +.iris.tv
 +.ironbeast.io
@@ -1896,6 +1905,7 @@ informer.yandex.ru
 +.juicyads.com
 +.juicyads.me
 +.juneworewyjyna.com
++.junosaent.com
 +.justpremium.com
 +.justservingfiles.net
 +.justtrack.io
@@ -1913,7 +1923,9 @@ informer.yandex.ru
 +.kaprila.com
 +.kargo.com
 +.kayzen.io
++.kbos.net
 +.kctag.net
++.keenriver.me
 +.kepler-37b.com
 +.kettledroopingcontinuation.com
 +.keywee.co
@@ -1934,11 +1946,13 @@ informer.yandex.ru
 +.kochava.com
 +.koddi.com
 +.koipara.jp
++.korfo.org
 +.korlumo.com
 +.kosher-replacement.com
 +.kqzyfj.com
 +.krushmedia.com
 +.krxd.net
++.ktmrtb.com
 +.kueez.net
 +.kueezrtb.com
 +.kuolkoola.com
@@ -1949,6 +1963,8 @@ informer.yandex.ru
 +.ladsp.com
 +.ladsp.jp
 +.landingpagenebulamaster.com
++.landsizes.com
++.lanitesasexige.com
 +.larapush.com
 +.lazybumblebee.com
 +.lcwss.com
@@ -1963,7 +1979,6 @@ informer.yandex.ru
 +.leadinfo.net
 +.leadsrx.com
 +.leanplum.com
-+.lemmadigital.com
 +.lemmatechnologies.com
 +.lemonpi.io
 +.lencdn.com
@@ -2084,7 +2099,6 @@ marketing-info.wildberries.ru
 +.mczbf.com
 +.mdhv.io
 +.measureadv.com
-+.meazy-ads.com
 +.medfoodsafety.com
 +.media-412.com
 +.media.net
@@ -2246,7 +2260,6 @@ marketing-info.wildberries.ru
 +.mysticechohaven.com
 +.mytemp.website
 +.mythad.com
-+.myweb3id.io
 +.nadex.com
 +.najva.com
 +.nalitek.com
@@ -2297,10 +2310,12 @@ new-adv.ozon.ru
 +.nimbusgrovelodge.com
 +.ninthdecimal.com
 +.nitropay.com
++.nktrdr.com
 +.nmgassets.com
 +.nmrodam.com
 +.nn125.com
 +.nobleflash.com
++.nocrit.com
 +.nodals.io
 +.nodeviro.com
 +.nofeu.com
@@ -2321,6 +2336,7 @@ new-adv.ozon.ru
 +.ns1p.net
 +.nsaudience.pl
 +.nsureapi.com
++.nt.technology
 +.ntesgsght.com
 +.ntv.io
 +.ntvpforever.com
@@ -2419,6 +2435,7 @@ openai.qualtrics.com
 +.optvz.com
 +.oracleinfinity.io
 +.orangeclickmedia.com
++.orbitatech.io
 +.orbsrv.com
 +.ormatenqron.com
 +.osdkupdatenw.com
@@ -2473,7 +2490,6 @@ openai.qualtrics.com
 +.pbxai.com
 +.pcapp.store
 +.pchelpsoft.com
-+.pecannerous.com
 +.pelcro.com
 +.pemsrv.com
 +.pepper.com
@@ -2491,6 +2507,7 @@ openai.qualtrics.com
 +.pgs.io
 +.phoenix-widget.com
 +.photorank.me
++.picdn.vip
 +.pillintrip.com
 +.pingdom.net
 +.pingomatic.com
@@ -2529,8 +2546,6 @@ pixel.yandex.com
 +.plista.com
 +.plsrp.com
 +.plusoneads.com
-+.pm-srv.co
-+.pmsrv.co
 +.pmuls.com
 +.pn.vg
 +.pncloudfl.com
@@ -2565,7 +2580,6 @@ pixel.yandex.com
 +.prd-lender.cdp.internal.unity3d.com
 +.prdredir.com
 +.prebid.org
-+.prebrid.tv
 +.preciso.net
 +.premiumtag.net
 +.premiumvertising.com
@@ -2605,6 +2619,7 @@ prodvizhenie-adv.ozon.ru
 +.proximic.com
 +.proxistore.com
 +.proxyhog.com
++.prynxo.com
 +.ptengine.com
 +.ptengine.jp
 +.ptgncdn.com
@@ -2755,7 +2770,6 @@ reklama.mail.ru
 +.relap.io
 +.relap.mail.ru
 +.relevant-digital.com
-+.remerge.events
 +.renamereptiliantrance.com
 +.rentracks.jp
 +.repocket.com
@@ -2892,6 +2906,7 @@ rs.mail.ru
 +.scashwl.com
 +.scoop.it
 +.scorecardresearch.com
++.scores24.live
 +.screencore.io
 +.script.ac
 +.scriptwrapper.com
@@ -2961,6 +2976,7 @@ rs.mail.ru
 +.shdid.me
 +.shgcdn3.com
 +.shhs-ydd8x2.yjrmss.cn
++.shigotech.io
 +.shinystat.com
 +.shop-cart.app
 +.shopnetic.com
@@ -3229,6 +3245,7 @@ target.vk.com
 +.tenmax.io
 +.tercept.com
 +.terratraf.com
++.tesorf.com
 +.tf4srv.com
 +.tgtag.io
 +.the-ozone-project.com
@@ -3406,6 +3423,7 @@ top-staging.mail.ru
 +.uidapi.com
 +.uidsync.net
 +.uimserv.net
++.uiteclearandbrig.com
 +.ukankingwithea.com
 +.ulm.ac.id
 +.ultrasrv.de
@@ -3462,6 +3480,7 @@ top-staging.mail.ru
 +.ussp.io
 +.ust-ad.com
 +.ustrk.com
++.uther-pdo.com
 +.utherverse.com
 +.utiq-aws.net
 +.utiqcontent.com
@@ -3618,6 +3637,7 @@ visor.sberbank.ru
 whiteline.mail.ru
 +.whitetrafsa.com
 +.whoisezh.com
++.wholecustomer.com
 +.whorishcropped.rest
 +.wickedreports.com
 +.widerplanet.com
@@ -3710,7 +3730,6 @@ xray.mail.ru
 +.yieldoptimizer.com
 +.yieldoz.com
 +.yjtag.jp
-+.ymtracking.com
 +.yobee.it
 +.yoc.com
 +.yomeno.xyz
@@ -3723,6 +3742,7 @@ xray.mail.ru
 +.youstarsbuilding.com
 +.youvisit.com
 +.yrtace.com
++.yrxtam.com
 +.ysm.yahoo.com
 +.ysonetwork.com
 +.yurivideo.com
@@ -3752,7 +3772,6 @@ xray.mail.ru
 +.zline0.com
 +.zmaticoo.com
 +.zodalt.com
-+.zodiacglass.com
 +.zog.link
 +.zoologyfibre.com
 +.zotabox.com

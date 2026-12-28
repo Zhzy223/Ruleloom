@@ -59,6 +59,8 @@ notebooklm.googleapis.com
 +.opal.google.com
 proactivebackend-pa.googleapis.com
 robinfrontend-pa.googleapis.com
++.stitch.google.com
+stitch.googleapis.com
 +.stitch.withgoogle.com
 us-central1-aiplatform.googleapis.com
 us-east4-aiplatform.googleapis.com

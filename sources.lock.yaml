@@ -9,7 +9,7 @@ sources:
     url: https://bgp.tools/table.txt
     user_agent: 'ruleset-builder/1.0 (contact: {BGPTOOLS_CONTACT})'
     min_interval_sec: 1800
-    sha256: 597b3d796da0172af7099c5c17884606d673f7ae5310d3a698bcd3b91628ef20
+    sha256: 1a5956e28c1fcd4f2723534b2dee8b07ee59652c6fc4a35c7ef7927804a61158
   zoom6:
     url: https://assets.zoom.us/docs/ipranges/ZoomMeetings-IPv6.txt
     sha256: c262a1a2c13eec27294f44f9e2b7f2c0ae1c76cb1ffb856cec241d2e28103b98
@@ -21,9 +21,9 @@ sources:
     sha256: 2aac4c5fff85d6f91a3b9de14205c1e18e70f2dcf57761a2f4feaf0d7b6c81d7
   apnic:
     latest: https://ftp.apnic.net/stats/apnic/
-    snapshot: '20261226'
+    snapshot: '20261227'
     url: https://ftp.apnic.net/stats/apnic/{year}/delegated-apnic-{snapshot}.gz
-    sha256: 547733d58ae0e4bd0d650664e1632a9d6db85aaa90a4173d4b228edcc832efcc
+    sha256: 8758dc9e90a6e1f3dce878235754bf8477c50c74413a03d16399c6af39dd50ee
   fastly:
     url: https://api.fastly.com/public-ip-list
     sha256: b5e8800ff76c2a8fdcedb7d9b27f23b6cb3158034b157540e594651d42b60bc6
@@ -35,9 +35,9 @@ sources:
     sha256: f02c6d83bc01ab0ae8577160e036d700c7455359bce054df884e5d7d9e4e9e7b
   tranco:
     latest: https://tranco-list.eu/top-1m-id
-    snapshot: 49PKX
+    snapshot: X8LJN
     url: https://tranco-list.eu/download/{snapshot}/1000000
-    sha256: 49e64da4cc20c6e6fd1948a5ea55e4689e3cfa80fce937e98121e00d71945013
+    sha256: 979519fc3eea1f1f42606e97da383dfff8457267c6c965f03ac700078d19beab
   dnsmasq:
     repo: https://github.com/felixonmars/dnsmasq-china-list
     ref: HEAD
@@ -62,9 +62,9 @@ sources:
   dlc:
     repo: https://github.com/v2fly/domain-list-community
     ref: HEAD
-    snapshot: 2c22408bf551d648cad456c14499ca7a508e8952
+    snapshot: a7c1bf078fcf19d9853a74b913b1be8acbf2b9e6
     url: https://github.com/v2fly/domain-list-community/archive/{snapshot}.tar.gz
-    sha256: 37cc894226be084796de1a7b67ecaf4c550a5c05d915eb8778cb871fd4a20096
+    sha256: c815d0f19c7d23945018c9cff1bd29d4ce31e2b06f4dd75a4ec1aab5e7786924
   psl:
     url: https://publicsuffix.org/list/public_suffix_list.dat
     sha256: 1e517643606d13f3eff2f0b10e76e2617a257784f0737cd1e75e11134b6b52c7
@@ -80,9 +80,9 @@ sources:
   hagezi_multi:
     repo: https://github.com/hagezi/dns-blocklists
     ref: HEAD
-    snapshot: e3ecf06ea1f0fb55d552796dcfc1ac38c73a4bef
+    snapshot: 8c91a7b252da73bbb8ab1449f8e6e377c1de55bd
     url: https://raw.githubusercontent.com/hagezi/dns-blocklists/{snapshot}/wildcard/multi-onlydomains.txt
-    sha256: 27042f0caf419c3525f83b8ee09a0212a52a348acaf19308199d3e60f8a1efb3
+    sha256: b208bcf7739705cbea9ffe0c90907588025b79fd84d62ca34cfb6011d924d930
   anti_ad:
     repo: https://github.com/privacy-protection-tools/anti-AD
     ref: HEAD
