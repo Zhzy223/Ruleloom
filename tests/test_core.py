@@ -984,12 +984,12 @@ def test_workflows():
     assert "exit 0" in publish_cmd
 
     checkout, setup, cache_restore_pin, cache_save_pin, upload, download = [
-        "actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
-        "astral-sh/setup-uv@d0cc045d04ccac9d8b7881df0226f9e82c39688e",
-        "actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830",
-        "actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830",
-        "actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
-        "actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093",
+        "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+        "astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951",
+        "actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9",
+        "actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9",
+        "actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+        "actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333",
     ]
     for job, pins in [
         (ci["jobs"]["test"], [checkout, setup]),
@@ -1622,9 +1622,7 @@ def test_shrink_allowances_integrity_and_report(tmp_path):
     from ruleset_builder.shrink import check_shrink, load_allowances
 
     real = load_allowances(Path("shrink-allowances.yaml"))
-    assert "vendor-google-cn" in real
-    assert "cn-cernet-ip" not in real
-    assert "vendor-apple-cn" not in real
+    assert real == {}
 
     bad_path = tmp_path / "bad.yaml"
     for text in (
