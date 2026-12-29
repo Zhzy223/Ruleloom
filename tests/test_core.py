@@ -888,7 +888,7 @@ def test_workflows():
     )
     assert "release-docs/" in build["steps"][-1]["with"]["path"]
     for token in (
-        "prev-manifest.json",
+        "$RUNNER_TEMP/prev-dist/manifest.json",
         "--notes-file release-docs/release-notes.md",
         "v$(date -u +%Y.%m.%d)",
         "refs/tags/$tag",
@@ -896,15 +896,104 @@ def test_workflows():
     ):
         assert token in commands
     assert "sha256sum" not in commands
-    checkout, setup, upload, download = [
+    assert "github.event.inputs.refresh_sources" not in commands
+    assert "fromJSON(github.event.inputs" not in commands
+    raw_update = Path(".github/workflows/update.yml").read_text()
+    assert "github.event.inputs.refresh_sources" not in raw_update
+    assert "fromJSON(github.event.inputs" not in raw_update
+    assert "sha256sum" not in raw_update
+    safe_update = yaml.safe_load(raw_update)
+    refresh_input = safe_update[True]["workflow_dispatch"]["inputs"]["refresh_sources"]
+    assert refresh_input["type"] == "boolean"
+    assert refresh_input["default"] is True
+    assert refresh_input["required"] is True
+    update_base_input = update["on"]["workflow_dispatch"]["inputs"]["refresh_sources"]
+    assert update_base_input["type"] == "boolean"
+    assert update_base_input["default"] == "true"
+    assert build["outputs"]["base_release"] == "${{ steps.baseline.outputs.oid }}"
+    assert "BGPTOOLS_CONTACT" in build["env"]
+    refresh_if = "github.event_name == 'schedule' || inputs.refresh_sources"
+    no_refresh_if = (
+        "github.event_name == 'workflow_dispatch' && !inputs.refresh_sources"
+    )
+    by_name = {s["name"]: s for s in build["steps"] if "name" in s}
+    assert by_name["Refresh upstream snapshots"]["if"] == refresh_if
+    assert by_name["Build refreshed snapshots"]["if"] == refresh_if
+    assert by_name["Build locked snapshots without refreshing"]["if"] == no_refresh_if
+    assert (
+        by_name["Build locked snapshots without refreshing"]["run"].strip()
+        == 'uv run --locked ruleset-builder build --previous "$RUNNER_TEMP/prev-dist/manifest.json"'
+    )
+    assert by_name["Summarize build failure"]["if"] == "failure()"
+    assert "shrink-diff.md" in by_name["Summarize build failure"]["run"]
+    assert "GITHUB_STEP_SUMMARY" in by_name["Summarize build failure"]["run"]
+
+    def should_refresh(event_name, inputs):
+        return event_name == "schedule" or bool(inputs.get("refresh_sources"))
+
+    assert should_refresh("schedule", {}) is True
+    assert should_refresh("workflow_dispatch", {"refresh_sources": True}) is True
+    assert should_refresh("workflow_dispatch", {"refresh_sources": False}) is False
+
+    restore_cmd = by_name["Restore shrink baseline"]["run"]
+    show_ref_pos = restore_cmd.index(
+        "git show-ref --verify --quiet refs/remotes/origin/release"
+    )
+    assert show_ref_pos < restore_cmd.index(
+        "git cat-file -e origin/release:dist/manifest.json"
+    )
+    assert show_ref_pos < restore_cmd.index(
+        "git cat-file -e origin/release:dist/SHA256SUMS"
+    )
+    assert show_ref_pos < restore_cmd.index(
+        "git archive --format=tar origin/release:dist"
+    )
+    assert '"$RUNNER_TEMP/prev-dist"' in restore_cmd
+
+    cache_restore = next(
+        s
+        for s in build["steps"]
+        if s.get("uses", "").startswith("actions/cache/restore@")
+    )
+    cache_save = next(
+        s for s in build["steps"] if s.get("uses", "").startswith("actions/cache/save@")
+    )
+    assert cache_restore["with"]["path"] == ".local/cache"
+    assert cache_save["with"]["path"] == ".local/cache"
+    assert cache_save["if"] == "steps.cache_check.outputs.save == 'true'"
+    assert build["steps"].index(cache_save) > next(
+        i
+        for i, s in enumerate(build["steps"])
+        if "ruleset-builder report" in s.get("run", "")
+    )
+    assert (
+        by_name["Check source cache save"]["run"].find(
+            "git diff --quiet -- sources.lock.yaml"
+        )
+        != -1
+    )
+
+    publish_cmd = publish["steps"][-1]["run"]
+    assert 'base_release="${{ needs.build.outputs.base_release }}"' in publish_cmd
+    assert "if ! git diff --cached --quiet; then" in publish_cmd
+    assert "git push --atomic" in publish_cmd
+    assert '"$release:refs/heads/release"' in publish_cmd
+    assert "+$release:refs/heads/release" not in publish_cmd
+    assert '"+$release:refs/tags/latest"' in publish_cmd
+    assert 'git rev-parse "${base_release}^{tree}"' in publish_cmd
+    assert "exit 0" in publish_cmd
+
+    checkout, setup, cache_restore_pin, cache_save_pin, upload, download = [
         "actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
         "astral-sh/setup-uv@d0cc045d04ccac9d8b7881df0226f9e82c39688e",
+        "actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830",
+        "actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830",
         "actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
         "actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093",
     ]
     for job, pins in [
         (ci["jobs"]["test"], [checkout, setup]),
-        (build, [checkout, setup, upload]),
+        (build, [checkout, setup, cache_restore_pin, cache_save_pin, upload]),
         (publish, [checkout, download]),
     ]:
         assert [step["uses"] for step in job["steps"] if "uses" in step] == pins
@@ -914,13 +1003,14 @@ def test_workflows():
         "uv sync --locked",
         "ruleset-builder fetch-tools",
         "origin/release:dist/manifest.json",
-        "ruleset-builder update",
-        "ruleset-builder build --offline",
-        "ruleset-builder verify --offline",
+        'ruleset-builder update --previous "$RUNNER_TEMP/prev-dist/manifest.json"',
+        'ruleset-builder build --offline --previous "$RUNNER_TEMP/prev-dist/manifest.json"',
+        'ruleset-builder build --previous "$RUNNER_TEMP/prev-dist/manifest.json"',
+        'ruleset-builder verify --offline --previous "$RUNNER_TEMP/prev-dist/manifest.json"',
         "uv run --locked pytest -q",
         "uv run --locked ruff check src tests",
         "uv run --locked ruff format --check src tests",
-        "ruleset-builder report",
+        'ruleset-builder report --previous "$RUNNER_TEMP/prev-dist/manifest.json"',
         "git push --atomic",
         "gh release",
     ]
@@ -1268,3 +1358,484 @@ def test_issue_forms():
             assert form["blank_issues_enabled"] is False
         else:
             assert form["name"] and form["description"] and form["body"]
+
+
+def _write_pkg(root, name, kind, lines, *, manifest=None, sums=None):
+    rel = f"mihomo/{kind}/{name}.txt"
+    path = root / rel
+    path.parent.mkdir(parents=True, exist_ok=True)
+    data = ("\n".join(lines) + "\n").encode()
+    path.write_bytes(data)
+    if manifest is None:
+        manifest = {"packages": {}}
+    manifest["packages"][name] = {
+        "type": kind,
+        "behavior": kind,
+        "count": len(lines),
+        "files": [rel],
+    }
+    if sums is not None:
+        from hashlib import sha256
+
+        sums[rel] = sha256(data).hexdigest()
+    return manifest, data
+
+
+def _finalize_root(root, manifest, sums=None):
+    import json
+    from hashlib import sha256
+
+    m_data = (json.dumps(manifest, indent=2, sort_keys=True) + "\n").encode()
+    (root / "manifest.json").write_bytes(m_data)
+    if sums is not None:
+        sums["manifest.json"] = sha256(m_data).hexdigest()
+        (root / "SHA256SUMS").write_text(
+            "".join(f"{h}  ./{rel}\n" for rel, h in sorted(sums.items())),
+            encoding="utf-8",
+        )
+
+
+def test_ip_semantic_shrink_cernet_and_regressions():
+    from ruleset_builder.shrink import check_shrink, ip_loss
+
+    removed_36 = [
+        "240a:a600::/23",
+        "240a:ab00::/24",
+        "240a:a300::/24",
+        "240a:a400::/24",
+        "240a:a500::/25",
+        "240a:aa80::/25",
+        "240a:a200::/25",
+        "240a:a100::/25",
+        "240a:a280::/26",
+        "240a:aa00::/26",
+        "240a:a180::/26",
+        "240a:a580::/26",
+        "240a:a2e0::/27",
+        "240a:a5c0::/27",
+        "240a:aa40::/27",
+        "240a:a1e0::/27",
+        "240a:a1c0::/28",
+        "240a:a2c0::/28",
+        "240a:aa70::/28",
+        "240a:a5e0::/28",
+        "240a:a2d0::/29",
+        "240a:a1d0::/29",
+        "240a:aa68::/29",
+        "240a:a5f0::/29",
+        "240a:aa60::/30",
+        "240a:a1dc::/30",
+        "240a:a2dc::/30",
+        "240a:a5fc::/30",
+        "240a:a5f8::/31",
+        "240a:aa66::/31",
+        "240a:a1d8::/31",
+        "240a:a2d8::/31",
+        "240a:a5fb::/32",
+        "240a:aa64::/32",
+        "240a:a2db::/32",
+        "240a:a1db::/32",
+    ]
+    added_4 = ["240a:a400::/22", "240a:aa00::/23", "240a:a200::/23", "240a:a100::/24"]
+    fillers = [f"192.0.2.{i}/32" for i in range(0, 256, 2)] + [
+        f"198.51.100.{i}/32" for i in range(0, 152, 2)
+    ]
+    assert len(fillers) == 204
+    old = ip.normalize([ip.block(c) for c in removed_36 + fillers])
+    new = ip.normalize([ip.block(c) for c in added_4 + fillers])
+    assert len(list(ip.cidrs(old))) == 240
+    assert len(list(ip.cidrs(new))) == 208
+    assert ip.combine(old, new, "difference") == []
+    assert ip_loss(old, new) is None
+    check_shrink(
+        {"packages": {"cn-cernet-ip": {"count": 240, "type": "ipcidr"}}},
+        {"packages": {"cn-cernet-ip": {"count": 208, "type": "ipcidr"}}},
+        previous_rows={"cn-cernet-ip": ("ipcidr", old)},
+        current_rows={"cn-cernet-ip": ("ipcidr", new)},
+    )
+
+    # IPv4 loss masked by IPv6 growth must fail.
+    old = [ip.block("10.0.0.0/24"), ip.block("2001:db8::/32")]
+    new = [
+        ip.block("10.0.0.0/25"),
+        ip.block("2001:db8::/32"),
+        ip.block("2001:db8:1::/48"),
+    ]
+    assert ip_loss(old, new) is not None
+
+    # One /48 or /64 outsider beside a /22 must fail via affected-CIDR ratio.
+    for outsider in ("2001:db8::/48", "2001:db8::/64"):
+        old = [ip.block("240a:a400::/22"), ip.block(outsider)]
+        new = [ip.block("240a:a400::/22")]
+        losses = ip_loss(old, new)
+        assert losses and losses[0]["affected_cidrs"] == 1
+
+    # Thirty disjoint non-adjacent /48 outsiders beside a /22 must fail.
+    old = [ip.block("240a:a400::/22")] + [
+        ip.block(f"2001:db8:{i * 2}::/48") for i in range(30)
+    ]
+    new = [ip.block("240a:a400::/22")]
+    losses = ip_loss(old, new)
+    assert losses and losses[0]["affected_cidrs"] == 30
+
+    # Exact 10% threshold pins (IPv4 and IPv6).
+    v4_100 = [ip.block(f"192.0.2.{i * 2}/32") for i in range(100)]
+    assert ip_loss(v4_100, v4_100[10:]) is None
+    assert ip_loss(v4_100, v4_100[11:]) is not None
+    assert ip_loss(v4_100, v4_100[10:] + [ip.block("240a:a400::/22")]) is None
+    v6_156 = [ip.block(f"2001:db8:{i * 2}::/48") for i in range(156)]
+    assert ip_loss(v6_156, v6_156[15:]) is None
+    assert ip_loss(v6_156, v6_156[16:]) is not None
+
+    # Equal-count substitution fails with rows, passes count-only fallback.
+    sub_old = [ip.block("10.0.0.0/24")]
+    sub_new = [ip.block("10.0.1.0/24")]
+    assert ip_loss(sub_old, sub_new) is not None
+    check_shrink(
+        {"packages": {"x": {"count": 1, "type": "ipcidr"}}},
+        {"packages": {"x": {"count": 1, "type": "ipcidr"}}},
+    )
+
+    # Absent family: adding IPv6 passes; dropping all IPv4 fails.
+    assert (
+        ip_loss(
+            [ip.block("10.0.0.0/24")],
+            [ip.block("10.0.0.0/24"), ip.block("2001:db8::/32")],
+        )
+        is None
+    )
+    assert (
+        ip_loss(
+            [ip.block("10.0.0.1/32"), ip.block("2001:db8::/32")],
+            [ip.block("2001:db8::/32")],
+        )
+        is not None
+    )
+
+    # Optional address totals never excuse a count-only failure.
+    with pytest.raises(ValueError, match="shrank >10%"):
+        check_shrink(
+            {
+                "packages": {
+                    "x": {
+                        "count": 240,
+                        "type": "ipcidr",
+                        "ipv4_addresses": "100",
+                        "ipv6_addresses": "1000",
+                    }
+                }
+            },
+            {
+                "packages": {
+                    "x": {
+                        "count": 208,
+                        "type": "ipcidr",
+                        "ipv4_addresses": "100",
+                        "ipv6_addresses": "2000",
+                    }
+                }
+            },
+        )
+
+    # Package type change raises even at equal count.
+    with pytest.raises(ValueError, match="Package type changed"):
+        check_shrink(
+            {"packages": {"x": {"count": 10, "type": "ipcidr"}}},
+            {"packages": {"x": {"count": 10, "type": "domain"}}},
+        )
+
+
+def test_domain_semantic_shrink():
+    from ruleset_builder.shrink import check_shrink, domain_loss
+
+    ten = {("full", f"h{i}.example.com") for i in range(10)}
+    # Benign parent suffix consolidation (90% count drop) passes.
+    assert domain_loss(ten, {("suffix", "example.com")}) is None
+    # Genuine deletion: 9/10 passes, 8/10 fails.
+    assert domain_loss(ten, {("full", f"h{i}.example.com") for i in range(9)}) is None
+    assert (
+        domain_loss(ten, {("full", f"h{i}.example.com") for i in range(8)}) is not None
+    )
+
+    # Partial cover: suffix + 2 uncovered fails; suffix + 1 uncovered passes.
+    mixed = {("full", f"h{i}.example.com") for i in range(8)} | {
+        ("full", "left.other.net"),
+        ("full", "right.other.net"),
+    }
+    assert domain_loss(mixed, {("suffix", "example.com")}) is not None
+    mixed_ok = {("full", f"h{i}.example.com") for i in range(9)} | {
+        ("full", "left.other.net")
+    }
+    assert domain_loss(mixed_ok, {("suffix", "example.com")}) is None
+
+    # Full apex does not cover children.
+    assert domain_loss(ten, {("full", "example.com")}) is not None
+
+    # Suffix narrowed to full fails cleanly without raising Domain subtraction exception.
+    assert (
+        domain_loss({("suffix", "a.example.org")}, {("full", "a.example.org")})
+        is not None
+    )
+
+    # Unsafe consolidation refused with and without PSL.
+    assert domain_loss(ten, {("suffix", "com")}) is not None
+    gh = {("full", f"u{i}.github.io") for i in range(10)}
+    assert domain_loss(gh, {("suffix", "github.io")}) is not None
+    psl = domain.PSL("com\n*.github.io\n")
+    assert domain_loss(ten, {("suffix", "com")}, psl=psl) is not None
+    assert domain_loss(gh, {("suffix", "github.io")}, psl=psl) is not None
+    assert domain_loss(ten, {("suffix", "example.com")}, psl=psl) is None
+
+    # No cross-package credit.
+    with pytest.raises(ValueError, match="vendor"):
+        check_shrink(
+            {
+                "packages": {
+                    "vendor": {"count": 10, "type": "domain"},
+                    "cn": {"count": 1, "type": "domain"},
+                }
+            },
+            {
+                "packages": {
+                    "vendor": {"count": 8, "type": "domain"},
+                    "cn": {"count": 1, "type": "domain"},
+                }
+            },
+            previous_rows={
+                "vendor": ("domain", ten),
+                "cn": ("domain", {("full", "a.cn")}),
+            },
+            current_rows={
+                "vendor": (
+                    "domain",
+                    {("full", f"h{i}.example.com") for i in range(8)},
+                ),
+                "cn": ("domain", {("suffix", "example.com")}),
+            },
+        )
+
+
+def test_shrink_allowances_integrity_and_report(tmp_path):
+    from hashlib import sha256
+    from pathlib import Path
+
+    from ruleset_builder.shrink import check_shrink, load_allowances
+
+    real = load_allowances(Path("shrink-allowances.yaml"))
+    assert "vendor-google-cn" in real
+    assert "cn-cernet-ip" not in real
+    assert "vendor-apple-cn" not in real
+
+    bad_path = tmp_path / "bad.yaml"
+    for text in (
+        "x:\n  from: 10\n  to: 5\n  reason: mixed\n",
+        "x:\n  old_sha256: abc\n  new_sha256: def\n  reason: short\n",
+        f"x:\n  old_sha256: {'a' * 64}\n  new_sha256: {'b' * 64}\n  reason: ' '\n",
+    ):
+        bad_path.write_text(text)
+        with pytest.raises(ValueError, match="Invalid shrink allowance"):
+            load_allowances(bad_path)
+
+    prev_dir = tmp_path / "prev"
+    curr_dir = tmp_path / "curr"
+    prev_sums, curr_sums = {}, {}
+    pm, p_bytes = _write_pkg(
+        prev_dir, "pkg1", "domain", ["+.a.com", "+.b.com"], sums=prev_sums
+    )
+    pm, p2_bytes = _write_pkg(
+        prev_dir, "pkg2", "domain", ["+.c.com", "+.d.com"], manifest=pm, sums=prev_sums
+    )
+    cm, c_bytes = _write_pkg(
+        curr_dir, "pkg1", "domain", ["a.com", "+.b.com"], sums=curr_sums
+    )
+    cm, _ = _write_pkg(
+        curr_dir, "pkg2", "domain", ["+.c.com", "+.d.com"], manifest=cm, sums=curr_sums
+    )
+    _finalize_root(prev_dir, pm, prev_sums)
+    _finalize_root(curr_dir, cm, curr_sums)
+
+    # Legacy count waiver must NOT clear text-backed loss.
+    report = tmp_path / "shrink-diff.md"
+    with pytest.raises(ValueError, match="pkg1 semantic shrink"):
+        check_shrink(
+            pm,
+            cm,
+            {"pkg1": {"from": 2, "to": 1}},
+            previous_root=prev_dir,
+            current_root=curr_dir,
+            report_path=report,
+        )
+    assert report.exists() and "Publication was skipped" in report.read_text()
+
+    # Exact hash waiver clears pkg1 only and removes stale report.
+    hash_allow = {
+        "pkg1": {
+            "old_sha256": sha256(p_bytes).hexdigest(),
+            "new_sha256": sha256(c_bytes).hexdigest(),
+            "reason": "reviewed split",
+        }
+    }
+    check_shrink(
+        pm,
+        cm,
+        hash_allow,
+        previous_root=prev_dir,
+        current_root=curr_dir,
+        report_path=report,
+    )
+    assert not report.exists()
+
+    # Same allowance must NOT waive pkg2 when pkg2 shrinks.
+    cm2, _ = _write_pkg(
+        curr_dir, "pkg2", "domain", ["c.com", "+.d.com"], manifest=cm, sums=curr_sums
+    )
+    _finalize_root(curr_dir, cm2, curr_sums)
+    with pytest.raises(ValueError, match="pkg2 semantic shrink"):
+        check_shrink(
+            pm,
+            cm2,
+            {**hash_allow, "pkg2": hash_allow["pkg1"]},
+            previous_root=prev_dir,
+            current_root=curr_dir,
+        )
+
+    # Report sample list is bounded to 20 entries.
+    many_old = tmp_path / "many_old"
+    many_new = tmp_path / "many_new"
+    mm_old, _ = _write_pkg(
+        many_old, "big", "domain", [f"h{i}.example.com" for i in range(40)]
+    )
+    mm_new, _ = _write_pkg(many_new, "big", "domain", ["h0.example.com"])
+    _finalize_root(many_old, mm_old)
+    _finalize_root(many_new, mm_new)
+    with pytest.raises(ValueError, match="big semantic shrink"):
+        check_shrink(
+            mm_old,
+            mm_new,
+            previous_root=many_old,
+            current_root=many_new,
+            report_path=report,
+        )
+    sample_lines = [
+        ln for ln in report.read_text().splitlines() if ln.startswith("  - `")
+    ]
+    assert len(sample_lines) == 20
+
+    # Integrity failures (missing file, bad SHA256SUMS, count mismatch) raise even with 0 count delta.
+    (prev_dir / "mihomo/domain/pkg2.txt").unlink()
+    with pytest.raises(ValueError, match="Missing baseline rule file"):
+        check_shrink(pm, pm, previous_root=prev_dir, current_root=prev_dir)
+    (prev_dir / "mihomo/domain/pkg2.txt").write_bytes(p2_bytes)
+    bad_sums = {**prev_sums, "mihomo/domain/pkg1.txt": "0" * 64}
+    _finalize_root(prev_dir, pm, bad_sums)
+    with pytest.raises(ValueError, match="Baseline SHA256SUMS mismatch"):
+        check_shrink(pm, pm, previous_root=prev_dir, current_root=prev_dir)
+    _finalize_root(prev_dir, pm, prev_sums)
+    pm_bad = {
+        "packages": {**pm["packages"], "pkg1": {**pm["packages"]["pkg1"], "count": 99}}
+    }
+    with pytest.raises(ValueError, match="Baseline count mismatch"):
+        check_shrink(pm_bad, pm, previous_root=prev_dir, current_root=prev_dir)
+
+
+def test_verify_skips_when_no_baseline(tmp_path, monkeypatch):
+    from ruleset_builder import cli
+
+    monkeypatch.chdir(tmp_path)
+    root = tmp_path / "dist"
+    root.mkdir()
+    tool = tmp_path / "tool"
+    tool.touch()
+    monkeypatch.setattr(cli, "TOOL", tool)
+    monkeypatch.setattr(cli, "plan", lambda _: {})
+    monkeypatch.setattr(cli, "resolve", lambda *_: ({}, [], []))
+    monkeypatch.setattr(cli, "probes", lambda *_: None)
+    cli.run(root, {}, True)
+    cli.run(root, {}, False, previous=None)
+    assert not (tmp_path / ".local/cache/previous-manifest.json").exists()
+
+
+def test_update_semantic_shrink_does_not_promote(tmp_path, monkeypatch):
+    from ruleset_builder.shrink import check_shrink
+    from ruleset_builder.sources.update import update
+
+    monkeypatch.chdir(tmp_path)
+    (tmp_path / ".local/tmp").mkdir(parents=True)
+    fetch.CACHE.mkdir()
+    old = fetch.CACHE / "cf4"
+    old.write_bytes(b"old")
+    fetch.LOCK_PATH.write_bytes(b"original")
+    monkeypatch.setattr(
+        fetch, "LOCK", {"sources": {"cf4": {"url": "https://example.org"}}}
+    )
+    monkeypatch.setattr(
+        fetch,
+        "download",
+        lambda url, path, user_agent=None: path.write_bytes(b"1.1.1.0/24\n"),
+    )
+
+    def shrink_fail(*args, **kwargs):
+        check_shrink(
+            {"packages": {"x": {"count": 10, "type": "ipcidr"}}},
+            {"packages": {"x": {"count": 8, "type": "ipcidr"}}},
+        )
+
+    with pytest.raises(ValueError, match="shrank >10%"):
+        update(shrink_fail)
+    assert old.read_bytes() == b"old"
+    assert fetch.LOCK_PATH.read_bytes() == b"original"
+
+
+def test_update_bgptools_retry_reuses_matching_cache(tmp_path, monkeypatch):
+    import os
+
+    from ruleset_builder.sources.update import update
+
+    monkeypatch.chdir(tmp_path)
+    (tmp_path / ".local/tmp").mkdir(parents=True)
+    fetch.CACHE.mkdir()
+    cached = fetch.CACHE / "cf4"
+    cached.write_bytes(b"1.1.1.0/24\n")
+    os.utime(cached, (0, 0))
+    (fetch.CACHE / "cf4.request").touch()
+    entry = {
+        "url": "https://example.org/table.txt",
+        "user_agent": "builder",
+        "min_interval_sec": 1800,
+        "sha256": fetch.digest(cached),
+    }
+    monkeypatch.setattr(fetch, "LOCK", {"sources": {"cf4": entry}})
+    calls = []
+
+    def download(url, path, user_agent=None):
+        calls.append(url)
+        path.write_bytes(b"bad")
+
+    monkeypatch.setattr(fetch, "download", download)
+    update(lambda *args, **kwargs: None)
+    assert not calls
+
+    # Mismatched digest must still refuse cache reuse.
+    cached.write_bytes(b"corrupt")
+    os.utime(cached, (0, 0))
+    with pytest.raises(ValueError):
+        update(lambda *args, **kwargs: None)
+    assert calls == ["https://example.org/table.txt"]
+
+    # Reject source configs combining snapshot and min_interval_sec.
+    monkeypatch.setattr(
+        fetch,
+        "LOCK",
+        {
+            "sources": {
+                "bad": {
+                    "url": "https://example.org/{snapshot}",
+                    "snapshot": "abc",
+                    "min_interval_sec": 1800,
+                    "sha256": "0" * 64,
+                }
+            }
+        },
+    )
+    with pytest.raises(ValueError, match="Invalid source config"):
+        update(lambda *args, **kwargs: None)

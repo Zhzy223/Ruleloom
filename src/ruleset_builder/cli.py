@@ -7,8 +7,10 @@ from tempfile import TemporaryDirectory
 import yaml
 
 from .emit import render
+from .ir import domain
 from .report import package_license, report, validate_licenses
-from .resolve import plan, resolve
+from .resolve import custom, plan, resolve
+from .shrink import ALLOWANCES, SHRINK_REPORT, check_shrink, load_allowances
 from .sources.fetch import (
     SOURCES,
     TOOL,
@@ -23,10 +25,16 @@ from .sources.update import update
 from .verify import check_parts, parse_shadowrocket, probes, roundtrip
 
 DIST = Path("dist")
-ALLOWANCES = Path("shrink-allowances.yaml")
-
-
-BASELINE = Path(".local/cache/previous-manifest.json")
+__all__ = [
+    "ALLOWANCES",
+    "DIST",
+    "SHRINK_REPORT",
+    "check_shrink",
+    "load_allowances",
+    "main",
+    "run",
+    "verify_checksums",
+]
 
 
 def verify_checksums(root, expected):
@@ -46,43 +54,7 @@ def verify_checksums(root, expected):
         raise ValueError(f"Incomplete SHA256SUMS: {expected ^ seen}")
 
 
-def load_allowances(path=ALLOWANCES):
-    if not path.exists():
-        return {}
-    data = yaml.safe_load(path.read_text()) or {}
-    if not isinstance(data, dict):
-        raise TypeError(path)
-    for name, item in data.items():
-        if (
-            not isinstance(name, str)
-            or not isinstance(item, dict)
-            or type(item.get("from")) is not int
-            or type(item.get("to")) is not int
-            or item["from"] < item["to"]
-        ):
-            raise ValueError(f"Invalid shrink allowance: {name}")
-    return data
-
-
-def check_shrink(previous, current, allowances=None):
-    allowances = allowances or {}
-    for name, pkg in previous["packages"].items():
-        if name not in current["packages"]:
-            raise ValueError(f"Removed package: {name}")
-        current_count = current["packages"][name]["count"]
-        previous_count = pkg["count"]
-        if current_count * 10 < previous_count * 9:
-            allowed = allowances.get(name)
-            if (
-                isinstance(allowed, dict)
-                and allowed.get("from") == previous_count
-                and current_count >= allowed["to"]
-            ):
-                continue
-            raise ValueError(f"{name} shrank >10%, review before --skip-shrink-check")
-
-
-def run(root, paths, build, skip=False, sources=SOURCES):
+def run(root, paths, build, skip=False, sources=SOURCES, previous=None):
     specs = plan(Path("recipes"))
     counts = Counter()
     packages, audit, overrides = resolve(paths, specs, counts)
@@ -205,9 +177,38 @@ def run(root, paths, build, skip=False, sources=SOURCES):
     }
     if actual != expected:
         raise ValueError(f"Unexpected inventory: {actual ^ expected}")
-    baseline = DIST / "manifest.json" if build else BASELINE
-    if baseline.exists() and not skip:
-        check_shrink(json.loads(baseline.read_text()), manifest, load_allowances())
+    baseline = (
+        previous
+        if previous is not None
+        else (DIST / "manifest.json" if build else None)
+    )
+    if not skip:
+        if baseline is not None and baseline.exists():
+            psl_obj = None
+            if (
+                "psl" in paths
+                and paths["psl"].exists()
+                and paths["psl"].stat().st_size > 0
+            ):
+                allow = (
+                    {x for _, x in custom("psl-first-party-allow", "domain")}
+                    if Path("custom/psl-first-party-allow.txt").exists()
+                    else set()
+                )
+                psl_obj = domain.PSL(paths["psl"].read_text(), allow)
+            check_shrink(
+                json.loads(baseline.read_text()),
+                manifest,
+                load_allowances(),
+                previous_root=baseline.parent,
+                current_root=root,
+                current_rows=decoded,
+                psl=psl_obj,
+                report_path=SHRINK_REPORT,
+            )
+        else:
+            SHRINK_REPORT.unlink(missing_ok=True)
+            print("Shrink check skipped: no previous baseline")
     data = (json.dumps(manifest, indent=2, sort_keys=True) + "\n").encode()
     path = root / "manifest.json"
     if build:
@@ -244,21 +245,23 @@ def main():
         parser.error("update requires online access and shrink checks")
     install(args.offline)
     if args.command == "update":
-        update(run)
+        update(
+            lambda root, paths, build, sources=SOURCES: run(
+                root, paths, build, sources=sources, previous=args.previous
+            )
+        )
         return
     if args.command == "fetch-tools":
         return
     paths = {k: fetch(k, url, args.offline) for k, url in URLS.items()}
     if args.command == "verify":
-        run(DIST, paths, False, args.skip_shrink_check)
+        run(DIST, paths, False, args.skip_shrink_check, previous=args.previous)
         return
     with TemporaryDirectory(dir=".local/tmp") as tmp:
         stage = Path(tmp) / "dist"
-        run(stage, paths, True, args.skip_shrink_check)
+        run(stage, paths, True, args.skip_shrink_check, previous=args.previous)
         old = Path(tmp) / "previous"
         if DIST.exists():
-            if (DIST / "manifest.json").exists():
-                BASELINE.write_bytes((DIST / "manifest.json").read_bytes())
             DIST.rename(old)
         try:
             stage.rename(DIST)

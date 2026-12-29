@@ -67,7 +67,7 @@ FINAL,PROXY
 |---|---|
 | Monolithic lists | Service-specific sets subtract conflicts. Layer order resolves intentional parent-domain overlaps. |
 | Large downloads | Separate download hosts observed after HTTP 302 redirects. `bulk-proxy` matches `release-assets.githubusercontent.com` and excludes `github.com`. |
-| Upstream drift | `sources.lock.yaml` pins snapshots. A drop over 10% in any package blocks publication. Reviewed splits are listed in `shrink-allowances.yaml` and apply only to the recorded previous count. Daily checks cover MRS round trips and `SHA256SUMS`. |
+| Upstream drift | `sources.lock.yaml` pins snapshots. The semantic shrink gate compares candidate coverage against the previous published release (lost addresses and affected old CIDRs separately per IPv4/IPv6 family, uncovered rules for domains), letting lossless supernet/suffix consolidation pass. Reviewed intentional transitions are hash-pinned (`old_sha256`/`new_sha256`) in `shrink-allowances.yaml`; legacy count thresholds apply only when baseline text is absent. Daily checks cover MRS round trips and `SHA256SUMS`. |
 | Overblocking | Negative probes protect functional endpoints. See [PROBES.md](https://github.com/Zhzy223/Ruleloom/blob/release/PROBES.md) |
 
 <details>

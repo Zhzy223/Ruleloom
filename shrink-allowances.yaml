@@ -1,8 +1,7 @@
-# Reviewed moves into vendor-icloud, vendor-icloud-cn, and ai-apple.
-# An entry applies only when the previous published count equals `from`.
-vendor-apple-cn:
-  from: 8
-  to: 5
-vendor-apple-noncn:
-  from: 7
-  to: 6
+# Reviewed semantic transitions. Exact hash entries apply only to the recorded
+# baseline and candidate canonical Mihomo text files; legacy from/to count
+# entries apply only in manifest-only mode without baseline text.
+vendor-google-cn:
+  old_sha256: fdf1fcc08e7f33a627c31b63eed39dc08e758db497aa5545f63cfc4fe9496710
+  new_sha256: 9162c9a078bd6b0be53b63bd9ba90fdad1945d24729481f1767bdd9e317d8a3f
+  reason: Narrow googleapis.cn to full:www.googleapis.cn so services.googleapis.cn and other *.googleapis.cn hosts move to vendor-google-noncn.

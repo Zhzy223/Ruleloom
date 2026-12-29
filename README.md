@@ -67,7 +67,7 @@ FINAL,PROXY
 |---|---|
 | 单体大表难拆分 | 按服务拆包，用集合差集消除冲突，必须重叠的父域按层匹配。 |
 | 下载挤占日常线路 | 按实测 302 跳转目标拆出下载主机。例如 `bulk-proxy` 收录 `release-assets.githubusercontent.com`，不收 `github.com`。 |
-| 上游突变 | `sources.lock.yaml` 锁定快照，单包收缩超过 10% 停发。已复核的拆包写在 `shrink-allowances.yaml`，只对登记的旧计数生效。每日校验 `.mrs` 语义往返与 `SHA256SUMS`。 |
+| 上游突变 | `sources.lock.yaml` 锁定快照；语义收缩门禁基于上一版发布覆盖集校验（按 IPv4/IPv6 族分别校验丢失地址与受影响旧 CIDR，域名校验未覆盖旧规则，无损聚合可直接通过）。已复核的意图变更在 `shrink-allowances.yaml` 中按旧/新文件 SHA-256 精确登记；仅在无基线文本时回退到旧计数阈值。每日校验 `.mrs` 语义往返与 `SHA256SUMS`。 |
 | 广告规则误杀 | 用反向探针检查应放行的功能域名，具体断言见 [PROBES.md](https://github.com/Zhzy223/Ruleloom/blob/release/PROBES.md) |
 
 <details>

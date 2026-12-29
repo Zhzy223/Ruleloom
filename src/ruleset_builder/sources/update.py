@@ -41,19 +41,27 @@ def latest(name, entry, scratch):
     raise ValueError(name)
 
 
+def _within_interval(name, cached, interval):
+    return any(
+        p.exists() and time.time() - p.stat().st_mtime < interval
+        for p in (cached, fetch.CACHE / f"{name}.request")
+    )
+
+
 def update(run):
     candidate = deepcopy(fetch.LOCK)
     with TemporaryDirectory(dir=".local/tmp") as tmp:
         root = Path(tmp)
         paths = {}
         for name, entry in candidate["sources"].items():
+            if "snapshot" in entry and entry.get("min_interval_sec"):
+                raise ValueError(f"Invalid source config: {name}")
             cached = fetch.CACHE / name
             if (
                 entry.get("min_interval_sec")
                 and "snapshot" not in entry
                 and cached.exists()
-                and time.time() - cached.stat().st_mtime
-                < entry.get("min_interval_sec", 0)
+                and _within_interval(name, cached, entry["min_interval_sec"])
                 and fetch.digest(cached) == entry["sha256"]
             ):
                 paths[name] = fetch.fetch(

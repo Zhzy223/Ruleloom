@@ -3,12 +3,22 @@ on:
   schedule:
     - cron: '30 2 * * *'
   workflow_dispatch:
+    inputs:
+      refresh_sources:
+        description: Refresh upstream snapshots and commit sources.lock.yaml
+        required: true
+        type: boolean
+        default: true
 concurrency: ruleset-update
 jobs:
   build:
     permissions: { contents: read }
     timeout-minutes: 30
     if: github.event_name == 'schedule' || github.ref_name == github.event.repository.default_branch
+    outputs:
+      base_release: ${{ steps.baseline.outputs.oid }}
+    env:
+      BGPTOOLS_CONTACT: ${{ vars.BGPTOOLS_CONTACT || format('https://github.com/{0}', github.repository) }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
@@ -17,24 +27,69 @@ jobs:
       - uses: astral-sh/setup-uv@d0cc045d04ccac9d8b7881df0226f9e82c39688e # v6
         with:
           version: "0.14.0"
+      - id: cache
+        uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+        with:
+          path: .local/cache
+          key: ruleloom-sources-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('sources.lock.yaml') }}
+          restore-keys: |
+            ruleloom-sources-${{ runner.os }}-${{ runner.arch }}-
       - run: uv sync --locked
       - run: uv run --locked ruleset-builder fetch-tools
       - name: Restore shrink baseline
+        id: baseline
+        shell: bash
         run: |
-          if git cat-file -e origin/release:dist/manifest.json 2>/dev/null; then
-            mkdir -p dist
-            git show origin/release:dist/manifest.json > dist/manifest.json
-            cp dist/manifest.json "$RUNNER_TEMP/prev-manifest.json"
+          set -euo pipefail
+          if git show-ref --verify --quiet refs/remotes/origin/release; then
+            git cat-file -e origin/release:dist/manifest.json
+            git cat-file -e origin/release:dist/SHA256SUMS
+            mkdir -p "$RUNNER_TEMP/prev-dist"
+            git archive --format=tar origin/release:dist | tar -xf - -C "$RUNNER_TEMP/prev-dist"
+            echo "oid=$(git rev-parse refs/remotes/origin/release)" >> "$GITHUB_OUTPUT"
           fi
-      - run: uv run --locked ruleset-builder update
-        env:
-          BGPTOOLS_CONTACT: ${{ vars.BGPTOOLS_CONTACT || format('https://github.com/{0}', github.repository) }}
-      - run: uv run --locked ruleset-builder build --offline
-      - run: uv run --locked ruleset-builder verify --offline
+      - name: Refresh upstream snapshots
+        if: github.event_name == 'schedule' || inputs.refresh_sources
+        run: uv run --locked ruleset-builder update --previous "$RUNNER_TEMP/prev-dist/manifest.json"
+      - name: Build refreshed snapshots
+        if: github.event_name == 'schedule' || inputs.refresh_sources
+        run: uv run --locked ruleset-builder build --offline --previous "$RUNNER_TEMP/prev-dist/manifest.json"
+      - name: Build locked snapshots without refreshing
+        if: github.event_name == 'workflow_dispatch' && !inputs.refresh_sources
+        run: uv run --locked ruleset-builder build --previous "$RUNNER_TEMP/prev-dist/manifest.json"
+      - run: uv run --locked ruleset-builder verify --offline --previous "$RUNNER_TEMP/prev-dist/manifest.json"
       - run: uv run --locked pytest -q
       - run: uv run --locked ruff check src tests
       - run: uv run --locked ruff format --check src tests
-      - run: uv run --locked ruleset-builder report --previous "$RUNNER_TEMP/prev-manifest.json" --repo "$GITHUB_REPOSITORY" --out release-docs
+      - run: uv run --locked ruleset-builder report --previous "$RUNNER_TEMP/prev-dist/manifest.json" --repo "$GITHUB_REPOSITORY" --out release-docs
+      - name: Check source cache save
+        id: cache_check
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ "${{ steps.cache.outputs.cache-hit }}" != "true" ] || ! git diff --quiet -- sources.lock.yaml; then
+            echo "save=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "save=false" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+        if: steps.cache_check.outputs.save == 'true'
+        with:
+          path: .local/cache
+          key: ruleloom-sources-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('sources.lock.yaml') }}
+      - name: Summarize build failure
+        if: failure()
+        shell: bash
+        run: |
+          {
+            echo '## Update failed; publication skipped'
+            echo
+            if [[ -s .local/reports/shrink-diff.md ]]; then
+              cat .local/reports/shrink-diff.md
+            else
+              echo 'See the first failed step for fetch, validation, locked-source availability, or test diagnostics.'
+            fi
+          } >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: verified-rules
@@ -58,6 +113,18 @@ jobs:
           name: verified-rules
       - name: Publish lock and artifacts atomically
         run: |
+          set -euo pipefail
+          base_release="${{ needs.build.outputs.base_release }}"
+          if [ -n "$base_release" ]; then
+            actual_release="$(git rev-parse refs/remotes/origin/release)"
+            if [ "$actual_release" != "$base_release" ]; then
+              echo "origin/release moved from $base_release to $actual_release" >&2
+              exit 1
+            fi
+          elif git show-ref --verify --quiet refs/remotes/origin/release; then
+            echo "origin/release appeared during build" >&2
+            exit 1
+          fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add sources.lock.yaml
@@ -68,11 +135,16 @@ jobs:
           cp release-docs/{CATALOG,PROBES}.md .
           files=(dist sources.lock.yaml LICENSES NOTICE.md CATALOG.md PROBES.md)
           git add -f "${files[@]}"
-          parent=()
-          if git show-ref --verify --quiet refs/remotes/origin/release; then
-            parent=(-p origin/release)
+          tree="$(git write-tree)"
+          if [ -n "$base_release" ] && [ "$tree" = "$(git rev-parse "${base_release}^{tree}")" ]; then
+            echo 'Release tree unchanged; skipping tag and release upload.'
+            exit 0
           fi
-          release=$(git commit-tree "$(git write-tree)" "${parent[@]}" -m "Build $(git rev-parse HEAD)")
+          parent=()
+          if [ -n "$base_release" ]; then
+            parent=(-p "$base_release")
+          fi
+          release=$(git commit-tree "$tree" "${parent[@]}" -m "Build $(git rev-parse HEAD)")
           base="v$(date -u +%Y.%m.%d)"
           tag="$base"
           n=1
