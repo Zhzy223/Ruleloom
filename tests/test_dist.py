@@ -42,6 +42,11 @@ def test_real_outputs():
             "overrides": name,
             "witness": "wetv.qq.com",
         } in manifest["overrides"]
+    assert {
+        "package": "vendor-google-cn",
+        "overrides": "vendor-google-noncn",
+        "witness": "www.googleapis.cn",
+    } in manifest["overrides"]
 
 
 @pytest.mark.skipif(not TOOL.exists(), reason="Requires local Mihomo")
@@ -58,6 +63,23 @@ def test_same_count_substitution(tmp_path):
 def test_first_match_order():
     manifest = json.loads((DIST / "manifest.json").read_text())
     pending = {
+        "services.googleapis.cn": "vendor-google-noncn",
+        "other.googleapis.cn": "vendor-google-noncn",
+        "www.googleapis.com": "vendor-google-noncn",
+        "rr4---sn-ni5eln7e.xn--ngstr-lra8j.com": "vendor-google-noncn",
+        "connectivitycheck.gstatic.com": "vendor-google-noncn",
+        "android.googleapis.com": "vendor-google-noncn",
+        "fcmregistrations.googleapis.com": "vendor-google-noncn",
+        "update.googleapis.com": "vendor-google-noncn",
+        "www.googleapis.cn": "vendor-google-cn",
+        "gemini.gstatic.com": "ai-google",
+        "youtubei.googleapis.com": "media-youtube",
+        "cp10.cloudflare.com": "ai-apple",
+        "pool.ntp.org": "connectivity-cn",
+        "ocsp.digicert.cn": "connectivity-cn",
+        "hw-edge-v2.solseed.cn": "cn",
+        "img.teddymobile.cn": "cn",
+        "crashlyticsreports-pa.googleapis.com": "reject-telemetry",
         "login.microsoft.com": "vendor-microsoft-cn",
         "login.partner.microsoftonline.cn": "vendor-microsoft-cn",
         "aadcdn.msftauthimages.net": "vendor-microsoft-cn",

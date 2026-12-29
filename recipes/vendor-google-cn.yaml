@@ -2,4 +2,4 @@ type: domain
 union: [custom:vendor-google-cn]
 layer: 5
 polarity: direct
-allow_overrides: [cn, cn-lite]
+allow_overrides: [cn, cn-lite, vendor-google-noncn]

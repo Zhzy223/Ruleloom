@@ -44,3 +44,4 @@ full:xapi.ozon.by
 full:xapi.ozon.com.kz
 full:xapi.ozon.com.by
 full:xapi.ozonru.me
+full:ocsp.digicert.cn

@@ -59,6 +59,7 @@ FINAL,PROXY
 | Streaming by region | Before `cn`, assign separate regional exits to `media-hbo`, `media-tiktok` and `media-netflix`. `geo-hkmotw` classifies IPs in Hong Kong, Macao and Taiwan. It cannot unlock content. |
 | Shadowrocket · iOS · 5 | `lan` → `private-domain` → `reject-ads-lite` → `ai` → `cn-lite` |
 | International iCloud / Apple Intelligence | After this upgrade, load `ai-apple`, `vendor-icloud` (proxy) and `vendor-icloud-cn` (direct) before `cn`. Updating only `vendor-apple-cn` leaves `icloud.com`, `icloud.com.cn` and CloudKit without a domain rule, so they follow the final policy. |
+| Google Play downloads | After upgrading, update both `vendor-google-cn` and `vendor-google-noncn` and keep `vendor-google-noncn` on the Google policy group. Updating only one lets `services.googleapis.cn` and the download CDN take different exits, stalling downloads on "Waiting". |
 
 ## What the checks protect
 

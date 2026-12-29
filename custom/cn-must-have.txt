@@ -46,3 +46,5 @@ suffix:oneplus.com
 suffix:taobao.com
 suffix:jd.com
 suffix:bilibili.com
+full:hw-edge-v2.solseed.cn
+full:img.teddymobile.cn

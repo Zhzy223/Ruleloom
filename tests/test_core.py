@@ -225,6 +225,37 @@ def test_psl_private():
             p.check("suffix", value)
 
 
+def test_google_cn_noncn_play_split():
+    cn, noncn = "vendor-google-cn", "vendor-google-noncn"
+    groups = {
+        cn: {("full", "www.googleapis.cn")},
+        noncn: {("suffix", "googleapis.cn")},
+    }
+    specs = {
+        cn: {"layer": 5, "polarity": "direct", "allow_overrides": [noncn]},
+        noncn: {"layer": 6, "polarity": "proxy"},
+    }
+    assert domain.conflicts(groups, specs) == [
+        {"package": cn, "overrides": noncn, "witness": "www.googleapis.cn"}
+    ]
+    for change in ({"allow_overrides": []}, {"layer": 6}):
+        with pytest.raises(ValueError, match="overlap"):
+            domain.conflicts(groups, {**specs, cn: {**specs[cn], **change}})
+
+
+def test_google_play_services_cannot_sit_only_in_noncn():
+    groups = {
+        "vendor-google-cn": {("suffix", "googleapis.cn")},
+        "vendor-google-noncn": {("full", "services.googleapis.cn")},
+    }
+    specs = {
+        "vendor-google-cn": {"layer": 5, "polarity": "direct"},
+        "vendor-google-noncn": {"layer": 6, "polarity": "proxy"},
+    }
+    with pytest.raises(ValueError, match="Domain overlap"):
+        domain.conflicts(groups, specs)
+
+
 def test_overrides():
     groups = {"a": {("suffix", "x.org")}, "b": {("full", "y.x.org")}}
     specs = {"a": {"layer": 2}, "b": {"layer": 1, "allow_overrides": ["a"]}}

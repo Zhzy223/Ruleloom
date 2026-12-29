@@ -23,3 +23,7 @@
 - L8 `cn-cernet-ip`、`cn-ip`、`geo-hkmotw`
 
 机器可读顺序见 `order_contract`。同层独立包先于合成包。默认首匹配探针跳过可选包，`first_miss` 要求域名属于当前包，同时由更早的层接管。
+
+Play 下载调度 `services.googleapis.cn` 与下载 CDN `+.xn--ngstr-lra8j.com` 同属 `vendor-google-noncn`，共用出口。`vendor-google-cn` 将 `googleapis.cn` 收窄为 `full:www.googleapis.cn`，在 `allow_overrides` 中追加 `vendor-google-noncn`，让该主机优先直连。
+
+`gstatic.com`、`googleapis.com`、`storage.googleapis.com` 和 `googleusercontent.com` 保留在 `SHARED`。`vendor-google-noncn` 对这些共享区仅用 `full:` 精确匹配选定主机，避免覆盖租户域名和 Firebase 遥测。

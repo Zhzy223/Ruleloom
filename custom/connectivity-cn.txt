@@ -17,3 +17,5 @@ suffix:apple.cn
 suffix:windowsupdate.com
 suffix:update.microsoft.com
 full:ipv6.msftconnecttest.com
+full:pool.ntp.org
+full:ocsp.digicert.cn

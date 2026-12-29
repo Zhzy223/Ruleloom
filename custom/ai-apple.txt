@@ -5,3 +5,4 @@ full:apple-relay.apple.com
 full:apple-relay.cloudflare.com
 full:apple-relay.fastly-edge.com
 full:cp4.cloudflare.com
+full:cp10.cloudflare.com

@@ -59,6 +59,7 @@ FINAL,PROXY
 | 流媒体分区 | 在 `cn` 前分别给 `media-hbo`、`media-tiktok`、`media-netflix` 选择相应地区节点。`geo-hkmotw` 只分类港澳台 IP，不能解锁内容。 |
 | Shadowrocket · iOS · 5 | `lan` → `private-domain` → `reject-ads-lite` → `ai` → `cn-lite` |
 | 国际 iCloud / Apple 智能 | 升级后必须在 `cn` 前同时加载 `ai-apple`、`vendor-icloud`（代理）和 `vendor-icloud-cn`（直连）。只更新 `vendor-apple-cn` 时，`icloud.com`、`icloud.com.cn` 和 CloudKit 不再有域名规则，会落到兜底。 |
+| Google Play 下载 | 升级后须同时更新 `vendor-google-cn` 与 `vendor-google-noncn`，并把 `vendor-google-noncn` 指向 Google 策略组。只更新其中一个时，`services.googleapis.cn` 与下载 CDN 会分走不同出口，下载可能停在“等待中”。 |
 
 ## 规则如何取舍
 
