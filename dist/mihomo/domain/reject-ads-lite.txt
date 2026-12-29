@@ -111,7 +111,6 @@
 ad-channel.diwodiwo.xyz
 +.ad-delivery.net
 ad-display.diwodiwo.xyz
-+.ad-drop.jp
 +.ad-good.com
 +.ad-m.asia
 +.ad-plus.com.tr
@@ -188,6 +187,7 @@ adfstat.yandex.ru
 +.adivery.com
 +.adivery.ir
 +.adjoe-programmatic.com
++.adjoe.zone
 +.adjust.com
 +.adjust.io
 +.adjust.net.in
@@ -594,8 +594,6 @@ api.mindbox.ru
 +.appnexus.com
 +.appocean.media
 +.appodeal.com
-+.appsflyer.com
-+.appsflyersdk.com
 +.appsgeyser.com
 +.apptentive.com
 +.apptornado.com
@@ -619,6 +617,7 @@ api.mindbox.ru
 +.artfut.com
 +.artsai.com
 +.arwf.org
++.asaronbelight.qpon
 +.ascendeum.com
 +.ascendeummedia.com
 +.asdfix.com
@@ -809,6 +808,7 @@ beginners-adv.ozon.ru
 +.bounceexchange.com
 +.bouncex.net
 +.boxypluckunrelated.com
++.boyfriend.show
 +.bqstreamer.com
 +.bracdn.online
 +.brainlyads.com
@@ -858,7 +858,6 @@ bs.mail.ru
 +.budgingtusseh.qpon
 +.bufingarribes.com
 +.bugherd.com
-+.bugsnag.com
 +.bullionglidingscuttle.com
 +.bullwhip.cloud
 +.bumlam.com
@@ -911,7 +910,6 @@ bs.mail.ru
 +.cdn-fc.com
 +.cdn-fileserver.com
 +.cdn-net.com
-+.cdn-settings.segment.com
 +.cdn-spurit.com
 +.cdn-vitals.com
 +.cdn.banclip.com
@@ -946,7 +944,6 @@ bs.mail.ru
 +.chestgoingpunch.com
 +.chickgoddess.com
 +.chicoryapp.com
-+.childlikeform.com
 +.childrendreami.com
 +.chilihandshakewing.com
 +.chilipiper.com
@@ -1163,10 +1160,8 @@ click.rustore.ru
 +.dcbosf.com
 +.dclsrv.com
 +.dd133.com
-+.ddlnk.net
 +.de17a.com
 +.deadlinefunnel.com
-+.debutfiddle.com
 +.decentriq.com
 +.decibelinsight.net
 +.decide.dev
@@ -1366,7 +1361,6 @@ click.rustore.ru
 +.exactag.com
 +.exacttargetapis.com
 +.excavatenearbywand.com
-+.excellentwave.me
 +.exchange4media.com
 +.exco-pb.com
 +.excuditcycle.cfd
@@ -1470,7 +1464,6 @@ click.rustore.ru
 +.fpcdn.io
 +.fpconfig.net
 +.fpjs.io
-+.fpjscdn.net
 +.fpnpmcdn.net
 +.fptls.com
 +.franecki.net
@@ -1483,7 +1476,6 @@ click.rustore.ru
 +.freegeoip.net
 +.freeprivacypolicy.com
 +.fresh8.co
-+.freshmarketer.com
 +.freshpaint-cdn.com
 +.frhiys.com
 +.friendfinderinc.com
@@ -1700,6 +1692,7 @@ google-analytics-suite.ozon.ru
 +.hikvision-cctv.su
 +.hillscodger.qpon
 +.histats.com
++.hit.ua
 +.hitwebcounter.com
 +.hockeystack.com
 +.holahupa.com
@@ -1707,7 +1700,6 @@ google-analytics-suite.ozon.ru
 +.holmesmind.com
 +.hoodline.com
 +.hookspf.com
-+.hotjar.com
 +.hotjar.io
 +.hotlog.ru
 +.hotrk0.com
@@ -1755,7 +1747,6 @@ google-analytics-suite.ozon.ru
 +.id5-tech.io
 +.idealmedia.io
 +.idsequoia.ai
-+.idsync.segment.com
 +.iesnare.com
 +.iflirts.com
 +.ihago.net
@@ -1811,6 +1802,7 @@ informer.yandex.ru
 +.ingest-lr.com
 +.inhousedsp.com
 +.inkvm.com
++.inmarket.com
 +.inmobi.com
 +.inmobiapis.com
 +.inmobicdn.net
@@ -1866,6 +1858,7 @@ informer.yandex.ru
 +.iris.tv
 +.ironbeast.io
 +.iseaskies.com
++.isnssdk.com
 +.ispot.tv
 +.isstarsbuilding.com
 +.itbakit.com
@@ -1925,6 +1918,7 @@ informer.yandex.ru
 +.kayzen.io
 +.kbos.net
 +.kctag.net
++.keen.io
 +.keenriver.me
 +.kepler-37b.com
 +.kettledroopingcontinuation.com
@@ -1953,6 +1947,7 @@ informer.yandex.ru
 +.krushmedia.com
 +.krxd.net
 +.ktmrtb.com
++.kueez.com
 +.kueez.net
 +.kueezrtb.com
 +.kuolkoola.com
@@ -2037,7 +2032,6 @@ loyalnost-adv.ozon.ru
 +.lr-intake.com
 +.lrkt-in.com
 +.ltmsphrcl.net
-+.luckyorange.com
 +.luckyorange.net
 +.luckypush.pro
 +.luckysportsgear.com
@@ -2176,11 +2170,11 @@ marketing-info.wildberries.ru
 +.mnbvcxzq.com
 +.mndx1.com
 +.mng-digisubs-prod.com
++.mnpa6gtrk.com
 +.moat.com
 +.moatads.com
 +.mobfox.com
 +.mobidriven.com
-+.mobile-service.segment.com
 +.mobileadexchange.net
 +.mobileadstrk.com
 +.mobileapptracking.com
@@ -2220,7 +2214,6 @@ marketing-info.wildberries.ru
 +.mossturbo.com
 +.mothdesert.com
 +.mountain.com
-+.mouseflow.com
 +.moviead55.ru
 +.mowell.tech
 +.mox.tv
@@ -2251,6 +2244,7 @@ marketing-info.wildberries.ru
 +.myadx.net
 +.myaffiliates.com
 +.myangular.life
++.myavlive.com
 +.mybluehost.me
 +.mydates.com
 +.myfidevs.io
@@ -2598,7 +2592,6 @@ pixel.yandex.com
 +.prodmp.ru
 +.productsup.com
 prodvizhenie-adv.ozon.ru
-+.profiles.segment.com
 +.profitabledisplaycontent.com
 +.profitableratecpmnetwork.com
 +.profitmetrics.io
@@ -2811,6 +2804,7 @@ report.ap.yandex-net.ru
 +.rmtag.com
 +.rmzsglng.com
 +.rnengage.com
++.roarsbat.com
 +.robin-flow.com
 +.robotrefinery.com
 +.rodexchange.com
@@ -2933,8 +2927,6 @@ rs.mail.ru
 +.seenitro.com
 +.seenthis.se
 +.segmentapis.com
-+.segmenthub.com
-+.segmentify.com
 +.segolparmese.qpon
 +.segreencolumn.com
 +.selectmedia.asia
@@ -3068,11 +3060,11 @@ rs.mail.ru
 +.solidaura.mobi
 +.soloway.ru
 +.solta.io
-+.solucx.com.br
 +.somplo.com
 +.sonataplatform.com
 +.sonicsads.com
 +.sonobi.com
++.soom.la
 +.sootoarathus.net
 +.sophi.io
 +.sorivek.com
@@ -3119,6 +3111,7 @@ stacks.vk-portal.net
 +.stackstaging.com
 +.stackup-ai.com
 +.stalkoda.com
++.stamye.tech
 +.stape.io
 +.stape.net
 +.stapecdn.com
@@ -3345,6 +3338,7 @@ top-staging.mail.ru
 +.trafficstars.com
 +.traffinity.pro
 +.traffmovie.com
++.trafmag.com
 +.tranquilveranda.com
 +.trasre.com
 +.traversedlp.com
@@ -3493,6 +3487,7 @@ top-staging.mail.ru
 +.vaicore.site
 +.vaicore.store
 +.vaicore.xyz
++.vak345.com
 +.valuad.cloud
 +.valuad.io
 +.valuecommerce.com
@@ -3574,6 +3569,7 @@ visor.sberbank.ru
 +.voicefive.com
 +.voisetech.com
 +.voluumtrk3.com
++.voodoo.com
 +.vowajafonijove.com
 +.voxus.com.br
 +.voyeurhit.com
@@ -3582,7 +3578,6 @@ visor.sberbank.ru
 +.vr-gc.com
 +.vrtcal.com
 +.vstserv.com
-+.vtmarkets.com
 +.vtrk-auc86.com
 +.vungle.com
 +.vwo.com

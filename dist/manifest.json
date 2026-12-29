@@ -1,5 +1,5 @@
 {
-  "dlc_commit": "a7c1bf078fcf19d9853a74b913b1be8acbf2b9e6",
+  "dlc_commit": "4cd51a28285acfbbc095d6e1d92dd625b9e365f0",
   "excluded_rules": [
     {
       "attrs": [],
@@ -449,7 +449,7 @@
         "ads"
       ],
       "kind": "domain",
-      "line": 403,
+      "line": 405,
       "package": "cn",
       "reason": "psl-exact",
       "source": "bytedance",
@@ -567,7 +567,7 @@
     {
       "attrs": [],
       "kind": "domain",
-      "line": 509,
+      "line": 511,
       "package": "cn",
       "reason": "unsafe-suffix",
       "source": "geolocation-cn",
@@ -576,7 +576,7 @@
     {
       "attrs": [],
       "kind": "domain",
-      "line": 510,
+      "line": 512,
       "package": "cn",
       "reason": "unsafe-suffix",
       "source": "geolocation-cn",
@@ -715,11 +715,34 @@
     {
       "attrs": [],
       "kind": "domain",
-      "line": 13,
+      "line": 25,
       "package": "comm-social",
       "reason": "unsafe-suffix",
       "source": "twitter",
       "value": "twitter.map.fastly.net"
+    },
+    {
+      "attrs": [
+        "ads"
+      ],
+      "kind": "full",
+      "line": 27,
+      "package": "comm-social",
+      "reason": "attribute",
+      "source": "twitter",
+      "value": "ads-api.twitter.com"
+    },
+    {
+      "attrs": [
+        "ads",
+        "telemetry"
+      ],
+      "kind": "full",
+      "line": 28,
+      "package": "comm-social",
+      "reason": "attribute",
+      "source": "twitter",
+      "value": "o30969.ingest.us.sentry.io"
     },
     {
       "attrs": [
@@ -1514,6 +1537,54 @@
       "package": "media-tiktok",
       "reason": "attribute",
       "source": "tiktok",
+      "value": "ads-api.tiktok.com"
+    },
+    {
+      "attrs": [
+        "!cn",
+        "ads"
+      ],
+      "kind": "domain",
+      "line": 44,
+      "package": "media-tiktok",
+      "reason": "attribute",
+      "source": "tiktok",
+      "value": "ads-sg.tiktok.com"
+    },
+    {
+      "attrs": [
+        "!cn",
+        "ads"
+      ],
+      "kind": "domain",
+      "line": 45,
+      "package": "media-tiktok",
+      "reason": "attribute",
+      "source": "tiktok",
+      "value": "ads.tiktok.com"
+    },
+    {
+      "attrs": [
+        "!cn",
+        "telemetry"
+      ],
+      "kind": "domain",
+      "line": 46,
+      "package": "media-tiktok",
+      "reason": "attribute",
+      "source": "tiktok",
+      "value": "analytics-sg.tiktok.com"
+    },
+    {
+      "attrs": [
+        "!cn",
+        "telemetry"
+      ],
+      "kind": "domain",
+      "line": 47,
+      "package": "media-tiktok",
+      "reason": "attribute",
+      "source": "tiktok",
       "value": "analytics.tiktok.com"
     },
     {
@@ -1995,6 +2066,54 @@
       "package": "proxy-exceptions",
       "reason": "excluded-dlc",
       "source": "tiktok",
+      "value": "ads-api.tiktok.com"
+    },
+    {
+      "attrs": [
+        "!cn",
+        "ads"
+      ],
+      "kind": "domain",
+      "line": 44,
+      "package": "proxy-exceptions",
+      "reason": "excluded-dlc",
+      "source": "tiktok",
+      "value": "ads-sg.tiktok.com"
+    },
+    {
+      "attrs": [
+        "!cn",
+        "ads"
+      ],
+      "kind": "domain",
+      "line": 45,
+      "package": "proxy-exceptions",
+      "reason": "excluded-dlc",
+      "source": "tiktok",
+      "value": "ads.tiktok.com"
+    },
+    {
+      "attrs": [
+        "!cn",
+        "telemetry"
+      ],
+      "kind": "domain",
+      "line": 46,
+      "package": "proxy-exceptions",
+      "reason": "excluded-dlc",
+      "source": "tiktok",
+      "value": "analytics-sg.tiktok.com"
+    },
+    {
+      "attrs": [
+        "!cn",
+        "telemetry"
+      ],
+      "kind": "domain",
+      "line": 47,
+      "package": "proxy-exceptions",
+      "reason": "excluded-dlc",
+      "source": "tiktok",
       "value": "analytics.tiktok.com"
     },
     {
@@ -2002,7 +2121,7 @@
         "ads"
       ],
       "kind": "domain",
-      "line": 403,
+      "line": 405,
       "package": "reject-ads",
       "reason": "psl-exact",
       "source": "bytedance",
@@ -2035,7 +2154,7 @@
         "ads"
       ],
       "kind": "domain",
-      "line": 403,
+      "line": 405,
       "package": "reject-ads-lite",
       "reason": "psl-exact",
       "source": "bytedance",
@@ -5182,12 +5301,12 @@
     },
     {
       "attrs": [],
-      "kind": "full",
-      "line": 46,
+      "kind": "domain",
+      "line": 43,
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "google-deepmind",
-      "value": "cloudaicompanion.googleapis.com"
+      "value": "google.ai"
     },
     {
       "attrs": [],
@@ -5196,7 +5315,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "google-deepmind",
-      "value": "cloudcode-pa.googleapis.com"
+      "value": "cloudaicompanion.googleapis.com"
     },
     {
       "attrs": [],
@@ -5205,16 +5324,16 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "google-deepmind",
-      "value": "daily-cloudcode-pa.googleapis.com"
+      "value": "cloudcode-pa.googleapis.com"
     },
     {
       "attrs": [],
       "kind": "full",
-      "line": 51,
+      "line": 49,
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "google-deepmind",
-      "value": "aicode.clients.google.com"
+      "value": "daily-cloudcode-pa.googleapis.com"
     },
     {
       "attrs": [],
@@ -5223,7 +5342,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "google-deepmind",
-      "value": "aicode.clients6.google.com"
+      "value": "aicode.clients.google.com"
     },
     {
       "attrs": [],
@@ -5232,7 +5351,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "google-deepmind",
-      "value": "aicode.googleapis.com"
+      "value": "aicode.clients6.google.com"
     },
     {
       "attrs": [],
@@ -5241,16 +5360,16 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "google-deepmind",
-      "value": "aida.googleapis.com"
+      "value": "aicode.googleapis.com"
     },
     {
       "attrs": [],
-      "kind": "domain",
-      "line": 57,
+      "kind": "full",
+      "line": 55,
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "google-deepmind",
-      "value": "antigravity-unleash.goog"
+      "value": "aida.googleapis.com"
     },
     {
       "attrs": [],
@@ -5259,7 +5378,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "google-deepmind",
-      "value": "antigravity.google"
+      "value": "antigravity-unleash.goog"
     },
     {
       "attrs": [],
@@ -5268,16 +5387,16 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "google-deepmind",
-      "value": "antigravity.google.com"
+      "value": "antigravity.google"
     },
     {
       "attrs": [],
-      "kind": "full",
+      "kind": "domain",
       "line": 60,
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "google-deepmind",
-      "value": "antigravity-pa.googleapis.com"
+      "value": "antigravity.google.com"
     },
     {
       "attrs": [],
@@ -5286,7 +5405,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "google-deepmind",
-      "value": "antigravity.googleapis.com"
+      "value": "antigravity-pa.googleapis.com"
     },
     {
       "attrs": [],
@@ -5295,16 +5414,16 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "google-deepmind",
-      "value": "antigravity.static.usercontent.goog"
+      "value": "antigravity.googleapis.com"
     },
     {
       "attrs": [],
-      "kind": "domain",
-      "line": 65,
+      "kind": "full",
+      "line": 63,
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "google-deepmind",
-      "value": "jules.google"
+      "value": "antigravity.static.usercontent.goog"
     },
     {
       "attrs": [],
@@ -5313,16 +5432,16 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "google-deepmind",
-      "value": "jules.google.com"
+      "value": "jules.google"
     },
     {
       "attrs": [],
       "kind": "domain",
-      "line": 69,
+      "line": 67,
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "google-deepmind",
-      "value": "notebook.google"
+      "value": "jules.google.com"
     },
     {
       "attrs": [],
@@ -5331,7 +5450,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "google-deepmind",
-      "value": "notebook.google.com"
+      "value": "notebook.google"
     },
     {
       "attrs": [],
@@ -5340,7 +5459,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "google-deepmind",
-      "value": "notebooklm.google"
+      "value": "notebook.google.com"
     },
     {
       "attrs": [],
@@ -5349,16 +5468,16 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "google-deepmind",
-      "value": "notebooklm.google.com"
+      "value": "notebooklm.google"
     },
     {
       "attrs": [],
-      "kind": "full",
+      "kind": "domain",
       "line": 73,
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "google-deepmind",
-      "value": "labstailwind.pa.googleapis.com"
+      "value": "notebooklm.google.com"
     },
     {
       "attrs": [],
@@ -5367,7 +5486,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "google-deepmind",
-      "value": "notebooklm-pa.googleapis.com"
+      "value": "labstailwind.pa.googleapis.com"
     },
     {
       "attrs": [],
@@ -5376,16 +5495,16 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "google-deepmind",
-      "value": "notebooklm.googleapis.com"
+      "value": "notebooklm-pa.googleapis.com"
     },
     {
       "attrs": [],
-      "kind": "domain",
-      "line": 78,
+      "kind": "full",
+      "line": 76,
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "google-deepmind",
-      "value": "flow.google"
+      "value": "notebooklm.googleapis.com"
     },
     {
       "attrs": [],
@@ -5394,7 +5513,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "google-deepmind",
-      "value": "flow.google.com"
+      "value": "flow.google"
     },
     {
       "attrs": [],
@@ -5403,7 +5522,7 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "google-deepmind",
-      "value": "labs.google"
+      "value": "flow.google.com"
     },
     {
       "attrs": [],
@@ -5412,12 +5531,21 @@
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "google-deepmind",
+      "value": "labs.google"
+    },
+    {
+      "attrs": [],
+      "kind": "domain",
+      "line": 82,
+      "package": "vendor-google-noncn",
+      "reason": "excluded-dlc",
+      "source": "google-deepmind",
       "value": "labs.google.com"
     },
     {
       "attrs": [],
       "kind": "full",
-      "line": 82,
+      "line": 83,
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "google-deepmind",
@@ -5426,7 +5554,7 @@
     {
       "attrs": [],
       "kind": "domain",
-      "line": 85,
+      "line": 86,
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "google-deepmind",
@@ -5435,7 +5563,7 @@
     {
       "attrs": [],
       "kind": "domain",
-      "line": 86,
+      "line": 87,
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "google-deepmind",
@@ -5444,7 +5572,7 @@
     {
       "attrs": [],
       "kind": "domain",
-      "line": 89,
+      "line": 90,
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "google-deepmind",
@@ -5453,7 +5581,7 @@
     {
       "attrs": [],
       "kind": "domain",
-      "line": 90,
+      "line": 91,
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "google-deepmind",
@@ -5462,7 +5590,7 @@
     {
       "attrs": [],
       "kind": "full",
-      "line": 91,
+      "line": 92,
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "google-deepmind",
@@ -7665,7 +7793,7 @@
     {
       "attrs": [],
       "kind": "domain",
-      "line": 54,
+      "line": 55,
       "package": "vendor-microsoft-noncn",
       "reason": "unsafe-suffix",
       "source": "azure",
@@ -7674,7 +7802,7 @@
     {
       "attrs": [],
       "kind": "domain",
-      "line": 55,
+      "line": 56,
       "package": "vendor-microsoft-noncn",
       "reason": "unsafe-suffix",
       "source": "azure",
@@ -7683,7 +7811,7 @@
     {
       "attrs": [],
       "kind": "domain",
-      "line": 56,
+      "line": 57,
       "package": "vendor-microsoft-noncn",
       "reason": "unsafe-suffix",
       "source": "azure",
@@ -7694,7 +7822,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 57,
+      "line": 58,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -7705,7 +7833,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 60,
+      "line": 61,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -7716,7 +7844,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 62,
+      "line": 63,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -7727,7 +7855,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 65,
+      "line": 66,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -7738,7 +7866,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 66,
+      "line": 67,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -7749,7 +7877,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 67,
+      "line": 68,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -7758,7 +7886,7 @@
     {
       "attrs": [],
       "kind": "domain",
-      "line": 71,
+      "line": 72,
       "package": "vendor-microsoft-noncn",
       "reason": "unsafe-suffix",
       "source": "azure",
@@ -7767,7 +7895,7 @@
     {
       "attrs": [],
       "kind": "domain",
-      "line": 72,
+      "line": 73,
       "package": "vendor-microsoft-noncn",
       "reason": "unsafe-suffix",
       "source": "azure",
@@ -7778,7 +7906,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 73,
+      "line": 74,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -7789,7 +7917,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 74,
+      "line": 75,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -7800,7 +7928,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 75,
+      "line": 76,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -7811,7 +7939,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 76,
+      "line": 77,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -7822,7 +7950,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 78,
+      "line": 79,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -7833,7 +7961,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 79,
+      "line": 80,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -7844,7 +7972,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 80,
+      "line": 81,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -7855,7 +7983,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 81,
+      "line": 82,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -7866,7 +7994,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 82,
+      "line": 83,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -7877,33 +8005,11 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 87,
-      "package": "vendor-microsoft-noncn",
-      "reason": "attribute",
-      "source": "azure",
-      "value": "hdinsightservices.cn"
-    },
-    {
-      "attrs": [
-        "telemetry"
-      ],
-      "kind": "domain",
       "line": 88,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
-      "value": "in.applicationinsights.azure.com"
-    },
-    {
-      "attrs": [
-        "cn"
-      ],
-      "kind": "domain",
-      "line": 90,
-      "package": "vendor-microsoft-noncn",
-      "reason": "attribute",
-      "source": "azure",
-      "value": "management-azure-devices-provisioning.cn"
+      "value": "hdinsightservices.cn"
     },
     {
       "attrs": [
@@ -7914,18 +8020,18 @@
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
-      "value": "management-azure-devices.cn"
+      "value": "management-azure-devices-provisioning.cn"
     },
     {
       "attrs": [
         "cn"
       ],
       "kind": "domain",
-      "line": 93,
+      "line": 92,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
-      "value": "mcchcdn.com"
+      "value": "management-azure-devices.cn"
     },
     {
       "attrs": [
@@ -7936,6 +8042,17 @@
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
+      "value": "mcchcdn.com"
+    },
+    {
+      "attrs": [
+        "cn"
+      ],
+      "kind": "domain",
+      "line": 95,
+      "package": "vendor-microsoft-noncn",
+      "reason": "attribute",
+      "source": "azure",
       "value": "mgmt-azure-api.cn"
     },
     {
@@ -7943,7 +8060,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 97,
+      "line": 98,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -7954,7 +8071,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 100,
+      "line": 101,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -7965,7 +8082,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 101,
+      "line": 102,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -7976,7 +8093,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 102,
+      "line": 103,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -7987,7 +8104,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 103,
+      "line": 104,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -7998,7 +8115,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 104,
+      "line": 105,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -8009,7 +8126,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 105,
+      "line": 106,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -8020,7 +8137,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 106,
+      "line": 107,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -8031,7 +8148,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 111,
+      "line": 112,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -8042,7 +8159,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 112,
+      "line": 113,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -8053,7 +8170,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 113,
+      "line": 114,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -8064,7 +8181,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 114,
+      "line": 115,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -8075,7 +8192,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 115,
+      "line": 116,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -8084,7 +8201,7 @@
     {
       "attrs": [],
       "kind": "domain",
-      "line": 116,
+      "line": 117,
       "package": "vendor-microsoft-noncn",
       "reason": "unsafe-suffix",
       "source": "azure",
@@ -8095,7 +8212,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 117,
+      "line": 118,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -8106,7 +8223,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 119,
+      "line": 120,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -8117,7 +8234,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 121,
+      "line": 122,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -8128,7 +8245,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 124,
+      "line": 125,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -8139,7 +8256,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 125,
+      "line": 126,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -8150,7 +8267,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 126,
+      "line": 127,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -8161,7 +8278,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 127,
+      "line": 128,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -8172,7 +8289,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 128,
+      "line": 129,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -8183,7 +8300,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 129,
+      "line": 130,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -8194,7 +8311,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 130,
+      "line": 131,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -8205,7 +8322,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 131,
+      "line": 132,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -8216,7 +8333,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 132,
+      "line": 133,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -8227,7 +8344,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 133,
+      "line": 134,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -8238,7 +8355,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 134,
+      "line": 135,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -8249,7 +8366,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 135,
+      "line": 136,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -8260,7 +8377,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 136,
+      "line": 137,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -8271,7 +8388,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 137,
+      "line": 138,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -8282,7 +8399,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 138,
+      "line": 139,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -8293,7 +8410,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 139,
+      "line": 140,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -8304,7 +8421,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 140,
+      "line": 141,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -8315,7 +8432,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 141,
+      "line": 142,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -8326,7 +8443,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 142,
+      "line": 143,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -8334,32 +8451,10 @@
     },
     {
       "attrs": [
-        "telemetry"
-      ],
-      "kind": "full",
-      "line": 146,
-      "package": "vendor-microsoft-noncn",
-      "reason": "attribute",
-      "source": "azure",
-      "value": "dc.applicationinsights.azure.com"
-    },
-    {
-      "attrs": [
-        "telemetry"
-      ],
-      "kind": "full",
-      "line": 147,
-      "package": "vendor-microsoft-noncn",
-      "reason": "attribute",
-      "source": "azure",
-      "value": "live.applicationinsights.azure.com"
-    },
-    {
-      "attrs": [
         "cn"
       ],
       "kind": "domain",
-      "line": 150,
+      "line": 149,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -8370,7 +8465,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 157,
+      "line": 156,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -8381,7 +8476,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 158,
+      "line": 157,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -8392,7 +8487,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 159,
+      "line": 158,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -8403,7 +8498,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 160,
+      "line": 159,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -8414,7 +8509,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 161,
+      "line": 160,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -8425,7 +8520,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 162,
+      "line": 161,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -8436,7 +8531,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 163,
+      "line": 162,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -8447,7 +8542,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 164,
+      "line": 163,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -8458,7 +8553,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 165,
+      "line": 164,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
@@ -8469,11 +8564,22 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 166,
+      "line": 165,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure",
       "value": "azure-dns-10.cn"
+    },
+    {
+      "attrs": [
+        "telemetry"
+      ],
+      "kind": "domain",
+      "line": 168,
+      "package": "vendor-microsoft-noncn",
+      "reason": "attribute",
+      "source": "azure",
+      "value": "applicationinsights.azure.com"
     },
     {
       "attrs": [],
@@ -8891,190 +8997,19 @@
     },
     {
       "attrs": [],
-      "kind": "full",
+      "kind": "regexp",
       "line": 43,
       "package": "vendor-microsoft-noncn",
       "reason": "excluded-dlc",
       "source": "github",
-      "value": "productionresultssa0.blob.core.windows.net"
-    },
-    {
-      "attrs": [],
-      "kind": "full",
-      "line": 44,
-      "package": "vendor-microsoft-noncn",
-      "reason": "excluded-dlc",
-      "source": "github",
-      "value": "productionresultssa1.blob.core.windows.net"
-    },
-    {
-      "attrs": [],
-      "kind": "full",
-      "line": 45,
-      "package": "vendor-microsoft-noncn",
-      "reason": "excluded-dlc",
-      "source": "github",
-      "value": "productionresultssa2.blob.core.windows.net"
-    },
-    {
-      "attrs": [],
-      "kind": "full",
-      "line": 46,
-      "package": "vendor-microsoft-noncn",
-      "reason": "excluded-dlc",
-      "source": "github",
-      "value": "productionresultssa3.blob.core.windows.net"
-    },
-    {
-      "attrs": [],
-      "kind": "full",
-      "line": 47,
-      "package": "vendor-microsoft-noncn",
-      "reason": "excluded-dlc",
-      "source": "github",
-      "value": "productionresultssa4.blob.core.windows.net"
-    },
-    {
-      "attrs": [],
-      "kind": "full",
-      "line": 48,
-      "package": "vendor-microsoft-noncn",
-      "reason": "excluded-dlc",
-      "source": "github",
-      "value": "productionresultssa5.blob.core.windows.net"
-    },
-    {
-      "attrs": [],
-      "kind": "full",
-      "line": 49,
-      "package": "vendor-microsoft-noncn",
-      "reason": "excluded-dlc",
-      "source": "github",
-      "value": "productionresultssa6.blob.core.windows.net"
-    },
-    {
-      "attrs": [],
-      "kind": "full",
-      "line": 50,
-      "package": "vendor-microsoft-noncn",
-      "reason": "excluded-dlc",
-      "source": "github",
-      "value": "productionresultssa7.blob.core.windows.net"
-    },
-    {
-      "attrs": [],
-      "kind": "full",
-      "line": 51,
-      "package": "vendor-microsoft-noncn",
-      "reason": "excluded-dlc",
-      "source": "github",
-      "value": "productionresultssa8.blob.core.windows.net"
-    },
-    {
-      "attrs": [],
-      "kind": "full",
-      "line": 52,
-      "package": "vendor-microsoft-noncn",
-      "reason": "excluded-dlc",
-      "source": "github",
-      "value": "productionresultssa9.blob.core.windows.net"
-    },
-    {
-      "attrs": [],
-      "kind": "full",
-      "line": 53,
-      "package": "vendor-microsoft-noncn",
-      "reason": "excluded-dlc",
-      "source": "github",
-      "value": "productionresultssa10.blob.core.windows.net"
-    },
-    {
-      "attrs": [],
-      "kind": "full",
-      "line": 54,
-      "package": "vendor-microsoft-noncn",
-      "reason": "excluded-dlc",
-      "source": "github",
-      "value": "productionresultssa11.blob.core.windows.net"
-    },
-    {
-      "attrs": [],
-      "kind": "full",
-      "line": 55,
-      "package": "vendor-microsoft-noncn",
-      "reason": "excluded-dlc",
-      "source": "github",
-      "value": "productionresultssa12.blob.core.windows.net"
-    },
-    {
-      "attrs": [],
-      "kind": "full",
-      "line": 56,
-      "package": "vendor-microsoft-noncn",
-      "reason": "excluded-dlc",
-      "source": "github",
-      "value": "productionresultssa13.blob.core.windows.net"
-    },
-    {
-      "attrs": [],
-      "kind": "full",
-      "line": 57,
-      "package": "vendor-microsoft-noncn",
-      "reason": "excluded-dlc",
-      "source": "github",
-      "value": "productionresultssa14.blob.core.windows.net"
-    },
-    {
-      "attrs": [],
-      "kind": "full",
-      "line": 58,
-      "package": "vendor-microsoft-noncn",
-      "reason": "excluded-dlc",
-      "source": "github",
-      "value": "productionresultssa15.blob.core.windows.net"
-    },
-    {
-      "attrs": [],
-      "kind": "full",
-      "line": 59,
-      "package": "vendor-microsoft-noncn",
-      "reason": "excluded-dlc",
-      "source": "github",
-      "value": "productionresultssa16.blob.core.windows.net"
-    },
-    {
-      "attrs": [],
-      "kind": "full",
-      "line": 60,
-      "package": "vendor-microsoft-noncn",
-      "reason": "excluded-dlc",
-      "source": "github",
-      "value": "productionresultssa17.blob.core.windows.net"
-    },
-    {
-      "attrs": [],
-      "kind": "full",
-      "line": 61,
-      "package": "vendor-microsoft-noncn",
-      "reason": "excluded-dlc",
-      "source": "github",
-      "value": "productionresultssa18.blob.core.windows.net"
-    },
-    {
-      "attrs": [],
-      "kind": "full",
-      "line": 62,
-      "package": "vendor-microsoft-noncn",
-      "reason": "excluded-dlc",
-      "source": "github",
-      "value": "productionresultssa19.blob.core.windows.net"
+      "value": "^productionresultssa\\d+\\.blob\\.core\\.windows\\.net$"
     },
     {
       "attrs": [
         "telemetry"
       ],
       "kind": "domain",
-      "line": 65,
+      "line": 46,
       "package": "vendor-microsoft-noncn",
       "reason": "excluded-dlc",
       "source": "github",
@@ -9085,7 +9020,7 @@
         "telemetry"
       ],
       "kind": "domain",
-      "line": 66,
+      "line": 47,
       "package": "vendor-microsoft-noncn",
       "reason": "excluded-dlc",
       "source": "github",
@@ -9646,7 +9581,7 @@
         "ads"
       ],
       "kind": "domain",
-      "line": 320,
+      "line": 321,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -9657,7 +9592,7 @@
         "ads"
       ],
       "kind": "domain",
-      "line": 321,
+      "line": 322,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -9668,7 +9603,7 @@
         "ads"
       ],
       "kind": "domain",
-      "line": 322,
+      "line": 323,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -9680,7 +9615,7 @@
         "telemetry"
       ],
       "kind": "domain",
-      "line": 323,
+      "line": 324,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -9691,7 +9626,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 327,
+      "line": 328,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -9702,7 +9637,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 328,
+      "line": 329,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -9713,7 +9648,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 329,
+      "line": 330,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -9724,7 +9659,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 333,
+      "line": 334,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -9735,7 +9670,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 334,
+      "line": 335,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -9746,7 +9681,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 335,
+      "line": 336,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -9757,7 +9692,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 336,
+      "line": 337,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -9768,7 +9703,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 337,
+      "line": 338,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -9779,7 +9714,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 338,
+      "line": 339,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -9790,7 +9725,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 339,
+      "line": 340,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -9801,7 +9736,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 340,
+      "line": 341,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -9812,7 +9747,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 341,
+      "line": 342,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -9823,7 +9758,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 342,
+      "line": 343,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -9834,7 +9769,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 343,
+      "line": 344,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -9845,7 +9780,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 344,
+      "line": 345,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -9856,7 +9791,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 345,
+      "line": 346,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -9867,7 +9802,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 346,
+      "line": 347,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -9878,7 +9813,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 347,
+      "line": 348,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -9889,7 +9824,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 348,
+      "line": 349,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -9900,7 +9835,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 349,
+      "line": 350,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -9911,7 +9846,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 350,
+      "line": 351,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -9922,7 +9857,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 351,
+      "line": 352,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -9933,7 +9868,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 352,
+      "line": 353,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -9944,7 +9879,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 353,
+      "line": 354,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -9955,7 +9890,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 354,
+      "line": 355,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -9966,7 +9901,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 355,
+      "line": 356,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -9977,7 +9912,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 356,
+      "line": 357,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -9988,7 +9923,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 357,
+      "line": 358,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -9999,7 +9934,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 358,
+      "line": 359,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -10010,7 +9945,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 359,
+      "line": 360,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -10021,7 +9956,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 360,
+      "line": 361,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -10032,7 +9967,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 361,
+      "line": 362,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -10043,7 +9978,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 362,
+      "line": 363,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -10054,7 +9989,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 363,
+      "line": 364,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -10065,7 +10000,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 364,
+      "line": 365,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -10076,7 +10011,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 365,
+      "line": 366,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -10087,7 +10022,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 366,
+      "line": 367,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -10098,7 +10033,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 367,
+      "line": 368,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -10109,7 +10044,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 368,
+      "line": 369,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -10120,7 +10055,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 369,
+      "line": 370,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -10131,7 +10066,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 370,
+      "line": 371,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -10142,7 +10077,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 371,
+      "line": 372,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -10153,7 +10088,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 372,
+      "line": 373,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -10164,7 +10099,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 373,
+      "line": 374,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -10175,7 +10110,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 374,
+      "line": 375,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -10186,7 +10121,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 375,
+      "line": 376,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -10197,7 +10132,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 376,
+      "line": 377,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -10208,7 +10143,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 377,
+      "line": 378,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -10219,7 +10154,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 378,
+      "line": 379,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -10230,7 +10165,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 379,
+      "line": 380,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "microsoft",
@@ -10408,14 +10343,14 @@
     }
   ],
   "exclusion_counts": {
-    "attribute": 455,
+    "attribute": 459,
     "excluded": 3,
-    "excluded-dlc": 439,
-    "protected": 10857,
+    "excluded-dlc": 425,
+    "protected": 11067,
     "psl-exact": 12,
     "regexp": 12,
-    "reject-priority": 188,
-    "unsafe-suffix": 5997
+    "reject-priority": 4610,
+    "unsafe-suffix": 6015
   },
   "exclusion_summary": [
     {
@@ -10587,7 +10522,7 @@
       "source": "sohu"
     },
     {
-      "count": 1,
+      "count": 3,
       "package": "comm-social",
       "reason": "attribute",
       "source": "twitter"
@@ -10731,7 +10666,7 @@
       "source": "spotify"
     },
     {
-      "count": 1,
+      "count": 5,
       "package": "media-tiktok",
       "reason": "attribute",
       "source": "tiktok"
@@ -10755,19 +10690,19 @@
       "source": "youtube"
     },
     {
-      "count": 40,
+      "count": 44,
       "package": "proxy-exceptions",
       "reason": "excluded-dlc",
       "source": "tiktok"
     },
     {
-      "count": 46,
+      "count": 45,
       "package": "reject-ads",
       "reason": "protected",
       "source": "custom:reject-must-not-block"
     },
     {
-      "count": 10673,
+      "count": 10873,
       "package": "reject-ads",
       "reason": "protected",
       "source": "functional-packages"
@@ -10791,19 +10726,19 @@
       "source": "reject-httpdns"
     },
     {
-      "count": 164,
+      "count": 4586,
       "package": "reject-ads",
       "reason": "reject-priority",
       "source": "reject-telemetry"
     },
     {
-      "count": 1408,
+      "count": 1420,
       "package": "reject-ads",
       "reason": "unsafe-suffix",
       "source": "block:anti_ad"
     },
     {
-      "count": 4471,
+      "count": 4477,
       "package": "reject-ads",
       "reason": "unsafe-suffix",
       "source": "block:hagezi_multi"
@@ -10833,7 +10768,13 @@
       "source": "supersonic"
     },
     {
-      "count": 138,
+      "count": 5,
+      "package": "reject-telemetry",
+      "reason": "protected",
+      "source": "custom:reject-must-not-block"
+    },
+    {
+      "count": 144,
       "package": "reject-telemetry",
       "reason": "protected",
       "source": "functional-packages"
@@ -10881,7 +10822,7 @@
       "source": "blogspot"
     },
     {
-      "count": 63,
+      "count": 64,
       "package": "vendor-google-noncn",
       "reason": "excluded-dlc",
       "source": "google-deepmind"
@@ -10923,7 +10864,7 @@
       "source": "kaggle"
     },
     {
-      "count": 92,
+      "count": 90,
       "package": "vendor-microsoft-noncn",
       "reason": "attribute",
       "source": "azure"
@@ -10959,7 +10900,7 @@
       "source": "xbox"
     },
     {
-      "count": 56,
+      "count": 37,
       "package": "vendor-microsoft-noncn",
       "reason": "excluded-dlc",
       "source": "github"
@@ -14581,6 +14522,11 @@
       "witness": "qiao-cn.com"
     },
     {
+      "overrides": "vendor-google-noncn",
+      "package": "vendor-google-cn",
+      "witness": "www.googleapis.cn"
+    },
+    {
       "overrides": "vendor-apple-cn",
       "package": "vendor-icloud",
       "witness": "icloud.apple.com"
@@ -14701,11 +14647,11 @@
     "ai": {
       "behavior": "domain",
       "bytes": {
-        "mihomo/domain/ai.mrs": 1923,
-        "mihomo/domain/ai.txt": 3703,
-        "shadowrocket/bundle/ai.list": 5510,
-        "shadowrocket/domain/ai.list": 5510,
-        "shadowrocket/domainset/ai.list": 3588
+        "mihomo/domain/ai.mrs": 1930,
+        "mihomo/domain/ai.txt": 3715,
+        "shadowrocket/bundle/ai.list": 5534,
+        "shadowrocket/domain/ai.list": 5534,
+        "shadowrocket/domainset/ai.list": 3599
       },
       "clients": {
         "concord": "mihomo/domain/ai.mrs",
@@ -14724,7 +14670,7 @@
         "ai-other",
         "ai-xai"
       ],
-      "count": 176,
+      "count": 177,
       "files": [
         "mihomo/domain/ai.txt",
         "shadowrocket/domain/ai.list",
@@ -14735,7 +14681,7 @@
       "format": "mrs",
       "layer": 3,
       "license": "LicenseRef-MITNC-1.1 AND MIT",
-      "mrs_count": 176,
+      "mrs_count": 177,
       "optional": false,
       "polarity": "proxy",
       "recommended": "shadowrocket/domain/ai.list",
@@ -14779,10 +14725,10 @@
     "ai-apple": {
       "behavior": "domain",
       "bytes": {
-        "mihomo/domain/ai-apple.mrs": 146,
-        "mihomo/domain/ai-apple.txt": 132,
-        "shadowrocket/domain/ai-apple.list": 179,
-        "shadowrocket/domainset/ai-apple.list": 131
+        "mihomo/domain/ai-apple.mrs": 145,
+        "mihomo/domain/ai-apple.txt": 152,
+        "shadowrocket/domain/ai-apple.list": 206,
+        "shadowrocket/domainset/ai-apple.list": 151
       },
       "clients": {
         "concord": "mihomo/domain/ai-apple.mrs",
@@ -14793,7 +14739,7 @@
         ]
       },
       "composed_of": [],
-      "count": 6,
+      "count": 7,
       "files": [
         "mihomo/domain/ai-apple.txt",
         "shadowrocket/domain/ai-apple.list",
@@ -14803,7 +14749,7 @@
       "format": "mrs",
       "layer": 3,
       "license": "LicenseRef-MITNC-1.1",
-      "mrs_count": 6,
+      "mrs_count": 7,
       "optional": false,
       "polarity": "proxy",
       "recommended": "shadowrocket/domain/ai-apple.list",
@@ -14883,10 +14829,10 @@
     "ai-google": {
       "behavior": "domain",
       "bytes": {
-        "mihomo/domain/ai-google.mrs": 814,
-        "mihomo/domain/ai-google.txt": 1812,
-        "shadowrocket/domain/ai-google.list": 2440,
-        "shadowrocket/domainset/ai-google.list": 1783
+        "mihomo/domain/ai-google.mrs": 821,
+        "mihomo/domain/ai-google.txt": 1824,
+        "shadowrocket/domain/ai-google.list": 2464,
+        "shadowrocket/domainset/ai-google.list": 1794
       },
       "clients": {
         "concord": "mihomo/domain/ai-google.mrs",
@@ -14897,7 +14843,7 @@
         ]
       },
       "composed_of": [],
-      "count": 69,
+      "count": 70,
       "files": [
         "mihomo/domain/ai-google.txt",
         "shadowrocket/domain/ai-google.list",
@@ -14907,7 +14853,7 @@
       "format": "mrs",
       "layer": 3,
       "license": "LicenseRef-MITNC-1.1 AND MIT",
-      "mrs_count": 69,
+      "mrs_count": 70,
       "optional": false,
       "polarity": "proxy",
       "recommended": "shadowrocket/domain/ai-google.list",
@@ -15091,10 +15037,10 @@
     "cn": {
       "behavior": "domain",
       "bytes": {
-        "mihomo/domain/cn.mrs": 527441,
-        "mihomo/domain/cn.txt": 1601020,
-        "shadowrocket/domainset/cn-2.list": 132895,
-        "shadowrocket/domainset/cn.list": 1358237
+        "mihomo/domain/cn.mrs": 527518,
+        "mihomo/domain/cn.txt": 1601363,
+        "shadowrocket/domainset/cn-2.list": 133161,
+        "shadowrocket/domainset/cn.list": 1358294
       },
       "clients": {
         "concord": "mihomo/domain/cn.mrs",
@@ -15105,7 +15051,7 @@
         ]
       },
       "composed_of": [],
-      "count": 109896,
+      "count": 109918,
       "domainset_parts": [
         "shadowrocket/domainset/cn.list",
         "shadowrocket/domainset/cn-2.list"
@@ -15120,7 +15066,7 @@
       "layer": 7,
       "license": "LicenseRef-MITNC-1.1 AND MIT AND WTFPL",
       "mobile_alternative": "cn-lite",
-      "mrs_count": 109896,
+      "mrs_count": 109918,
       "optional": false,
       "polarity": "direct",
       "recommended": "shadowrocket/domainset/cn.list",
@@ -15135,9 +15081,9 @@
     "cn-cernet-ip": {
       "behavior": "ipcidr",
       "bytes": {
-        "mihomo/ipcidr/cn-cernet-ip.mrs": 968,
-        "mihomo/ipcidr/cn-cernet-ip.txt": 3799,
-        "shadowrocket/ip/cn-cernet-ip.list": 8515
+        "mihomo/ipcidr/cn-cernet-ip.mrs": 929,
+        "mihomo/ipcidr/cn-cernet-ip.txt": 3319,
+        "shadowrocket/ip/cn-cernet-ip.list": 7395
       },
       "clients": {
         "concord": "mihomo/ipcidr/cn-cernet-ip.mrs",
@@ -15147,7 +15093,7 @@
         ]
       },
       "composed_of": [],
-      "count": 240,
+      "count": 208,
       "files": [
         "mihomo/ipcidr/cn-cernet-ip.txt",
         "shadowrocket/ip/cn-cernet-ip.list",
@@ -15156,7 +15102,7 @@
       "format": "mrs",
       "layer": 8,
       "license": "LicenseRef-IANA AND LicenseRef-NetworkData AND MIT",
-      "mrs_count": 240,
+      "mrs_count": 208,
       "optional": false,
       "polarity": "direct",
       "recommended": "shadowrocket/ip/cn-cernet-ip.list",
@@ -15201,9 +15147,9 @@
     "cn-ip": {
       "behavior": "ipcidr",
       "bytes": {
-        "mihomo/ipcidr/cn-ip.mrs": 37400,
-        "mihomo/ipcidr/cn-ip.txt": 153015,
-        "shadowrocket/ip/cn-ip.list": 338983
+        "mihomo/ipcidr/cn-ip.mrs": 37402,
+        "mihomo/ipcidr/cn-ip.txt": 153190,
+        "shadowrocket/ip/cn-ip.list": 339354
       },
       "clients": {
         "concord": "mihomo/ipcidr/cn-ip.mrs",
@@ -15213,7 +15159,7 @@
         ]
       },
       "composed_of": [],
-      "count": 9609,
+      "count": 9619,
       "files": [
         "mihomo/ipcidr/cn-ip.txt",
         "shadowrocket/ip/cn-ip.list",
@@ -15222,7 +15168,7 @@
       "format": "mrs",
       "layer": 8,
       "license": "LicenseRef-IANA AND LicenseRef-NetworkData AND MIT",
-      "mrs_count": 9609,
+      "mrs_count": 9619,
       "optional": false,
       "polarity": "direct",
       "recommended": "shadowrocket/ip/cn-ip.list",
@@ -15232,10 +15178,10 @@
     "cn-lite": {
       "behavior": "domain",
       "bytes": {
-        "mihomo/domain/cn-lite.mrs": 19583,
-        "mihomo/domain/cn-lite.txt": 42939,
-        "shadowrocket/domain/cn-lite.list": 77918,
-        "shadowrocket/domainset/cn-lite.list": 40027
+        "mihomo/domain/cn-lite.mrs": 19600,
+        "mihomo/domain/cn-lite.txt": 43025,
+        "shadowrocket/domain/cn-lite.list": 78054,
+        "shadowrocket/domainset/cn-lite.list": 40110
       },
       "clients": {
         "concord": "mihomo/domain/cn-lite.mrs",
@@ -15246,7 +15192,7 @@
         ]
       },
       "composed_of": [],
-      "count": 2917,
+      "count": 2922,
       "files": [
         "mihomo/domain/cn-lite.txt",
         "shadowrocket/domain/cn-lite.list",
@@ -15256,7 +15202,7 @@
       "format": "mrs",
       "layer": 7,
       "license": "LicenseRef-MITNC-1.1 AND LicenseRef-Tranco AND MIT AND WTFPL",
-      "mrs_count": 2917,
+      "mrs_count": 2922,
       "optional": false,
       "polarity": "direct",
       "recommended": "shadowrocket/domain/cn-lite.list",
@@ -15370,11 +15316,11 @@
     "comm-social": {
       "behavior": "domain",
       "bytes": {
-        "mihomo/domain/comm-social.mrs": 1144,
-        "mihomo/domain/comm-social.txt": 1645,
-        "shadowrocket/bundle/comm-social.list": 2847,
-        "shadowrocket/domain/comm-social.list": 2847,
-        "shadowrocket/domainset/comm-social.list": 1546
+        "mihomo/domain/comm-social.mrs": 1154,
+        "mihomo/domain/comm-social.txt": 1656,
+        "shadowrocket/bundle/comm-social.list": 2870,
+        "shadowrocket/domain/comm-social.list": 2870,
+        "shadowrocket/domainset/comm-social.list": 1556
       },
       "clients": {
         "concord": "mihomo/domain/comm-social.mrs",
@@ -15386,7 +15332,7 @@
         ]
       },
       "composed_of": [],
-      "count": 101,
+      "count": 102,
       "files": [
         "mihomo/domain/comm-social.txt",
         "shadowrocket/domain/comm-social.list",
@@ -15397,7 +15343,7 @@
       "format": "mrs",
       "layer": 4,
       "license": "LicenseRef-MITNC-1.1 AND MIT",
-      "mrs_count": 101,
+      "mrs_count": 102,
       "optional": false,
       "polarity": "proxy",
       "recommended": "shadowrocket/domain/comm-social.list",
@@ -15438,10 +15384,10 @@
     "connectivity-cn": {
       "behavior": "domain",
       "bytes": {
-        "mihomo/domain/connectivity-cn.mrs": 240,
-        "mihomo/domain/connectivity-cn.txt": 318,
-        "shadowrocket/domain/connectivity-cn.list": 457,
-        "shadowrocket/domainset/connectivity-cn.list": 314
+        "mihomo/domain/connectivity-cn.mrs": 263,
+        "mihomo/domain/connectivity-cn.txt": 348,
+        "shadowrocket/domain/connectivity-cn.list": 501,
+        "shadowrocket/domainset/connectivity-cn.list": 344
       },
       "clients": {
         "concord": "mihomo/domain/connectivity-cn.mrs",
@@ -15452,7 +15398,7 @@
         ]
       },
       "composed_of": [],
-      "count": 17,
+      "count": 19,
       "files": [
         "mihomo/domain/connectivity-cn.txt",
         "shadowrocket/domain/connectivity-cn.list",
@@ -15462,7 +15408,7 @@
       "format": "mrs",
       "layer": 2,
       "license": "LicenseRef-MITNC-1.1",
-      "mrs_count": 17,
+      "mrs_count": 19,
       "optional": false,
       "polarity": "direct",
       "recommended": "shadowrocket/domain/connectivity-cn.list",
@@ -16137,10 +16083,10 @@
     "proxy-exceptions": {
       "behavior": "domain",
       "bytes": {
-        "mihomo/domain/proxy-exceptions.mrs": 3225,
-        "mihomo/domain/proxy-exceptions.txt": 7173,
-        "shadowrocket/domain/proxy-exceptions.list": 11353,
-        "shadowrocket/domainset/proxy-exceptions.list": 6827
+        "mihomo/domain/proxy-exceptions.mrs": 3240,
+        "mihomo/domain/proxy-exceptions.txt": 7208,
+        "shadowrocket/domain/proxy-exceptions.list": 11412,
+        "shadowrocket/domainset/proxy-exceptions.list": 6860
       },
       "clients": {
         "concord": "mihomo/domain/proxy-exceptions.mrs",
@@ -16151,7 +16097,7 @@
         ]
       },
       "composed_of": [],
-      "count": 350,
+      "count": 352,
       "files": [
         "mihomo/domain/proxy-exceptions.txt",
         "shadowrocket/domain/proxy-exceptions.list",
@@ -16161,7 +16107,7 @@
       "format": "mrs",
       "layer": 3,
       "license": "LicenseRef-MITNC-1.1 AND MIT",
-      "mrs_count": 350,
+      "mrs_count": 352,
       "optional": false,
       "polarity": "proxy",
       "recommended": "shadowrocket/domain/proxy-exceptions.list",
@@ -16171,11 +16117,11 @@
     "reject-ads": {
       "behavior": "domain",
       "bytes": {
-        "mihomo/domain/reject-ads.mrs": 1947339,
-        "mihomo/domain/reject-ads.txt": 4674324,
-        "shadowrocket/domainset/reject-ads-2.list": 2054731,
-        "shadowrocket/domainset/reject-ads-3.list": 404551,
-        "shadowrocket/domainset/reject-ads.list": 1993972
+        "mihomo/domain/reject-ads.mrs": 1954955,
+        "mihomo/domain/reject-ads.txt": 4690189,
+        "shadowrocket/domainset/reject-ads-2.list": 2055883,
+        "shadowrocket/domainset/reject-ads-3.list": 416947,
+        "shadowrocket/domainset/reject-ads.list": 1995620
       },
       "clients": {
         "concord": "mihomo/domain/reject-ads.mrs",
@@ -16187,7 +16133,7 @@
         ]
       },
       "composed_of": [],
-      "count": 221070,
+      "count": 221739,
       "domainset_parts": [
         "shadowrocket/domainset/reject-ads.list",
         "shadowrocket/domainset/reject-ads-2.list",
@@ -16204,7 +16150,7 @@
       "layer": 3,
       "license": "GPL-3.0-only",
       "mobile_alternative": "reject-ads-lite",
-      "mrs_count": 221070,
+      "mrs_count": 221739,
       "optional": true,
       "polarity": "reject",
       "recommended": "shadowrocket/domainset/reject-ads.list",
@@ -16220,10 +16166,10 @@
     "reject-ads-lite": {
       "behavior": "domain",
       "bytes": {
-        "mihomo/domain/reject-ads-lite.mrs": 30129,
-        "mihomo/domain/reject-ads-lite.txt": 60380,
-        "shadowrocket/domain/reject-ads-lite.list": 105302,
-        "shadowrocket/domainset/reject-ads-lite.list": 56689
+        "mihomo/domain/reject-ads-lite.mrs": 30067,
+        "mihomo/domain/reject-ads-lite.txt": 60223,
+        "shadowrocket/domain/reject-ads-lite.list": 105085,
+        "shadowrocket/domainset/reject-ads-lite.list": 56537
       },
       "clients": {
         "concord": "mihomo/domain/reject-ads-lite.mrs",
@@ -16234,7 +16180,7 @@
         ]
       },
       "composed_of": [],
-      "count": 3781,
+      "count": 3776,
       "files": [
         "mihomo/domain/reject-ads-lite.txt",
         "shadowrocket/domain/reject-ads-lite.list",
@@ -16244,7 +16190,7 @@
       "format": "mrs",
       "layer": 3,
       "license": "GPL-3.0-only",
-      "mrs_count": 3781,
+      "mrs_count": 3776,
       "optional": true,
       "polarity": "reject",
       "recommended": "shadowrocket/domain/reject-ads-lite.list",
@@ -16289,10 +16235,10 @@
     "reject-telemetry": {
       "behavior": "domain",
       "bytes": {
-        "mihomo/domain/reject-telemetry.mrs": 1475,
-        "mihomo/domain/reject-telemetry.txt": 2627,
-        "shadowrocket/domain/reject-telemetry.list": 3741,
-        "shadowrocket/domainset/reject-telemetry.list": 2561
+        "mihomo/domain/reject-telemetry.mrs": 1498,
+        "mihomo/domain/reject-telemetry.txt": 2663,
+        "shadowrocket/domain/reject-telemetry.list": 3869,
+        "shadowrocket/domainset/reject-telemetry.list": 2587
       },
       "clients": {
         "concord": "mihomo/domain/reject-telemetry.mrs",
@@ -16303,7 +16249,7 @@
         ]
       },
       "composed_of": [],
-      "count": 112,
+      "count": 118,
       "files": [
         "mihomo/domain/reject-telemetry.txt",
         "shadowrocket/domain/reject-telemetry.list",
@@ -16313,7 +16259,7 @@
       "format": "mrs",
       "layer": 3,
       "license": "LicenseRef-MITNC-1.1 AND MIT",
-      "mrs_count": 112,
+      "mrs_count": 118,
       "optional": true,
       "polarity": "reject",
       "recommended": "shadowrocket/domain/reject-telemetry.list",
@@ -16461,10 +16407,10 @@
     "vendor-google-cn": {
       "behavior": "domain",
       "bytes": {
-        "mihomo/domain/vendor-google-cn.mrs": 114,
-        "mihomo/domain/vendor-google-cn.txt": 72,
-        "shadowrocket/domain/vendor-google-cn.list": 144,
-        "shadowrocket/domainset/vendor-google-cn.list": 66
+        "mihomo/domain/vendor-google-cn.mrs": 116,
+        "mihomo/domain/vendor-google-cn.txt": 74,
+        "shadowrocket/domain/vendor-google-cn.list": 141,
+        "shadowrocket/domainset/vendor-google-cn.list": 69
       },
       "clients": {
         "concord": "mihomo/domain/vendor-google-cn.mrs",
@@ -16495,10 +16441,10 @@
     "vendor-google-noncn": {
       "behavior": "domain",
       "bytes": {
-        "mihomo/domain/vendor-google-noncn.mrs": 4637,
-        "mihomo/domain/vendor-google-noncn.txt": 8301,
-        "shadowrocket/domain/vendor-google-noncn.list": 14435,
-        "shadowrocket/domainset/vendor-google-noncn.list": 7805
+        "mihomo/domain/vendor-google-noncn.mrs": 5087,
+        "mihomo/domain/vendor-google-noncn.txt": 9596,
+        "shadowrocket/domain/vendor-google-noncn.list": 16036,
+        "shadowrocket/domainset/vendor-google-noncn.list": 9099
       },
       "clients": {
         "concord": "mihomo/domain/vendor-google-noncn.mrs",
@@ -16509,7 +16455,7 @@
         ]
       },
       "composed_of": [],
-      "count": 522,
+      "count": 565,
       "files": [
         "mihomo/domain/vendor-google-noncn.txt",
         "shadowrocket/domain/vendor-google-noncn.list",
@@ -16519,7 +16465,7 @@
       "format": "mrs",
       "layer": 6,
       "license": "LicenseRef-MITNC-1.1 AND MIT",
-      "mrs_count": 522,
+      "mrs_count": 565,
       "optional": false,
       "polarity": "proxy",
       "recommended": "shadowrocket/domain/vendor-google-noncn.list",
@@ -16631,10 +16577,10 @@
     "vendor-microsoft-noncn": {
       "behavior": "domain",
       "bytes": {
-        "mihomo/domain/vendor-microsoft-noncn.mrs": 4819,
-        "mihomo/domain/vendor-microsoft-noncn.txt": 8449,
-        "shadowrocket/domain/vendor-microsoft-noncn.list": 13706,
-        "shadowrocket/domainset/vendor-microsoft-noncn.list": 8022
+        "mihomo/domain/vendor-microsoft-noncn.mrs": 4867,
+        "mihomo/domain/vendor-microsoft-noncn.txt": 8500,
+        "shadowrocket/domain/vendor-microsoft-noncn.list": 13793,
+        "shadowrocket/domainset/vendor-microsoft-noncn.list": 8070
       },
       "clients": {
         "concord": "mihomo/domain/vendor-microsoft-noncn.mrs",
@@ -16645,7 +16591,7 @@
         ]
       },
       "composed_of": [],
-      "count": 446,
+      "count": 449,
       "files": [
         "mihomo/domain/vendor-microsoft-noncn.txt",
         "shadowrocket/domain/vendor-microsoft-noncn.list",
@@ -16655,7 +16601,7 @@
       "format": "mrs",
       "layer": 6,
       "license": "LicenseRef-MITNC-1.1 AND MIT",
-      "mrs_count": 446,
+      "mrs_count": 449,
       "optional": false,
       "polarity": "proxy",
       "recommended": "shadowrocket/domain/vendor-microsoft-noncn.list",
@@ -16666,15 +16612,15 @@
   "schema_version": 1,
   "sources": {
     "anti_ad": {
-      "sha256": "c764cb0984894d531165bc108599c705de2df9957a169c0127671ac03d88e3bf",
-      "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/87ecaab199af369ead068829dae9f2e950e86365/anti-ad-domains.txt"
+      "sha256": "56c67e73f468974a5df884470386e91596e23be5ea03ea522d9a4fd2422c3855",
+      "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/035a8c1756a96248cfe7ea664260891299fe802e/anti-ad-domains.txt"
     },
     "apnic": {
-      "sha256": "8758dc9e90a6e1f3dce878235754bf8477c50c74413a03d16399c6af39dd50ee",
-      "url": "https://ftp.apnic.net/stats/apnic/2026/delegated-apnic-20261227.gz"
+      "sha256": "6d27ed7c0a5a509025f72ec142560819f0fdb17e1119f38ccf86e978251e8f07",
+      "url": "https://ftp.apnic.net/stats/apnic/2026/delegated-apnic-20261228.gz"
     },
     "bgptools": {
-      "sha256": "1a5956e28c1fcd4f2723534b2dee8b07ee59652c6fc4a35c7ef7927804a61158",
+      "sha256": "329ea5cd0b8ef63742bedbe191d3d6af7c2c782aea6f16b01f0203c1a7749727",
       "url": "https://bgp.tools/table.txt"
     },
     "cf4": {
@@ -16686,8 +16632,8 @@
       "url": "https://www.cloudflare.com/ips-v6"
     },
     "dlc": {
-      "sha256": "c815d0f19c7d23945018c9cff1bd29d4ce31e2b06f4dd75a4ec1aab5e7786924",
-      "url": "https://github.com/v2fly/domain-list-community/archive/a7c1bf078fcf19d9853a74b913b1be8acbf2b9e6.tar.gz"
+      "sha256": "8429e234b4b79f1d7c6ebeb1178237c7289a2a0e17f5791f2b87a1e804b9cb43",
+      "url": "https://github.com/v2fly/domain-list-community/archive/4cd51a28285acfbbc095d6e1d92dd625b9e365f0.tar.gz"
     },
     "dnsmasq": {
       "sha256": "0e1cedaab3d657d00ca72ef0e6816314906f2bffeca18f227a84e1ae3f4d63c9",
@@ -16698,12 +16644,12 @@
       "url": "https://api.fastly.com/public-ip-list"
     },
     "hagezi_multi": {
-      "sha256": "b208bcf7739705cbea9ffe0c90907588025b79fd84d62ca34cfb6011d924d930",
-      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/8c91a7b252da73bbb8ab1449f8e6e377c1de55bd/wildcard/multi-onlydomains.txt"
+      "sha256": "8ce9313c49129cf41a6f6b9cb5ff6452be2fc90950696a14a4861b8d04929034",
+      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/9ea76b5dbb69c14567c75b78fca1119225977b66/wildcard/multi-onlydomains.txt"
     },
     "operator": {
-      "sha256": "e8c4e70a651ce93db1c974aa6644b3362410cd82a7c778776a21e73053229bb4",
-      "url": "https://github.com/gaoyifan/china-operator-ip/archive/6666ecadb4f4742a342d73dc5a46a492f06a9a22.tar.gz"
+      "sha256": "6d694da634278e186aa99c903fb1840cc5f404bdc32abd5d96f52d0ac47ff880",
+      "url": "https://github.com/gaoyifan/china-operator-ip/archive/721f4ebd8efb49222de2de374cdbb792c6bc240c.tar.gz"
     },
     "psl": {
       "sha256": "1e517643606d13f3eff2f0b10e76e2617a257784f0737cd1e75e11134b6b52c7",
@@ -16718,8 +16664,8 @@
       "url": "https://core.telegram.org/resources/cidr.txt"
     },
     "tranco": {
-      "sha256": "979519fc3eea1f1f42606e97da383dfff8457267c6c965f03ac700078d19beab",
-      "url": "https://tranco-list.eu/download/X8LJN/1000000"
+      "sha256": "f77ad8b145037f4212c1a7706a02e5a54c935c21d4dbd02e7f288291203291df",
+      "url": "https://tranco-list.eu/download/X8L4N/1000000"
     },
     "v4": {
       "sha256": "eb6a86019369dfaa928ce6122a9ffa64a60478654ea3122efd146892695d955b",

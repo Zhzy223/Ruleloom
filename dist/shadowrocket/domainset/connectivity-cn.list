@@ -9,7 +9,9 @@ gsa.apple.com
 ipv6.msftconnecttest.com
 mesu.apple.com
 ocsp.apple.com
+ocsp.digicert.cn
 ocsp2.apple.com
+pool.ntp.org
 time.apple.com
 .update.microsoft.com
 .windowsupdate.com

@@ -52,6 +52,7 @@ hammerandchisel.ssl.zendesk.com
 +.signal.org
 +.signal.tube
 +.signalusers.org
++.stel.com
 +.t.co
 +.t.me
 +.tdesktop.com

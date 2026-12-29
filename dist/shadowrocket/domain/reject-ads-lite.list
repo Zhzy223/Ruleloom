@@ -111,7 +111,6 @@ DOMAIN-SUFFIX,ad-arrow.com
 DOMAIN,ad-channel.diwodiwo.xyz
 DOMAIN-SUFFIX,ad-delivery.net
 DOMAIN,ad-display.diwodiwo.xyz
-DOMAIN-SUFFIX,ad-drop.jp
 DOMAIN-SUFFIX,ad-good.com
 DOMAIN-SUFFIX,ad-m.asia
 DOMAIN-SUFFIX,ad-plus.com.tr
@@ -188,6 +187,7 @@ DOMAIN-SUFFIX,aditude.io
 DOMAIN-SUFFIX,adivery.com
 DOMAIN-SUFFIX,adivery.ir
 DOMAIN-SUFFIX,adjoe-programmatic.com
+DOMAIN-SUFFIX,adjoe.zone
 DOMAIN-SUFFIX,adjust.com
 DOMAIN-SUFFIX,adjust.io
 DOMAIN-SUFFIX,adjust.net.in
@@ -594,8 +594,6 @@ DOMAIN-SUFFIX,appnext.com
 DOMAIN-SUFFIX,appnexus.com
 DOMAIN-SUFFIX,appocean.media
 DOMAIN-SUFFIX,appodeal.com
-DOMAIN-SUFFIX,appsflyer.com
-DOMAIN-SUFFIX,appsflyersdk.com
 DOMAIN-SUFFIX,appsgeyser.com
 DOMAIN-SUFFIX,apptentive.com
 DOMAIN-SUFFIX,apptornado.com
@@ -619,6 +617,7 @@ DOMAIN-SUFFIX,arrogancedanderuntruth.com
 DOMAIN-SUFFIX,artfut.com
 DOMAIN-SUFFIX,artsai.com
 DOMAIN-SUFFIX,arwf.org
+DOMAIN-SUFFIX,asaronbelight.qpon
 DOMAIN-SUFFIX,ascendeum.com
 DOMAIN-SUFFIX,ascendeummedia.com
 DOMAIN-SUFFIX,asdfix.com
@@ -809,6 +808,7 @@ DOMAIN-SUFFIX,botman.ninja
 DOMAIN-SUFFIX,bounceexchange.com
 DOMAIN-SUFFIX,bouncex.net
 DOMAIN-SUFFIX,boxypluckunrelated.com
+DOMAIN-SUFFIX,boyfriend.show
 DOMAIN-SUFFIX,bqstreamer.com
 DOMAIN-SUFFIX,bracdn.online
 DOMAIN-SUFFIX,brainlyads.com
@@ -858,7 +858,6 @@ DOMAIN-SUFFIX,bubblyrabbit.pro
 DOMAIN-SUFFIX,budgingtusseh.qpon
 DOMAIN-SUFFIX,bufingarribes.com
 DOMAIN-SUFFIX,bugherd.com
-DOMAIN-SUFFIX,bugsnag.com
 DOMAIN-SUFFIX,bullionglidingscuttle.com
 DOMAIN-SUFFIX,bullwhip.cloud
 DOMAIN-SUFFIX,bumlam.com
@@ -911,7 +910,6 @@ DOMAIN-SUFFIX,ccm19.de
 DOMAIN-SUFFIX,cdn-fc.com
 DOMAIN-SUFFIX,cdn-fileserver.com
 DOMAIN-SUFFIX,cdn-net.com
-DOMAIN-SUFFIX,cdn-settings.segment.com
 DOMAIN-SUFFIX,cdn-spurit.com
 DOMAIN-SUFFIX,cdn-vitals.com
 DOMAIN-SUFFIX,cdn.banclip.com
@@ -946,7 +944,6 @@ DOMAIN-SUFFIX,cheqzone.com
 DOMAIN-SUFFIX,chestgoingpunch.com
 DOMAIN-SUFFIX,chickgoddess.com
 DOMAIN-SUFFIX,chicoryapp.com
-DOMAIN-SUFFIX,childlikeform.com
 DOMAIN-SUFFIX,childrendreami.com
 DOMAIN-SUFFIX,chilihandshakewing.com
 DOMAIN-SUFFIX,chilipiper.com
@@ -1163,10 +1160,8 @@ DOMAIN-SUFFIX,dc-telemetry.net
 DOMAIN-SUFFIX,dcbosf.com
 DOMAIN-SUFFIX,dclsrv.com
 DOMAIN-SUFFIX,dd133.com
-DOMAIN-SUFFIX,ddlnk.net
 DOMAIN-SUFFIX,de17a.com
 DOMAIN-SUFFIX,deadlinefunnel.com
-DOMAIN-SUFFIX,debutfiddle.com
 DOMAIN-SUFFIX,decentriq.com
 DOMAIN-SUFFIX,decibelinsight.net
 DOMAIN-SUFFIX,decide.dev
@@ -1366,7 +1361,6 @@ DOMAIN-SUFFIX,exacdn.com
 DOMAIN-SUFFIX,exactag.com
 DOMAIN-SUFFIX,exacttargetapis.com
 DOMAIN-SUFFIX,excavatenearbywand.com
-DOMAIN-SUFFIX,excellentwave.me
 DOMAIN-SUFFIX,exchange4media.com
 DOMAIN-SUFFIX,exco-pb.com
 DOMAIN-SUFFIX,excuditcycle.cfd
@@ -1470,7 +1464,6 @@ DOMAIN-SUFFIX,fozekikikiminu.com
 DOMAIN-SUFFIX,fpcdn.io
 DOMAIN-SUFFIX,fpconfig.net
 DOMAIN-SUFFIX,fpjs.io
-DOMAIN-SUFFIX,fpjscdn.net
 DOMAIN-SUFFIX,fpnpmcdn.net
 DOMAIN-SUFFIX,fptls.com
 DOMAIN-SUFFIX,franecki.net
@@ -1483,7 +1476,6 @@ DOMAIN-SUFFIX,freeforums.org
 DOMAIN-SUFFIX,freegeoip.net
 DOMAIN-SUFFIX,freeprivacypolicy.com
 DOMAIN-SUFFIX,fresh8.co
-DOMAIN-SUFFIX,freshmarketer.com
 DOMAIN-SUFFIX,freshpaint-cdn.com
 DOMAIN-SUFFIX,frhiys.com
 DOMAIN-SUFFIX,friendfinderinc.com
@@ -1700,6 +1692,7 @@ DOMAIN-SUFFIX,hiibel.com
 DOMAIN-SUFFIX,hikvision-cctv.su
 DOMAIN-SUFFIX,hillscodger.qpon
 DOMAIN-SUFFIX,histats.com
+DOMAIN-SUFFIX,hit.ua
 DOMAIN-SUFFIX,hitwebcounter.com
 DOMAIN-SUFFIX,hockeystack.com
 DOMAIN-SUFFIX,holahupa.com
@@ -1707,7 +1700,6 @@ DOMAIN-SUFFIX,holid.io
 DOMAIN-SUFFIX,holmesmind.com
 DOMAIN-SUFFIX,hoodline.com
 DOMAIN-SUFFIX,hookspf.com
-DOMAIN-SUFFIX,hotjar.com
 DOMAIN-SUFFIX,hotjar.io
 DOMAIN-SUFFIX,hotlog.ru
 DOMAIN-SUFFIX,hotrk0.com
@@ -1755,7 +1747,6 @@ DOMAIN-SUFFIX,id5-sync.com
 DOMAIN-SUFFIX,id5-tech.io
 DOMAIN-SUFFIX,idealmedia.io
 DOMAIN-SUFFIX,idsequoia.ai
-DOMAIN-SUFFIX,idsync.segment.com
 DOMAIN-SUFFIX,iesnare.com
 DOMAIN-SUFFIX,iflirts.com
 DOMAIN-SUFFIX,ihago.net
@@ -1811,6 +1802,7 @@ DOMAIN-SUFFIX,ingage.tech
 DOMAIN-SUFFIX,ingest-lr.com
 DOMAIN-SUFFIX,inhousedsp.com
 DOMAIN-SUFFIX,inkvm.com
+DOMAIN-SUFFIX,inmarket.com
 DOMAIN-SUFFIX,inmobi.com
 DOMAIN-SUFFIX,inmobiapis.com
 DOMAIN-SUFFIX,inmobicdn.net
@@ -1866,6 +1858,7 @@ DOMAIN-SUFFIX,irbisforcing.qpon
 DOMAIN-SUFFIX,iris.tv
 DOMAIN-SUFFIX,ironbeast.io
 DOMAIN-SUFFIX,iseaskies.com
+DOMAIN-SUFFIX,isnssdk.com
 DOMAIN-SUFFIX,ispot.tv
 DOMAIN-SUFFIX,isstarsbuilding.com
 DOMAIN-SUFFIX,itbakit.com
@@ -1925,6 +1918,7 @@ DOMAIN-SUFFIX,kargo.com
 DOMAIN-SUFFIX,kayzen.io
 DOMAIN-SUFFIX,kbos.net
 DOMAIN-SUFFIX,kctag.net
+DOMAIN-SUFFIX,keen.io
 DOMAIN-SUFFIX,keenriver.me
 DOMAIN-SUFFIX,kepler-37b.com
 DOMAIN-SUFFIX,kettledroopingcontinuation.com
@@ -1953,6 +1947,7 @@ DOMAIN-SUFFIX,kqzyfj.com
 DOMAIN-SUFFIX,krushmedia.com
 DOMAIN-SUFFIX,krxd.net
 DOMAIN-SUFFIX,ktmrtb.com
+DOMAIN-SUFFIX,kueez.com
 DOMAIN-SUFFIX,kueez.net
 DOMAIN-SUFFIX,kueezrtb.com
 DOMAIN-SUFFIX,kuolkoola.com
@@ -2037,7 +2032,6 @@ DOMAIN-SUFFIX,lr-ingest.io
 DOMAIN-SUFFIX,lr-intake.com
 DOMAIN-SUFFIX,lrkt-in.com
 DOMAIN-SUFFIX,ltmsphrcl.net
-DOMAIN-SUFFIX,luckyorange.com
 DOMAIN-SUFFIX,luckyorange.net
 DOMAIN-SUFFIX,luckypush.pro
 DOMAIN-SUFFIX,luckysportsgear.com
@@ -2176,11 +2170,11 @@ DOMAIN-SUFFIX,mnaspm.com
 DOMAIN-SUFFIX,mnbvcxzq.com
 DOMAIN-SUFFIX,mndx1.com
 DOMAIN-SUFFIX,mng-digisubs-prod.com
+DOMAIN-SUFFIX,mnpa6gtrk.com
 DOMAIN-SUFFIX,moat.com
 DOMAIN-SUFFIX,moatads.com
 DOMAIN-SUFFIX,mobfox.com
 DOMAIN-SUFFIX,mobidriven.com
-DOMAIN-SUFFIX,mobile-service.segment.com
 DOMAIN-SUFFIX,mobileadexchange.net
 DOMAIN-SUFFIX,mobileadstrk.com
 DOMAIN-SUFFIX,mobileapptracking.com
@@ -2220,7 +2214,6 @@ DOMAIN-SUFFIX,mossru.com
 DOMAIN-SUFFIX,mossturbo.com
 DOMAIN-SUFFIX,mothdesert.com
 DOMAIN-SUFFIX,mountain.com
-DOMAIN-SUFFIX,mouseflow.com
 DOMAIN-SUFFIX,moviead55.ru
 DOMAIN-SUFFIX,mowell.tech
 DOMAIN-SUFFIX,mox.tv
@@ -2251,6 +2244,7 @@ DOMAIN-SUFFIX,myadmessenger.com
 DOMAIN-SUFFIX,myadx.net
 DOMAIN-SUFFIX,myaffiliates.com
 DOMAIN-SUFFIX,myangular.life
+DOMAIN-SUFFIX,myavlive.com
 DOMAIN-SUFFIX,mybluehost.me
 DOMAIN-SUFFIX,mydates.com
 DOMAIN-SUFFIX,myfidevs.io
@@ -2598,7 +2592,6 @@ DOMAIN-SUFFIX,pro-market.net
 DOMAIN-SUFFIX,prodmp.ru
 DOMAIN-SUFFIX,productsup.com
 DOMAIN,prodvizhenie-adv.ozon.ru
-DOMAIN-SUFFIX,profiles.segment.com
 DOMAIN-SUFFIX,profitabledisplaycontent.com
 DOMAIN-SUFFIX,profitableratecpmnetwork.com
 DOMAIN-SUFFIX,profitmetrics.io
@@ -2811,6 +2804,7 @@ DOMAIN-SUFFIX,rmishe.com
 DOMAIN-SUFFIX,rmtag.com
 DOMAIN-SUFFIX,rmzsglng.com
 DOMAIN-SUFFIX,rnengage.com
+DOMAIN-SUFFIX,roarsbat.com
 DOMAIN-SUFFIX,robin-flow.com
 DOMAIN-SUFFIX,robotrefinery.com
 DOMAIN-SUFFIX,rodexchange.com
@@ -2933,8 +2927,6 @@ DOMAIN-SUFFIX,seeip.org
 DOMAIN-SUFFIX,seenitro.com
 DOMAIN-SUFFIX,seenthis.se
 DOMAIN-SUFFIX,segmentapis.com
-DOMAIN-SUFFIX,segmenthub.com
-DOMAIN-SUFFIX,segmentify.com
 DOMAIN-SUFFIX,segolparmese.qpon
 DOMAIN-SUFFIX,segreencolumn.com
 DOMAIN-SUFFIX,selectmedia.asia
@@ -3068,11 +3060,11 @@ DOMAIN-SUFFIX,solarcyclonesky.com
 DOMAIN-SUFFIX,solidaura.mobi
 DOMAIN-SUFFIX,soloway.ru
 DOMAIN-SUFFIX,solta.io
-DOMAIN-SUFFIX,solucx.com.br
 DOMAIN-SUFFIX,somplo.com
 DOMAIN-SUFFIX,sonataplatform.com
 DOMAIN-SUFFIX,sonicsads.com
 DOMAIN-SUFFIX,sonobi.com
+DOMAIN-SUFFIX,soom.la
 DOMAIN-SUFFIX,sootoarathus.net
 DOMAIN-SUFFIX,sophi.io
 DOMAIN-SUFFIX,sorivek.com
@@ -3119,6 +3111,7 @@ DOMAIN,stacks.vk-portal.net
 DOMAIN-SUFFIX,stackstaging.com
 DOMAIN-SUFFIX,stackup-ai.com
 DOMAIN-SUFFIX,stalkoda.com
+DOMAIN-SUFFIX,stamye.tech
 DOMAIN-SUFFIX,stape.io
 DOMAIN-SUFFIX,stape.net
 DOMAIN-SUFFIX,stapecdn.com
@@ -3345,6 +3338,7 @@ DOMAIN-SUFFIX,trafficscanner.pl
 DOMAIN-SUFFIX,trafficstars.com
 DOMAIN-SUFFIX,traffinity.pro
 DOMAIN-SUFFIX,traffmovie.com
+DOMAIN-SUFFIX,trafmag.com
 DOMAIN-SUFFIX,tranquilveranda.com
 DOMAIN-SUFFIX,trasre.com
 DOMAIN-SUFFIX,traversedlp.com
@@ -3493,6 +3487,7 @@ DOMAIN-SUFFIX,vafvafnotif.com
 DOMAIN-SUFFIX,vaicore.site
 DOMAIN-SUFFIX,vaicore.store
 DOMAIN-SUFFIX,vaicore.xyz
+DOMAIN-SUFFIX,vak345.com
 DOMAIN-SUFFIX,valuad.cloud
 DOMAIN-SUFFIX,valuad.io
 DOMAIN-SUFFIX,valuecommerce.com
@@ -3574,6 +3569,7 @@ DOMAIN-SUFFIX,vntsm.io
 DOMAIN-SUFFIX,voicefive.com
 DOMAIN-SUFFIX,voisetech.com
 DOMAIN-SUFFIX,voluumtrk3.com
+DOMAIN-SUFFIX,voodoo.com
 DOMAIN-SUFFIX,vowajafonijove.com
 DOMAIN-SUFFIX,voxus.com.br
 DOMAIN-SUFFIX,voyeurhit.com
@@ -3582,7 +3578,6 @@ DOMAIN-SUFFIX,vqserve.com
 DOMAIN-SUFFIX,vr-gc.com
 DOMAIN-SUFFIX,vrtcal.com
 DOMAIN-SUFFIX,vstserv.com
-DOMAIN-SUFFIX,vtmarkets.com
 DOMAIN-SUFFIX,vtrk-auc86.com
 DOMAIN-SUFFIX,vungle.com
 DOMAIN-SUFFIX,vwo.com
