@@ -12,7 +12,6 @@
 +.1010jiajiao.com
 +.10jqka.com.cn
 +.110.com
-+.11222.cn
 +.11467.com
 +.11478.com
 +.114dns.com
@@ -114,7 +113,6 @@
 +.51dns.com
 +.51jiaoxi.com
 +.51job.com
-+.51pla.com
 +.51sole.com
 +.51y5.net
 +.52pk.com
@@ -160,6 +158,7 @@
 +.91wzg.com
 +.95516.com
 +.99.com
++.997788.com
 +.9game.cn
 +.a2z.org.cn
 +.a9vg.com
@@ -1242,7 +1241,6 @@ app.moegirl.org.cn
 +.guazi.com
 +.guidechem.com
 +.guokr.com
-+.gvoiceplat.com
 +.gxcould.com
 +.gxnews.com.cn
 +.gzidc.com
@@ -1276,7 +1274,6 @@ app.moegirl.org.cn
 +.heytapimage.com
 +.heytapmobi.com
 +.hf-mirror.com
-+.hhjd.mobi
 +.hiaiabc.com
 +.hichina.com
 +.hicloud.com
@@ -1303,7 +1300,6 @@ app.moegirl.org.cn
 +.honor.com
 +.honorofkings.com
 +.hoolai.com
-+.hoopchina.com
 +.hoopchina.com.cn
 +.hopegoo.com
 +.hortorgames.com
@@ -1392,6 +1388,7 @@ hw-edge-v2.solseed.cn
 +.igamecj.com
 +.igexin.com
 +.igtm-meeting-tencent.com
++.ihanhua.com
 +.ihuaben.com
 +.iidns.com
 +.ijinshan.com
@@ -2508,7 +2505,6 @@ time.xtracloud.net
 +.uniview.com
 +.upaiyun.com
 +.upd.kaspersky.com
-+.updf.com
 +.updownstream.xyz
 +.ups.ksmobile.net
 +.upseller.com
@@ -2536,6 +2532,7 @@ time.xtracloud.net
 +.vedsalb.com
 +.vegalb.com
 +.vegslb.com
++.vemarsdev.com
 +.ventoy.net
 +.verycd.com
 +.vhostgo.com

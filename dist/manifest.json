@@ -1,5 +1,5 @@
 {
-  "dlc_commit": "4cd51a28285acfbbc095d6e1d92dd625b9e365f0",
+  "dlc_commit": "365e53a8a2b1785bcd0f283f313d48f47a323276",
   "excluded_rules": [
     {
       "attrs": [],
@@ -10346,11 +10346,11 @@
     "attribute": 459,
     "excluded": 3,
     "excluded-dlc": 425,
-    "protected": 11067,
+    "protected": 11069,
     "psl-exact": 12,
     "regexp": 12,
-    "reject-priority": 4610,
-    "unsafe-suffix": 6015
+    "reject-priority": 4703,
+    "unsafe-suffix": 6017
   },
   "exclusion_summary": [
     {
@@ -10702,7 +10702,7 @@
       "source": "custom:reject-must-not-block"
     },
     {
-      "count": 10873,
+      "count": 10875,
       "package": "reject-ads",
       "reason": "protected",
       "source": "functional-packages"
@@ -10726,7 +10726,7 @@
       "source": "reject-httpdns"
     },
     {
-      "count": 4586,
+      "count": 4679,
       "package": "reject-ads",
       "reason": "reject-priority",
       "source": "reject-telemetry"
@@ -10738,7 +10738,7 @@
       "source": "block:anti_ad"
     },
     {
-      "count": 4477,
+      "count": 4479,
       "package": "reject-ads",
       "reason": "unsafe-suffix",
       "source": "block:hagezi_multi"
@@ -15178,10 +15178,10 @@
     "cn-lite": {
       "behavior": "domain",
       "bytes": {
-        "mihomo/domain/cn-lite.mrs": 19600,
-        "mihomo/domain/cn-lite.txt": 43025,
-        "shadowrocket/domain/cn-lite.list": 78054,
-        "shadowrocket/domainset/cn-lite.list": 40110
+        "mihomo/domain/cn-lite.mrs": 19558,
+        "mihomo/domain/cn-lite.txt": 42989,
+        "shadowrocket/domain/cn-lite.list": 77982,
+        "shadowrocket/domainset/cn-lite.list": 40077
       },
       "clients": {
         "concord": "mihomo/domain/cn-lite.mrs",
@@ -15192,7 +15192,7 @@
         ]
       },
       "composed_of": [],
-      "count": 2922,
+      "count": 2919,
       "files": [
         "mihomo/domain/cn-lite.txt",
         "shadowrocket/domain/cn-lite.list",
@@ -15202,7 +15202,7 @@
       "format": "mrs",
       "layer": 7,
       "license": "LicenseRef-MITNC-1.1 AND LicenseRef-Tranco AND MIT AND WTFPL",
-      "mrs_count": 2922,
+      "mrs_count": 2919,
       "optional": false,
       "polarity": "direct",
       "recommended": "shadowrocket/domain/cn-lite.list",
@@ -15627,11 +15627,11 @@
     "media": {
       "behavior": "domain",
       "bytes": {
-        "mihomo/domain/media.mrs": 6254,
-        "mihomo/domain/media.txt": 11383,
-        "shadowrocket/bundle/media.list": 18650,
-        "shadowrocket/domain/media.list": 18650,
-        "shadowrocket/domainset/media.list": 10820
+        "mihomo/domain/media.mrs": 6271,
+        "mihomo/domain/media.txt": 11413,
+        "shadowrocket/bundle/media.list": 18687,
+        "shadowrocket/domain/media.list": 18687,
+        "shadowrocket/domainset/media.list": 10850
       },
       "clients": {
         "concord": "mihomo/domain/media.mrs",
@@ -15653,7 +15653,7 @@
         "media-tiktok",
         "media-youtube"
       ],
-      "count": 636,
+      "count": 637,
       "files": [
         "mihomo/domain/media.txt",
         "shadowrocket/domain/media.list",
@@ -15664,7 +15664,7 @@
       "format": "mrs",
       "layer": 4,
       "license": "LicenseRef-MITNC-1.1 AND MIT",
-      "mrs_count": 636,
+      "mrs_count": 637,
       "optional": false,
       "polarity": "proxy",
       "recommended": "shadowrocket/domain/media.list",
@@ -15742,10 +15742,10 @@
     "media-hbo": {
       "behavior": "domain",
       "bytes": {
-        "mihomo/domain/media-hbo.mrs": 674,
-        "mihomo/domain/media-hbo.txt": 944,
-        "shadowrocket/domain/media-hbo.list": 1714,
-        "shadowrocket/domainset/media-hbo.list": 881
+        "mihomo/domain/media-hbo.mrs": 701,
+        "mihomo/domain/media-hbo.txt": 974,
+        "shadowrocket/domain/media-hbo.list": 1751,
+        "shadowrocket/domainset/media-hbo.list": 911
       },
       "clients": {
         "concord": "mihomo/domain/media-hbo.mrs",
@@ -15756,7 +15756,7 @@
         ]
       },
       "composed_of": [],
-      "count": 65,
+      "count": 66,
       "files": [
         "mihomo/domain/media-hbo.txt",
         "shadowrocket/domain/media-hbo.list",
@@ -15766,7 +15766,7 @@
       "format": "mrs",
       "layer": 4,
       "license": "LicenseRef-MITNC-1.1 AND MIT",
-      "mrs_count": 65,
+      "mrs_count": 66,
       "optional": false,
       "polarity": "proxy",
       "recommended": "shadowrocket/domain/media-hbo.list",
@@ -16117,11 +16117,11 @@
     "reject-ads": {
       "behavior": "domain",
       "bytes": {
-        "mihomo/domain/reject-ads.mrs": 1954955,
-        "mihomo/domain/reject-ads.txt": 4690189,
-        "shadowrocket/domainset/reject-ads-2.list": 2055883,
-        "shadowrocket/domainset/reject-ads-3.list": 416947,
-        "shadowrocket/domainset/reject-ads.list": 1995620
+        "mihomo/domain/reject-ads.mrs": 1960302,
+        "mihomo/domain/reject-ads.txt": 4701710,
+        "shadowrocket/domainset/reject-ads-2.list": 2054665,
+        "shadowrocket/domainset/reject-ads-3.list": 428329,
+        "shadowrocket/domainset/reject-ads.list": 1996450
       },
       "clients": {
         "concord": "mihomo/domain/reject-ads.mrs",
@@ -16133,7 +16133,7 @@
         ]
       },
       "composed_of": [],
-      "count": 221739,
+      "count": 222266,
       "domainset_parts": [
         "shadowrocket/domainset/reject-ads.list",
         "shadowrocket/domainset/reject-ads-2.list",
@@ -16150,7 +16150,7 @@
       "layer": 3,
       "license": "GPL-3.0-only",
       "mobile_alternative": "reject-ads-lite",
-      "mrs_count": 221739,
+      "mrs_count": 222266,
       "optional": true,
       "polarity": "reject",
       "recommended": "shadowrocket/domainset/reject-ads.list",
@@ -16166,10 +16166,10 @@
     "reject-ads-lite": {
       "behavior": "domain",
       "bytes": {
-        "mihomo/domain/reject-ads-lite.mrs": 30067,
-        "mihomo/domain/reject-ads-lite.txt": 60223,
-        "shadowrocket/domain/reject-ads-lite.list": 105085,
-        "shadowrocket/domainset/reject-ads-lite.list": 56537
+        "mihomo/domain/reject-ads-lite.mrs": 29970,
+        "mihomo/domain/reject-ads-lite.txt": 60173,
+        "shadowrocket/domain/reject-ads-lite.list": 104999,
+        "shadowrocket/domainset/reject-ads-lite.list": 56490
       },
       "clients": {
         "concord": "mihomo/domain/reject-ads-lite.mrs",
@@ -16180,7 +16180,7 @@
         ]
       },
       "composed_of": [],
-      "count": 3776,
+      "count": 3773,
       "files": [
         "mihomo/domain/reject-ads-lite.txt",
         "shadowrocket/domain/reject-ads-lite.list",
@@ -16190,7 +16190,7 @@
       "format": "mrs",
       "layer": 3,
       "license": "GPL-3.0-only",
-      "mrs_count": 3776,
+      "mrs_count": 3773,
       "optional": true,
       "polarity": "reject",
       "recommended": "shadowrocket/domain/reject-ads-lite.list",
@@ -16616,11 +16616,11 @@
       "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/035a8c1756a96248cfe7ea664260891299fe802e/anti-ad-domains.txt"
     },
     "apnic": {
-      "sha256": "6d27ed7c0a5a509025f72ec142560819f0fdb17e1119f38ccf86e978251e8f07",
-      "url": "https://ftp.apnic.net/stats/apnic/2026/delegated-apnic-20261228.gz"
+      "sha256": "85b3e12f3665490e497356ea61d0e56428eba514dbd167326b3da75fa399e5e9",
+      "url": "https://ftp.apnic.net/stats/apnic/2026/delegated-apnic-20261229.gz"
     },
     "bgptools": {
-      "sha256": "329ea5cd0b8ef63742bedbe191d3d6af7c2c782aea6f16b01f0203c1a7749727",
+      "sha256": "0b51d8f1063e9204ac1965a712492830270d5907e3b2e2dc9f737bbcb92563ef",
       "url": "https://bgp.tools/table.txt"
     },
     "cf4": {
@@ -16632,8 +16632,8 @@
       "url": "https://www.cloudflare.com/ips-v6"
     },
     "dlc": {
-      "sha256": "8429e234b4b79f1d7c6ebeb1178237c7289a2a0e17f5791f2b87a1e804b9cb43",
-      "url": "https://github.com/v2fly/domain-list-community/archive/4cd51a28285acfbbc095d6e1d92dd625b9e365f0.tar.gz"
+      "sha256": "08e762fe361d5013acad05269f170842ffe09e30af7819426b7d02e00eb21e60",
+      "url": "https://github.com/v2fly/domain-list-community/archive/365e53a8a2b1785bcd0f283f313d48f47a323276.tar.gz"
     },
     "dnsmasq": {
       "sha256": "0e1cedaab3d657d00ca72ef0e6816314906f2bffeca18f227a84e1ae3f4d63c9",
@@ -16644,8 +16644,8 @@
       "url": "https://api.fastly.com/public-ip-list"
     },
     "hagezi_multi": {
-      "sha256": "8ce9313c49129cf41a6f6b9cb5ff6452be2fc90950696a14a4861b8d04929034",
-      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/9ea76b5dbb69c14567c75b78fca1119225977b66/wildcard/multi-onlydomains.txt"
+      "sha256": "f096abbcf49245e0414e7634cd989a34971b6b0b6f4fe796bbced81afeb5d249",
+      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/7a9caae824aa5af7ef4cac2134a9fdfe5174a2c5/wildcard/multi-onlydomains.txt"
     },
     "operator": {
       "sha256": "6d694da634278e186aa99c903fb1840cc5f404bdc32abd5d96f52d0ac47ff880",
@@ -16664,8 +16664,8 @@
       "url": "https://core.telegram.org/resources/cidr.txt"
     },
     "tranco": {
-      "sha256": "f77ad8b145037f4212c1a7706a02e5a54c935c21d4dbd02e7f288291203291df",
-      "url": "https://tranco-list.eu/download/X8L4N/1000000"
+      "sha256": "392258e215a6e7f4f604611ad036927468771e1144b4e4fc4eb22decccaf632a",
+      "url": "https://tranco-list.eu/download/797ZX/1000000"
     },
     "v4": {
       "sha256": "eb6a86019369dfaa928ce6122a9ffa64a60478654ea3122efd146892695d955b",
