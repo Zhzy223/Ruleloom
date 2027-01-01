@@ -1,5 +1,5 @@
 {
-  "dlc_commit": "365e53a8a2b1785bcd0f283f313d48f47a323276",
+  "dlc_commit": "6b562c47662274fd1c274e0ff6add469d31e3d14",
   "excluded_rules": [
     {
       "attrs": [],
@@ -236,7 +236,7 @@
     {
       "attrs": [],
       "kind": "domain",
-      "line": 21554,
+      "line": 21560,
       "package": "cn",
       "reason": "unsafe-suffix",
       "source": "accelerated-domains.china.conf",
@@ -245,7 +245,7 @@
     {
       "attrs": [],
       "kind": "domain",
-      "line": 21556,
+      "line": 21562,
       "package": "cn",
       "reason": "unsafe-suffix",
       "source": "accelerated-domains.china.conf",
@@ -254,7 +254,7 @@
     {
       "attrs": [],
       "kind": "domain",
-      "line": 21557,
+      "line": 21563,
       "package": "cn",
       "reason": "unsafe-suffix",
       "source": "accelerated-domains.china.conf",
@@ -263,7 +263,7 @@
     {
       "attrs": [],
       "kind": "domain",
-      "line": 21942,
+      "line": 21948,
       "package": "cn",
       "reason": "unsafe-suffix",
       "source": "accelerated-domains.china.conf",
@@ -272,7 +272,7 @@
     {
       "attrs": [],
       "kind": "domain",
-      "line": 42114,
+      "line": 42125,
       "package": "cn",
       "reason": "unsafe-suffix",
       "source": "accelerated-domains.china.conf",
@@ -281,7 +281,7 @@
     {
       "attrs": [],
       "kind": "domain",
-      "line": 67190,
+      "line": 67211,
       "package": "cn",
       "reason": "unsafe-suffix",
       "source": "accelerated-domains.china.conf",
@@ -290,7 +290,7 @@
     {
       "attrs": [],
       "kind": "domain",
-      "line": 85941,
+      "line": 85969,
       "package": "cn",
       "reason": "unsafe-suffix",
       "source": "accelerated-domains.china.conf",
@@ -299,7 +299,7 @@
     {
       "attrs": [],
       "kind": "domain",
-      "line": 86209,
+      "line": 86237,
       "package": "cn",
       "reason": "unsafe-suffix",
       "source": "accelerated-domains.china.conf",
@@ -308,7 +308,7 @@
     {
       "attrs": [],
       "kind": "domain",
-      "line": 89054,
+      "line": 89082,
       "package": "cn",
       "reason": "unsafe-suffix",
       "source": "accelerated-domains.china.conf",
@@ -317,7 +317,7 @@
     {
       "attrs": [],
       "kind": "domain",
-      "line": 90080,
+      "line": 90108,
       "package": "cn",
       "reason": "unsafe-suffix",
       "source": "accelerated-domains.china.conf",
@@ -326,7 +326,7 @@
     {
       "attrs": [],
       "kind": "domain",
-      "line": 91807,
+      "line": 91835,
       "package": "cn",
       "reason": "unsafe-suffix",
       "source": "accelerated-domains.china.conf",
@@ -335,7 +335,7 @@
     {
       "attrs": [],
       "kind": "domain",
-      "line": 96695,
+      "line": 96726,
       "package": "cn",
       "reason": "unsafe-suffix",
       "source": "accelerated-domains.china.conf",
@@ -344,7 +344,7 @@
     {
       "attrs": [],
       "kind": "domain",
-      "line": 96768,
+      "line": 96799,
       "package": "cn",
       "reason": "unsafe-suffix",
       "source": "accelerated-domains.china.conf",
@@ -353,7 +353,7 @@
     {
       "attrs": [],
       "kind": "domain",
-      "line": 96793,
+      "line": 96824,
       "package": "cn",
       "reason": "unsafe-suffix",
       "source": "accelerated-domains.china.conf",
@@ -362,7 +362,7 @@
     {
       "attrs": [],
       "kind": "domain",
-      "line": 105350,
+      "line": 105383,
       "package": "cn",
       "reason": "unsafe-suffix",
       "source": "accelerated-domains.china.conf",
@@ -371,7 +371,7 @@
     {
       "attrs": [],
       "kind": "domain",
-      "line": 106477,
+      "line": 106511,
       "package": "cn",
       "reason": "unsafe-suffix",
       "source": "accelerated-domains.china.conf",
@@ -567,7 +567,7 @@
     {
       "attrs": [],
       "kind": "domain",
-      "line": 511,
+      "line": 529,
       "package": "cn",
       "reason": "unsafe-suffix",
       "source": "geolocation-cn",
@@ -576,7 +576,7 @@
     {
       "attrs": [],
       "kind": "domain",
-      "line": 512,
+      "line": 530,
       "package": "cn",
       "reason": "unsafe-suffix",
       "source": "geolocation-cn",
@@ -3187,7 +3187,7 @@
     {
       "attrs": [],
       "kind": "domain",
-      "line": 382,
+      "line": 383,
       "package": "vendor-google-noncn",
       "reason": "unsafe-suffix",
       "source": "google",
@@ -3198,7 +3198,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 390,
+      "line": 391,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -3207,7 +3207,7 @@
     {
       "attrs": [],
       "kind": "domain",
-      "line": 391,
+      "line": 392,
       "package": "vendor-google-noncn",
       "reason": "unsafe-suffix",
       "source": "google",
@@ -3218,7 +3218,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 392,
+      "line": 393,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -3227,7 +3227,7 @@
     {
       "attrs": [],
       "kind": "domain",
-      "line": 442,
+      "line": 443,
       "package": "vendor-google-noncn",
       "reason": "unsafe-suffix",
       "source": "google",
@@ -3236,7 +3236,7 @@
     {
       "attrs": [],
       "kind": "domain",
-      "line": 464,
+      "line": 465,
       "package": "vendor-google-noncn",
       "reason": "unsafe-suffix",
       "source": "google",
@@ -3245,7 +3245,7 @@
     {
       "attrs": [],
       "kind": "domain",
-      "line": 506,
+      "line": 507,
       "package": "vendor-google-noncn",
       "reason": "unsafe-suffix",
       "source": "google",
@@ -3254,7 +3254,7 @@
     {
       "attrs": [],
       "kind": "domain",
-      "line": 516,
+      "line": 517,
       "package": "vendor-google-noncn",
       "reason": "unsafe-suffix",
       "source": "google",
@@ -3265,22 +3265,11 @@
         "ads"
       ],
       "kind": "domain",
-      "line": 538,
-      "package": "vendor-google-noncn",
-      "reason": "attribute",
-      "source": "google",
-      "value": "2mdn-cn.net"
-    },
-    {
-      "attrs": [
-        "ads"
-      ],
-      "kind": "domain",
       "line": 539,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "2mdn.net"
+      "value": "2mdn-cn.net"
     },
     {
       "attrs": [
@@ -3291,7 +3280,7 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "admob-cn.com"
+      "value": "2mdn.net"
     },
     {
       "attrs": [
@@ -3302,7 +3291,7 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "admob.com"
+      "value": "admob-cn.com"
     },
     {
       "attrs": [
@@ -3313,7 +3302,7 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "adsense.com"
+      "value": "admob.com"
     },
     {
       "attrs": [
@@ -3324,7 +3313,7 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "adsensecustomsearchads.com"
+      "value": "adsbygoogle.com"
     },
     {
       "attrs": [
@@ -3335,7 +3324,7 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "adsenseformobileapps.com"
+      "value": "adsense.com"
     },
     {
       "attrs": [
@@ -3346,7 +3335,7 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "adservice.google.com"
+      "value": "adsensecustomsearchads.com"
     },
     {
       "attrs": [
@@ -3357,7 +3346,7 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "adtrafficquality.google"
+      "value": "adsenseformobileapps.com"
     },
     {
       "attrs": [
@@ -3368,7 +3357,7 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "advertisercommunity.com"
+      "value": "adservice.google.com"
     },
     {
       "attrs": [
@@ -3379,7 +3368,7 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "advertiserscommunity.com"
+      "value": "adtrafficquality.google"
     },
     {
       "attrs": [
@@ -3390,7 +3379,7 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "adwords-community.com"
+      "value": "advertisercommunity.com"
     },
     {
       "attrs": [
@@ -3401,7 +3390,7 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "adwords.com"
+      "value": "advertiserscommunity.com"
     },
     {
       "attrs": [
@@ -3412,7 +3401,7 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "adwordsexpress.com"
+      "value": "adwords-community.com"
     },
     {
       "attrs": [
@@ -3423,7 +3412,7 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "analytics-alv.google.com"
+      "value": "adwords.com"
     },
     {
       "attrs": [
@@ -3434,7 +3423,7 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "app-ads-services.com"
+      "value": "adwordsexpress.com"
     },
     {
       "attrs": [
@@ -3445,7 +3434,7 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "app-analytics-services.com"
+      "value": "analytics-alv.google.com"
     },
     {
       "attrs": [
@@ -3456,7 +3445,7 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "app-analytics-services-att.com"
+      "value": "app-ads-services.com"
     },
     {
       "attrs": [
@@ -3467,7 +3456,7 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "app-measurement-cn.com"
+      "value": "app-analytics-services.com"
     },
     {
       "attrs": [
@@ -3478,7 +3467,7 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "app-measurement.com"
+      "value": "app-analytics-services-att.com"
     },
     {
       "attrs": [
@@ -3489,7 +3478,7 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "doubleclick-cn.net"
+      "value": "app-measurement-cn.com"
     },
     {
       "attrs": [
@@ -3500,7 +3489,7 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "doubleclick.cn"
+      "value": "app-measurement.com"
     },
     {
       "attrs": [
@@ -3511,7 +3500,7 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "doubleclick.com"
+      "value": "doubleclick-cn.net"
     },
     {
       "attrs": [
@@ -3522,7 +3511,7 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "doubleclick.net"
+      "value": "doubleclick.cn"
     },
     {
       "attrs": [
@@ -3533,7 +3522,7 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "doubleclick.ne.jp"
+      "value": "doubleclick.com"
     },
     {
       "attrs": [
@@ -3544,7 +3533,7 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "fcmatch.google.com"
+      "value": "doubleclick.net"
     },
     {
       "attrs": [
@@ -3555,7 +3544,7 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "google-analytics-cn.com"
+      "value": "doubleclick.ne.jp"
     },
     {
       "attrs": [
@@ -3566,7 +3555,7 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "google-analytics.com"
+      "value": "fcmatch.google.com"
     },
     {
       "attrs": [
@@ -3577,7 +3566,7 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "googleadapis.com"
+      "value": "google-analytics-cn.com"
     },
     {
       "attrs": [
@@ -3588,7 +3577,7 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "googleadapis.l.google.com"
+      "value": "google-analytics.com"
     },
     {
       "attrs": [
@@ -3599,7 +3588,7 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "googleads-cn.com"
+      "value": "googleadapis.com"
     },
     {
       "attrs": [
@@ -3610,7 +3599,7 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "googleads.com"
+      "value": "googleadapis.l.google.com"
     },
     {
       "attrs": [
@@ -3621,7 +3610,7 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "googleadservices-cn.com"
+      "value": "googleads-cn.com"
     },
     {
       "attrs": [
@@ -3632,7 +3621,7 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "googleadservices.com"
+      "value": "googleads.com"
     },
     {
       "attrs": [
@@ -3643,7 +3632,7 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "googleadsserving.cn"
+      "value": "googleadservices-cn.com"
     },
     {
       "attrs": [
@@ -3654,7 +3643,7 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "googleanalytics.com"
+      "value": "googleadservices.com"
     },
     {
       "attrs": [
@@ -3665,7 +3654,7 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "googleoptimize-cn.com"
+      "value": "googleadsserving.cn"
     },
     {
       "attrs": [
@@ -3676,7 +3665,7 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "googleoptimize.com"
+      "value": "googleanalytics.com"
     },
     {
       "attrs": [
@@ -3687,7 +3676,7 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "googlesyndication-cn.com"
+      "value": "googleoptimize-cn.com"
     },
     {
       "attrs": [
@@ -3698,7 +3687,7 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "googlesyndication.com"
+      "value": "googleoptimize.com"
     },
     {
       "attrs": [
@@ -3709,7 +3698,7 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "googletagmanager-cn.com"
+      "value": "googlesyndication-cn.com"
     },
     {
       "attrs": [
@@ -3720,7 +3709,7 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "googletagmanager.com"
+      "value": "googlesyndication.com"
     },
     {
       "attrs": [
@@ -3731,7 +3720,7 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "googletagservices-cn.com"
+      "value": "googletagmanager-cn.com"
     },
     {
       "attrs": [
@@ -3742,7 +3731,7 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "googletagservices.com"
+      "value": "googletagmanager.com"
     },
     {
       "attrs": [
@@ -3753,7 +3742,7 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "googletraveladservices-cn.com"
+      "value": "googletagservices-cn.com"
     },
     {
       "attrs": [
@@ -3764,7 +3753,7 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "googletraveladservices.com"
+      "value": "googletagservices.com"
     },
     {
       "attrs": [
@@ -3775,7 +3764,7 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "googlevads-cn.com"
+      "value": "googletraveladservices-cn.com"
     },
     {
       "attrs": [
@@ -3786,7 +3775,7 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "mail-ads.google.com"
+      "value": "googletraveladservices.com"
     },
     {
       "attrs": [
@@ -3797,7 +3786,7 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "mobileads.google.com"
+      "value": "googlevads-cn.com"
     },
     {
       "attrs": [
@@ -3808,7 +3797,7 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "marketingplatform.google.com"
+      "value": "mail-ads.google.com"
     },
     {
       "attrs": [
@@ -3819,7 +3808,7 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "pagead.l.google.com"
+      "value": "mobileads.google.com"
     },
     {
       "attrs": [
@@ -3830,7 +3819,7 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
-      "value": "partnerad.l.google.com"
+      "value": "marketingplatform.google.com"
     },
     {
       "attrs": [
@@ -3841,6 +3830,28 @@
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
+      "value": "pagead.l.google.com"
+    },
+    {
+      "attrs": [
+        "ads"
+      ],
+      "kind": "domain",
+      "line": 591,
+      "package": "vendor-google-noncn",
+      "reason": "attribute",
+      "source": "google",
+      "value": "partnerad.l.google.com"
+    },
+    {
+      "attrs": [
+        "ads"
+      ],
+      "kind": "domain",
+      "line": 592,
+      "package": "vendor-google-noncn",
+      "reason": "attribute",
+      "source": "google",
       "value": "urchin.com"
     },
     {
@@ -3848,7 +3859,7 @@
         "ads"
       ],
       "kind": "full",
-      "line": 591,
+      "line": 593,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -3859,7 +3870,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 597,
+      "line": 599,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -3870,7 +3881,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 598,
+      "line": 600,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -3881,7 +3892,7 @@
         "cn"
       ],
       "kind": "domain",
-      "line": 599,
+      "line": 601,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -3892,7 +3903,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 600,
+      "line": 602,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -3903,7 +3914,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 601,
+      "line": 603,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -3914,7 +3925,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 602,
+      "line": 604,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -3925,7 +3936,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 603,
+      "line": 605,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -3936,7 +3947,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 609,
+      "line": 611,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -3947,7 +3958,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 610,
+      "line": 612,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -3958,7 +3969,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 611,
+      "line": 613,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -3969,7 +3980,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 612,
+      "line": 614,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -3980,7 +3991,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 613,
+      "line": 615,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -3991,7 +4002,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 614,
+      "line": 616,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4002,7 +4013,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 615,
+      "line": 617,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4013,7 +4024,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 616,
+      "line": 618,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4024,7 +4035,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 617,
+      "line": 619,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4035,7 +4046,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 618,
+      "line": 620,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4046,7 +4057,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 619,
+      "line": 621,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4057,7 +4068,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 620,
+      "line": 622,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4068,7 +4079,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 621,
+      "line": 623,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4079,7 +4090,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 622,
+      "line": 624,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4090,7 +4101,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 623,
+      "line": 625,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4101,7 +4112,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 624,
+      "line": 626,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4112,7 +4123,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 625,
+      "line": 627,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4123,7 +4134,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 626,
+      "line": 628,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4134,7 +4145,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 627,
+      "line": 629,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4145,7 +4156,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 628,
+      "line": 630,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4156,7 +4167,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 629,
+      "line": 631,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4167,7 +4178,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 630,
+      "line": 632,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4178,7 +4189,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 631,
+      "line": 633,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4189,7 +4200,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 632,
+      "line": 634,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4200,7 +4211,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 633,
+      "line": 635,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4211,7 +4222,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 634,
+      "line": 636,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4222,7 +4233,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 635,
+      "line": 637,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4233,7 +4244,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 636,
+      "line": 638,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4244,7 +4255,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 637,
+      "line": 639,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4255,7 +4266,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 638,
+      "line": 640,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4266,7 +4277,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 639,
+      "line": 641,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4277,7 +4288,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 640,
+      "line": 642,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4288,7 +4299,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 641,
+      "line": 643,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4299,7 +4310,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 642,
+      "line": 644,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4310,7 +4321,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 643,
+      "line": 645,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4321,7 +4332,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 644,
+      "line": 646,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4332,7 +4343,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 645,
+      "line": 647,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4343,7 +4354,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 646,
+      "line": 648,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4354,7 +4365,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 647,
+      "line": 649,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4365,7 +4376,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 648,
+      "line": 650,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4376,7 +4387,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 649,
+      "line": 651,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4387,7 +4398,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 650,
+      "line": 652,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4398,7 +4409,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 651,
+      "line": 653,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4409,7 +4420,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 652,
+      "line": 654,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4420,7 +4431,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 653,
+      "line": 655,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4431,7 +4442,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 654,
+      "line": 656,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4442,7 +4453,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 655,
+      "line": 657,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4453,7 +4464,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 656,
+      "line": 658,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4464,7 +4475,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 657,
+      "line": 659,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4475,7 +4486,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 658,
+      "line": 660,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4486,7 +4497,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 659,
+      "line": 661,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4497,7 +4508,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 660,
+      "line": 662,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4508,7 +4519,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 661,
+      "line": 663,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4519,7 +4530,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 662,
+      "line": 664,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4530,7 +4541,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 663,
+      "line": 665,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4541,7 +4552,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 664,
+      "line": 666,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4552,7 +4563,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 665,
+      "line": 667,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4563,7 +4574,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 666,
+      "line": 668,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4574,7 +4585,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 667,
+      "line": 669,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4585,7 +4596,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 668,
+      "line": 670,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4596,7 +4607,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 669,
+      "line": 671,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4607,7 +4618,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 670,
+      "line": 672,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4618,7 +4629,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 671,
+      "line": 673,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4629,7 +4640,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 672,
+      "line": 674,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4640,7 +4651,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 673,
+      "line": 675,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4651,7 +4662,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 674,
+      "line": 676,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4662,7 +4673,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 675,
+      "line": 677,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4673,7 +4684,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 676,
+      "line": 678,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4684,7 +4695,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 677,
+      "line": 679,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4695,7 +4706,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 678,
+      "line": 680,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4706,7 +4717,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 679,
+      "line": 681,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4717,7 +4728,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 680,
+      "line": 682,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4728,7 +4739,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 681,
+      "line": 683,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4739,7 +4750,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 682,
+      "line": 684,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4750,7 +4761,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 683,
+      "line": 685,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4761,7 +4772,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 684,
+      "line": 686,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4772,7 +4783,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 685,
+      "line": 687,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4783,7 +4794,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 686,
+      "line": 688,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4794,7 +4805,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 687,
+      "line": 689,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4805,7 +4816,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 688,
+      "line": 690,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4816,7 +4827,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 689,
+      "line": 691,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4827,7 +4838,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 690,
+      "line": 692,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4838,7 +4849,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 691,
+      "line": 693,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4849,7 +4860,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 692,
+      "line": 694,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4860,7 +4871,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 693,
+      "line": 695,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4871,7 +4882,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 694,
+      "line": 696,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4882,7 +4893,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 695,
+      "line": 697,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4893,7 +4904,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 696,
+      "line": 698,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4904,7 +4915,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 697,
+      "line": 699,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4915,7 +4926,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 698,
+      "line": 700,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4926,7 +4937,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 699,
+      "line": 701,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4937,7 +4948,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 700,
+      "line": 702,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4948,7 +4959,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 701,
+      "line": 703,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4959,7 +4970,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 702,
+      "line": 704,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4970,7 +4981,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 703,
+      "line": 705,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4981,7 +4992,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 704,
+      "line": 706,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -4992,7 +5003,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 705,
+      "line": 707,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -5003,7 +5014,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 706,
+      "line": 708,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -5014,7 +5025,7 @@
         "cn"
       ],
       "kind": "full",
-      "line": 707,
+      "line": 709,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google",
@@ -10343,14 +10354,14 @@
     }
   ],
   "exclusion_counts": {
-    "attribute": 459,
+    "attribute": 460,
     "excluded": 3,
     "excluded-dlc": 425,
-    "protected": 11069,
+    "protected": 11092,
     "psl-exact": 12,
     "regexp": 12,
-    "reject-priority": 4703,
-    "unsafe-suffix": 6017
+    "reject-priority": 4817,
+    "unsafe-suffix": 6041
   },
   "exclusion_summary": [
     {
@@ -10696,13 +10707,13 @@
       "source": "tiktok"
     },
     {
-      "count": 45,
+      "count": 43,
       "package": "reject-ads",
       "reason": "protected",
       "source": "custom:reject-must-not-block"
     },
     {
-      "count": 10875,
+      "count": 10900,
       "package": "reject-ads",
       "reason": "protected",
       "source": "functional-packages"
@@ -10720,13 +10731,13 @@
       "source": "ookla-speedtest"
     },
     {
-      "count": 24,
+      "count": 26,
       "package": "reject-ads",
       "reason": "reject-priority",
       "source": "reject-httpdns"
     },
     {
-      "count": 4679,
+      "count": 4791,
       "package": "reject-ads",
       "reason": "reject-priority",
       "source": "reject-telemetry"
@@ -10738,7 +10749,7 @@
       "source": "block:anti_ad"
     },
     {
-      "count": 4479,
+      "count": 4503,
       "package": "reject-ads",
       "reason": "unsafe-suffix",
       "source": "block:hagezi_multi"
@@ -10798,7 +10809,7 @@
       "source": "firebase"
     },
     {
-      "count": 166,
+      "count": 167,
       "package": "vendor-google-noncn",
       "reason": "attribute",
       "source": "google"
@@ -15037,10 +15048,10 @@
     "cn": {
       "behavior": "domain",
       "bytes": {
-        "mihomo/domain/cn.mrs": 527518,
-        "mihomo/domain/cn.txt": 1601363,
-        "shadowrocket/domainset/cn-2.list": 133161,
-        "shadowrocket/domainset/cn.list": 1358294
+        "mihomo/domain/cn.mrs": 528153,
+        "mihomo/domain/cn.txt": 1602710,
+        "shadowrocket/domainset/cn-2.list": 134276,
+        "shadowrocket/domainset/cn.list": 1358435
       },
       "clients": {
         "concord": "mihomo/domain/cn.mrs",
@@ -15051,7 +15062,7 @@
         ]
       },
       "composed_of": [],
-      "count": 109918,
+      "count": 110009,
       "domainset_parts": [
         "shadowrocket/domainset/cn.list",
         "shadowrocket/domainset/cn-2.list"
@@ -15066,7 +15077,7 @@
       "layer": 7,
       "license": "LicenseRef-MITNC-1.1 AND MIT AND WTFPL",
       "mobile_alternative": "cn-lite",
-      "mrs_count": 109918,
+      "mrs_count": 110009,
       "optional": false,
       "polarity": "direct",
       "recommended": "shadowrocket/domainset/cn.list",
@@ -15081,9 +15092,9 @@
     "cn-cernet-ip": {
       "behavior": "ipcidr",
       "bytes": {
-        "mihomo/ipcidr/cn-cernet-ip.mrs": 929,
-        "mihomo/ipcidr/cn-cernet-ip.txt": 3319,
-        "shadowrocket/ip/cn-cernet-ip.list": 7395
+        "mihomo/ipcidr/cn-cernet-ip.mrs": 942,
+        "mihomo/ipcidr/cn-cernet-ip.txt": 3439,
+        "shadowrocket/ip/cn-cernet-ip.list": 7675
       },
       "clients": {
         "concord": "mihomo/ipcidr/cn-cernet-ip.mrs",
@@ -15093,7 +15104,7 @@
         ]
       },
       "composed_of": [],
-      "count": 208,
+      "count": 216,
       "files": [
         "mihomo/ipcidr/cn-cernet-ip.txt",
         "shadowrocket/ip/cn-cernet-ip.list",
@@ -15102,7 +15113,7 @@
       "format": "mrs",
       "layer": 8,
       "license": "LicenseRef-IANA AND LicenseRef-NetworkData AND MIT",
-      "mrs_count": 208,
+      "mrs_count": 216,
       "optional": false,
       "polarity": "direct",
       "recommended": "shadowrocket/ip/cn-cernet-ip.list",
@@ -15147,9 +15158,9 @@
     "cn-ip": {
       "behavior": "ipcidr",
       "bytes": {
-        "mihomo/ipcidr/cn-ip.mrs": 37402,
-        "mihomo/ipcidr/cn-ip.txt": 153190,
-        "shadowrocket/ip/cn-ip.list": 339354
+        "mihomo/ipcidr/cn-ip.mrs": 37231,
+        "mihomo/ipcidr/cn-ip.txt": 153020,
+        "shadowrocket/ip/cn-ip.list": 338991
       },
       "clients": {
         "concord": "mihomo/ipcidr/cn-ip.mrs",
@@ -15159,7 +15170,7 @@
         ]
       },
       "composed_of": [],
-      "count": 9619,
+      "count": 9609,
       "files": [
         "mihomo/ipcidr/cn-ip.txt",
         "shadowrocket/ip/cn-ip.list",
@@ -15168,7 +15179,7 @@
       "format": "mrs",
       "layer": 8,
       "license": "LicenseRef-IANA AND LicenseRef-NetworkData AND MIT",
-      "mrs_count": 9619,
+      "mrs_count": 9609,
       "optional": false,
       "polarity": "direct",
       "recommended": "shadowrocket/ip/cn-ip.list",
@@ -15178,10 +15189,10 @@
     "cn-lite": {
       "behavior": "domain",
       "bytes": {
-        "mihomo/domain/cn-lite.mrs": 19558,
-        "mihomo/domain/cn-lite.txt": 42989,
-        "shadowrocket/domain/cn-lite.list": 77982,
-        "shadowrocket/domainset/cn-lite.list": 40077
+        "mihomo/domain/cn-lite.mrs": 19653,
+        "mihomo/domain/cn-lite.txt": 43231,
+        "shadowrocket/domain/cn-lite.list": 78428,
+        "shadowrocket/domainset/cn-lite.list": 40302
       },
       "clients": {
         "concord": "mihomo/domain/cn-lite.mrs",
@@ -15192,7 +15203,7 @@
         ]
       },
       "composed_of": [],
-      "count": 2919,
+      "count": 2936,
       "files": [
         "mihomo/domain/cn-lite.txt",
         "shadowrocket/domain/cn-lite.list",
@@ -15202,7 +15213,7 @@
       "format": "mrs",
       "layer": 7,
       "license": "LicenseRef-MITNC-1.1 AND LicenseRef-Tranco AND MIT AND WTFPL",
-      "mrs_count": 2919,
+      "mrs_count": 2936,
       "optional": false,
       "polarity": "direct",
       "recommended": "shadowrocket/domain/cn-lite.list",
@@ -15523,10 +15534,10 @@
     "gaming": {
       "behavior": "domain",
       "bytes": {
-        "mihomo/domain/gaming.mrs": 3664,
-        "mihomo/domain/gaming.txt": 6393,
-        "shadowrocket/domain/gaming.list": 10261,
-        "shadowrocket/domainset/gaming.list": 6087
+        "mihomo/domain/gaming.mrs": 3665,
+        "mihomo/domain/gaming.txt": 6409,
+        "shadowrocket/domain/gaming.list": 10289,
+        "shadowrocket/domainset/gaming.list": 6102
       },
       "clients": {
         "concord": "mihomo/domain/gaming.mrs",
@@ -15537,7 +15548,7 @@
         ]
       },
       "composed_of": [],
-      "count": 334,
+      "count": 335,
       "files": [
         "mihomo/domain/gaming.txt",
         "shadowrocket/domain/gaming.list",
@@ -15547,7 +15558,7 @@
       "format": "mrs",
       "layer": 4,
       "license": "LicenseRef-MITNC-1.1 AND MIT",
-      "mrs_count": 334,
+      "mrs_count": 335,
       "optional": true,
       "polarity": "proxy",
       "recommended": "shadowrocket/domain/gaming.list",
@@ -15560,9 +15571,9 @@
     "geo-hkmotw": {
       "behavior": "ipcidr",
       "bytes": {
-        "mihomo/ipcidr/geo-hkmotw.mrs": 23625,
-        "mihomo/ipcidr/geo-hkmotw.txt": 67891,
-        "shadowrocket/ip/geo-hkmotw.list": 150308
+        "mihomo/ipcidr/geo-hkmotw.mrs": 23598,
+        "mihomo/ipcidr/geo-hkmotw.txt": 67856,
+        "shadowrocket/ip/geo-hkmotw.list": 150234
       },
       "clients": {
         "concord": "mihomo/ipcidr/geo-hkmotw.mrs",
@@ -15572,7 +15583,7 @@
         ]
       },
       "composed_of": [],
-      "count": 4283,
+      "count": 4281,
       "files": [
         "mihomo/ipcidr/geo-hkmotw.txt",
         "shadowrocket/ip/geo-hkmotw.list",
@@ -15581,7 +15592,7 @@
       "format": "mrs",
       "layer": 8,
       "license": "LicenseRef-IANA AND LicenseRef-NetworkData AND MIT",
-      "mrs_count": 4283,
+      "mrs_count": 4281,
       "optional": true,
       "polarity": "proxy",
       "recommended": "shadowrocket/ip/geo-hkmotw.list",
@@ -16083,10 +16094,10 @@
     "proxy-exceptions": {
       "behavior": "domain",
       "bytes": {
-        "mihomo/domain/proxy-exceptions.mrs": 3240,
-        "mihomo/domain/proxy-exceptions.txt": 7208,
-        "shadowrocket/domain/proxy-exceptions.list": 11412,
-        "shadowrocket/domainset/proxy-exceptions.list": 6860
+        "mihomo/domain/proxy-exceptions.mrs": 3246,
+        "mihomo/domain/proxy-exceptions.txt": 7225,
+        "shadowrocket/domain/proxy-exceptions.list": 11441,
+        "shadowrocket/domainset/proxy-exceptions.list": 6876
       },
       "clients": {
         "concord": "mihomo/domain/proxy-exceptions.mrs",
@@ -16097,7 +16108,7 @@
         ]
       },
       "composed_of": [],
-      "count": 352,
+      "count": 353,
       "files": [
         "mihomo/domain/proxy-exceptions.txt",
         "shadowrocket/domain/proxy-exceptions.list",
@@ -16107,7 +16118,7 @@
       "format": "mrs",
       "layer": 3,
       "license": "LicenseRef-MITNC-1.1 AND MIT",
-      "mrs_count": 352,
+      "mrs_count": 353,
       "optional": false,
       "polarity": "proxy",
       "recommended": "shadowrocket/domain/proxy-exceptions.list",
@@ -16117,11 +16128,11 @@
     "reject-ads": {
       "behavior": "domain",
       "bytes": {
-        "mihomo/domain/reject-ads.mrs": 1960302,
-        "mihomo/domain/reject-ads.txt": 4701710,
-        "shadowrocket/domainset/reject-ads-2.list": 2054665,
-        "shadowrocket/domainset/reject-ads-3.list": 428329,
-        "shadowrocket/domainset/reject-ads.list": 1996450
+        "mihomo/domain/reject-ads.mrs": 1966131,
+        "mihomo/domain/reject-ads.txt": 4718703,
+        "shadowrocket/domainset/reject-ads-2.list": 2055282,
+        "shadowrocket/domainset/reject-ads-3.list": 442788,
+        "shadowrocket/domainset/reject-ads.list": 1997645
       },
       "clients": {
         "concord": "mihomo/domain/reject-ads.mrs",
@@ -16133,7 +16144,7 @@
         ]
       },
       "composed_of": [],
-      "count": 222266,
+      "count": 222988,
       "domainset_parts": [
         "shadowrocket/domainset/reject-ads.list",
         "shadowrocket/domainset/reject-ads-2.list",
@@ -16150,7 +16161,7 @@
       "layer": 3,
       "license": "GPL-3.0-only",
       "mobile_alternative": "reject-ads-lite",
-      "mrs_count": 222266,
+      "mrs_count": 222988,
       "optional": true,
       "polarity": "reject",
       "recommended": "shadowrocket/domainset/reject-ads.list",
@@ -16166,10 +16177,10 @@
     "reject-ads-lite": {
       "behavior": "domain",
       "bytes": {
-        "mihomo/domain/reject-ads-lite.mrs": 29970,
-        "mihomo/domain/reject-ads-lite.txt": 60173,
-        "shadowrocket/domain/reject-ads-lite.list": 104999,
-        "shadowrocket/domainset/reject-ads-lite.list": 56490
+        "mihomo/domain/reject-ads-lite.mrs": 30338,
+        "mihomo/domain/reject-ads-lite.txt": 60469,
+        "shadowrocket/domain/reject-ads-lite.list": 105487,
+        "shadowrocket/domainset/reject-ads-lite.list": 56770
       },
       "clients": {
         "concord": "mihomo/domain/reject-ads-lite.mrs",
@@ -16180,7 +16191,7 @@
         ]
       },
       "composed_of": [],
-      "count": 3773,
+      "count": 3789,
       "files": [
         "mihomo/domain/reject-ads-lite.txt",
         "shadowrocket/domain/reject-ads-lite.list",
@@ -16190,7 +16201,7 @@
       "format": "mrs",
       "layer": 3,
       "license": "GPL-3.0-only",
-      "mrs_count": 3773,
+      "mrs_count": 3789,
       "optional": true,
       "polarity": "reject",
       "recommended": "shadowrocket/domain/reject-ads-lite.list",
@@ -16441,10 +16452,10 @@
     "vendor-google-noncn": {
       "behavior": "domain",
       "bytes": {
-        "mihomo/domain/vendor-google-noncn.mrs": 5087,
-        "mihomo/domain/vendor-google-noncn.txt": 9596,
-        "shadowrocket/domain/vendor-google-noncn.list": 16036,
-        "shadowrocket/domainset/vendor-google-noncn.list": 9099
+        "mihomo/domain/vendor-google-noncn.mrs": 5107,
+        "mihomo/domain/vendor-google-noncn.txt": 9615,
+        "shadowrocket/domain/vendor-google-noncn.list": 16067,
+        "shadowrocket/domainset/vendor-google-noncn.list": 9117
       },
       "clients": {
         "concord": "mihomo/domain/vendor-google-noncn.mrs",
@@ -16455,7 +16466,7 @@
         ]
       },
       "composed_of": [],
-      "count": 565,
+      "count": 566,
       "files": [
         "mihomo/domain/vendor-google-noncn.txt",
         "shadowrocket/domain/vendor-google-noncn.list",
@@ -16465,7 +16476,7 @@
       "format": "mrs",
       "layer": 6,
       "license": "LicenseRef-MITNC-1.1 AND MIT",
-      "mrs_count": 565,
+      "mrs_count": 566,
       "optional": false,
       "polarity": "proxy",
       "recommended": "shadowrocket/domain/vendor-google-noncn.list",
@@ -16612,15 +16623,15 @@
   "schema_version": 1,
   "sources": {
     "anti_ad": {
-      "sha256": "56c67e73f468974a5df884470386e91596e23be5ea03ea522d9a4fd2422c3855",
-      "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/035a8c1756a96248cfe7ea664260891299fe802e/anti-ad-domains.txt"
+      "sha256": "f860de18d206a66ecd6c7f7459e1197c4a404f3b6ab2323268bea12c475cb8e2",
+      "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/31a803af4decaccd21f7c419b8721a4c9a873ba1/anti-ad-domains.txt"
     },
     "apnic": {
-      "sha256": "85b3e12f3665490e497356ea61d0e56428eba514dbd167326b3da75fa399e5e9",
-      "url": "https://ftp.apnic.net/stats/apnic/2026/delegated-apnic-20261229.gz"
+      "sha256": "3f5bc11eb43fe1ebfaa4e2b2224a782be86bfaeeaf2e64f6aeb39c76abd2d534",
+      "url": "https://ftp.apnic.net/stats/apnic/2026/delegated-apnic-20261231.gz"
     },
     "bgptools": {
-      "sha256": "0b51d8f1063e9204ac1965a712492830270d5907e3b2e2dc9f737bbcb92563ef",
+      "sha256": "f605308ddbe9ce0ae4f08378de56ad06225351d67e7511de38c8ff6c1e04fc08",
       "url": "https://bgp.tools/table.txt"
     },
     "cf4": {
@@ -16632,24 +16643,24 @@
       "url": "https://www.cloudflare.com/ips-v6"
     },
     "dlc": {
-      "sha256": "08e762fe361d5013acad05269f170842ffe09e30af7819426b7d02e00eb21e60",
-      "url": "https://github.com/v2fly/domain-list-community/archive/365e53a8a2b1785bcd0f283f313d48f47a323276.tar.gz"
+      "sha256": "8d848d0239e3a9b392b4a79a2052e1f9382d13331ca473c7a97124a8bb73bae3",
+      "url": "https://github.com/v2fly/domain-list-community/archive/6b562c47662274fd1c274e0ff6add469d31e3d14.tar.gz"
     },
     "dnsmasq": {
-      "sha256": "0e1cedaab3d657d00ca72ef0e6816314906f2bffeca18f227a84e1ae3f4d63c9",
-      "url": "https://github.com/felixonmars/dnsmasq-china-list/archive/cec9ce1eb38bc8feced1282cf494a82e4e8b1e5f.tar.gz"
+      "sha256": "c3baeaf29b6569adebcdbb90ca719bcc35c0e1c920550669ec07efd630eca102",
+      "url": "https://github.com/felixonmars/dnsmasq-china-list/archive/1353593db277f38fc4fad54ead95b9671183c342.tar.gz"
     },
     "fastly": {
       "sha256": "b5e8800ff76c2a8fdcedb7d9b27f23b6cb3158034b157540e594651d42b60bc6",
       "url": "https://api.fastly.com/public-ip-list"
     },
     "hagezi_multi": {
-      "sha256": "f096abbcf49245e0414e7634cd989a34971b6b0b6f4fe796bbced81afeb5d249",
-      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/7a9caae824aa5af7ef4cac2134a9fdfe5174a2c5/wildcard/multi-onlydomains.txt"
+      "sha256": "6106fdca7d544e97e4c8a5f204541b7cb58d39f63500f7e8a38dfef8e26762e0",
+      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/3e2fd9ed3dc031b3ab4e91beae4a8d26010bc97b/wildcard/multi-onlydomains.txt"
     },
     "operator": {
-      "sha256": "6d694da634278e186aa99c903fb1840cc5f404bdc32abd5d96f52d0ac47ff880",
-      "url": "https://github.com/gaoyifan/china-operator-ip/archive/721f4ebd8efb49222de2de374cdbb792c6bc240c.tar.gz"
+      "sha256": "eea77bdccdb3fafac2b5dd03cc2ab09b5a37a660f0dfdea18ea486cd0c1abc3a",
+      "url": "https://github.com/gaoyifan/china-operator-ip/archive/4b15b2a7ff4e1567f11e022f0021d02b60f1d3f0.tar.gz"
     },
     "psl": {
       "sha256": "1e517643606d13f3eff2f0b10e76e2617a257784f0737cd1e75e11134b6b52c7",
@@ -16664,8 +16675,8 @@
       "url": "https://core.telegram.org/resources/cidr.txt"
     },
     "tranco": {
-      "sha256": "392258e215a6e7f4f604611ad036927468771e1144b4e4fc4eb22decccaf632a",
-      "url": "https://tranco-list.eu/download/797ZX/1000000"
+      "sha256": "e8bbeac873decac9dd8568c72d693d2278b6d9c4efd24650667b381cf45f6106",
+      "url": "https://tranco-list.eu/download/Q3JJ4/1000000"
     },
     "v4": {
       "sha256": "eb6a86019369dfaa928ce6122a9ffa64a60478654ea3122efd146892695d955b",

@@ -113,12 +113,14 @@
 +.51dns.com
 +.51jiaoxi.com
 +.51job.com
++.51pla.com
 +.51sole.com
 +.51y5.net
 +.52pk.com
 +.52pojie.cn
 +.52tt.com
 +.53kf.com
++.54268.com
 +.55hl.net
 +.56.com
 +.58.com
@@ -164,6 +166,7 @@
 +.a9vg.com
 +.abc188.com
 +.abchina.com
++.abchina.com.cn
 +.abupdate.com
 +.accio.com
 +.account.htcvive.com
@@ -306,6 +309,7 @@ app.moegirl.org.cn
 +.atk.store
 +.atrustdns.com
 +.attribuly.com
++.attrifytech.com
 +.audatex.net
 +.autodl.com
 +.autohome.com.cn
@@ -315,7 +319,6 @@ app.moegirl.org.cn
 +.avaryholding.com
 +.avatar.razerzone.com
 +.avlyun.com
-+.awsdns-cn-00.com
 +.awsdns-cn-00.net
 +.awsdns-cn-01.biz
 +.awsdns-cn-03.biz
@@ -421,6 +424,7 @@ app.moegirl.org.cn
 +.babybus.com
 +.babytree.com
 +.badambiz.com
++.badmintoncn.com
 +.baicdnx.com
 +.baichuan-ai.com
 +.baidu-int.com
@@ -458,6 +462,7 @@ app.moegirl.org.cn
 +.bendibao.com
 +.bestdo.com
 +.bestsdwan.com
++.bidmatrixdsp.com
 +.bigcakegame.com
 +.bigda.com
 +.bigmodel.cn
@@ -573,8 +578,10 @@ app.moegirl.org.cn
 +.capitalonline.net
 +.cargosmart.com
 +.cas.cn
++.cass.cn
 +.catcat321.com
 +.catl.com
++.cb.com.cn
 +.ccb.com
 +.ccb.com.cn
 +.ccement.com
@@ -584,6 +591,7 @@ app.moegirl.org.cn
 +.cctv.com
 +.cctvpic.com
 +.cdeledu.com
++.cdlgp.com
 +.cdn-go.cn
 +.cdn.shanghai.nyu.edu
 +.cdn20.com
@@ -693,6 +701,7 @@ app.moegirl.org.cn
 +.chinabyte.com
 +.chinacdc.cn
 +.chinacourt.org
++.chinagoods.com
 +.chinahr.com
 +.chinairn.com
 +.chinamae.com
@@ -912,6 +921,7 @@ app.moegirl.org.cn
 +.detailroi.com
 +.developer.htcvive.com
 +.developer.vive.com
++.dewmobile.net
 +.dewu.com
 +.deyecloud.com
 +.dfcfw.com
@@ -985,7 +995,6 @@ app.moegirl.org.cn
 +.doubanio.com
 +.doubao.com
 +.doubaocdn.com
-+.doudou520.online
 +.douguo.com
 +.douyin.com
 +.douyincdn.com
@@ -1107,6 +1116,7 @@ app.moegirl.org.cn
 +.fanqienovel.com
 +.fas-bee.com
 +.fastliii.com
++.faw-vw.com
 +.fcapp.run
 +.fccs.com
 +.feelgood.cn
@@ -1150,7 +1160,6 @@ app.moegirl.org.cn
 +.futustatic.com
 +.fxltsbl.com
 +.galaxyappstore.com
-+.gamekee.com
 +.gamelet.games
 +.gameloop.com
 +.gamersky.com
@@ -1299,7 +1308,6 @@ app.moegirl.org.cn
 +.hongxiu.com
 +.honor.com
 +.honorofkings.com
-+.hoolai.com
 +.hoopchina.com.cn
 +.hopegoo.com
 +.hortorgames.com
@@ -1402,7 +1410,6 @@ img.teddymobile.cn
 +.imile.com
 +.immomo.com
 +.imolive.tv
-+.imoo.com
 +.imooc.com
 +.imtmp.net
 +.in-en.com
@@ -1647,6 +1654,7 @@ izattime.qcomgeo2.com
 +.leigod.com
 +.leiniao.com
 +.leiphone.com
++.leiting.com
 +.leju.com
 +.lenovo.com
 +.lenovo.com.cn
@@ -1754,6 +1762,8 @@ izattime.qcomgeo2.com
 +.miaoshou.com
 +.miaoshou.net
 +.miaozhen.com
++.microad.jp
++.microad.net
 +.microvirt.com
 +.micstatic.com
 +.micyjz.com
@@ -1912,6 +1922,7 @@ izattime.qcomgeo2.com
 +.openlearning.com
 +.openrasp.com
 +.openrice.com
++.opinstallinit.com
 +.oppo.com
 +.oppomobile.com
 +.opstatics.com
@@ -2122,7 +2133,6 @@ izattime.qcomgeo2.com
 +.realmemobile.com
 +.redmagic.com
 +.rednet.cn
-+.redocn.com
 +.regist.globalsign.com
 +.renfei.net
 +.renren.com
@@ -2131,6 +2141,7 @@ izattime.qcomgeo2.com
 +.rivergame.net
 +.rj.link
 +.rnote.com
++.roai.cloud
 +.roai.shop
 +.roborock.com
 +.rokid.com
@@ -2140,6 +2151,7 @@ izattime.qcomgeo2.com
 +.rsproxy.cn
 +.rtbwave.com
 +.rtc-web.com
++.rtnsvc.com
 +.ruidongcloud.com
 +.ruijie.com.cn
 +.ruijienetworks.com
@@ -2197,6 +2209,7 @@ izattime.qcomgeo2.com
 +.shanghaidaily.com
 +.shanghaidisneyresort.com
 +.shanghairanking.com
++.shangou.com
 +.sharesdns.com
 +.shavpn.amd.com
 +.shavpn2.amd.com
@@ -2210,6 +2223,7 @@ izattime.qcomgeo2.com
 +.shop.globalsign.com
 +.shoplazza.com
 +.shuashuati.com
++.shuidi.cn
 +.shujupie.com
 +.shukwai.com
 +.shuqi.com
@@ -2510,6 +2524,7 @@ time.xtracloud.net
 +.upseller.com
 +.upupview.com
 +.upyun.com
++.urbtix.hk
 +.url.cn
 +.urldance.com
 +.urovo.com
@@ -2687,6 +2702,7 @@ time.xtracloud.net
 +.x431.com
 +.xaonline.com
 +.xbiao.com
++.xcar.com.cn
 +.xcc.cn
 +.xcthings.com
 +.xd.com
@@ -2708,7 +2724,6 @@ time.xtracloud.net
 +.xiamenair.com
 +.xiami.com
 +.xiaoba001.com
-+.xiaodutv.com
 +.xiaoeknow.com
 +.xiaoheihe.cn
 +.xiaohongshu.com
@@ -2811,9 +2826,9 @@ xtratime.qcomgeo2.com
 +.yovole.com
 +.ys7.com
 +.yto.net.cn
-+.ytokj.net.cn
 +.yuanlin.com
 +.yuanshen.com
++.yuanzhanapp.com
 +.yueimg.com
 +.yuewen.com
 +.yuketang.cn
@@ -2836,6 +2851,7 @@ xtratime.qcomgeo2.com
 +.yuque.com
 +.yximgs.com
 +.yy.com
++.yzwb.net
 +.z.ai
 +.zamcs.com
 +.zbj.com
@@ -2864,6 +2880,7 @@ xtratime.qcomgeo2.com
 +.zhaosw.com
 +.zhejianglong.com
 +.zhenai.com
++.zhenyunpan.com
 +.zhhainiao.com
 +.zhibo8.cc
 +.zhibo8.com

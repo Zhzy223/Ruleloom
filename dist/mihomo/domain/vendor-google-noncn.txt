@@ -368,6 +368,7 @@ google-ohttp-relay-safebrowsing.fastly-edge.com
 +.googlefiber.com
 +.googlefiber.net
 +.googlefinland.com
++.googlegroups.com
 +.googlemail.com
 +.googlemaps.com
 +.googlepagecreator.com
