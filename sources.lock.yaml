@@ -9,7 +9,7 @@ sources:
     url: https://bgp.tools/table.txt
     user_agent: 'ruleset-builder/1.0 (contact: {BGPTOOLS_CONTACT})'
     min_interval_sec: 1800
-    sha256: 0b51d8f1063e9204ac1965a712492830270d5907e3b2e2dc9f737bbcb92563ef
+    sha256: f605308ddbe9ce0ae4f08378de56ad06225351d67e7511de38c8ff6c1e04fc08
   zoom6:
     url: https://assets.zoom.us/docs/ipranges/ZoomMeetings-IPv6.txt
     sha256: c262a1a2c13eec27294f44f9e2b7f2c0ae1c76cb1ffb856cec241d2e28103b98
@@ -21,9 +21,9 @@ sources:
     sha256: 2aac4c5fff85d6f91a3b9de14205c1e18e70f2dcf57761a2f4feaf0d7b6c81d7
   apnic:
     latest: https://ftp.apnic.net/stats/apnic/
-    snapshot: '20261229'
+    snapshot: '20261231'
     url: https://ftp.apnic.net/stats/apnic/{year}/delegated-apnic-{snapshot}.gz
-    sha256: 85b3e12f3665490e497356ea61d0e56428eba514dbd167326b3da75fa399e5e9
+    sha256: 3f5bc11eb43fe1ebfaa4e2b2224a782be86bfaeeaf2e64f6aeb39c76abd2d534
   fastly:
     url: https://api.fastly.com/public-ip-list
     sha256: b5e8800ff76c2a8fdcedb7d9b27f23b6cb3158034b157540e594651d42b60bc6
@@ -35,36 +35,36 @@ sources:
     sha256: f02c6d83bc01ab0ae8577160e036d700c7455359bce054df884e5d7d9e4e9e7b
   tranco:
     latest: https://tranco-list.eu/top-1m-id
-    snapshot: 797ZX
+    snapshot: Q3JJ4
     url: https://tranco-list.eu/download/{snapshot}/1000000
-    sha256: 392258e215a6e7f4f604611ad036927468771e1144b4e4fc4eb22decccaf632a
+    sha256: e8bbeac873decac9dd8568c72d693d2278b6d9c4efd24650667b381cf45f6106
   dnsmasq:
     repo: https://github.com/felixonmars/dnsmasq-china-list
     ref: HEAD
-    snapshot: cec9ce1eb38bc8feced1282cf494a82e4e8b1e5f
+    snapshot: 1353593db277f38fc4fad54ead95b9671183c342
     url: https://github.com/felixonmars/dnsmasq-china-list/archive/{snapshot}.tar.gz
-    sha256: 0e1cedaab3d657d00ca72ef0e6816314906f2bffeca18f227a84e1ae3f4d63c9
+    sha256: c3baeaf29b6569adebcdbb90ca719bcc35c0e1c920550669ec07efd630eca102
     members:
-      accelerated-domains.china.conf: 480cb73504d5de7fd02d697e7b861a2de1e566f098666d1b23f40e88fa9dc300
+      accelerated-domains.china.conf: 9b6fd0a07c79aaa0bb22bd34478a39cdd4d2424790d6eb0c9c635e172c47002b
   operator:
     repo: https://github.com/gaoyifan/china-operator-ip
     ref: refs/heads/ip-lists
-    snapshot: 721f4ebd8efb49222de2de374cdbb792c6bc240c
+    snapshot: 4b15b2a7ff4e1567f11e022f0021d02b60f1d3f0
     url: https://github.com/gaoyifan/china-operator-ip/archive/{snapshot}.tar.gz
-    sha256: 6d694da634278e186aa99c903fb1840cc5f404bdc32abd5d96f52d0ac47ff880
+    sha256: eea77bdccdb3fafac2b5dd03cc2ab09b5a37a660f0dfdea18ea486cd0c1abc3a
     members:
-      china.txt: daa6cd7788b509b87481e2758231171a1b21d9ed4b537b15d6ef641a47f36279
-      china6.txt: e08d4c959086b895000337a5b9c72f14225430ff037ee6a2e079028571760646
-      china-rir.txt: 4f351ac23e8cdd4dd2b91626383284b29da4744438121842bb571056ac1a9701
-      china-rir6.txt: b74bfcab746ee956bcbf130966258735fb4ca91a1e81214bffd7a5a5cbf17179
+      china.txt: 8024c93391c3716a68512569282dc034d7694bbc691582f04d8e737f871c412e
+      china6.txt: 665a4dd68d3db834b1821b26b5a01825b7cc104064d2755e46ed722aad674519
+      china-rir.txt: 4722d50958cd4e40f34c78ebbb05e2448f40e2ece96860672345b3323e72b94b
+      china-rir6.txt: 1990129d7c073bbfad7a7be0e1c66da4a22973d4171f5b64dcd6f0d602f6cec3
       cernet.txt: e7b160816e52a662f08440d79d46ad9c03c6f5517d48715bddbb8d76696825d0
-      cernet6.txt: 0a41b56aab06d57fc1aa6ad3ae5b9335d1e26fe668c3a53a799307b699c20428
+      cernet6.txt: 6fbb26ac4e12992285c4ab9fd30fd6e9cb7fe339e221c9a7966549cb40ff8902
   dlc:
     repo: https://github.com/v2fly/domain-list-community
     ref: HEAD
-    snapshot: 365e53a8a2b1785bcd0f283f313d48f47a323276
+    snapshot: 6b562c47662274fd1c274e0ff6add469d31e3d14
     url: https://github.com/v2fly/domain-list-community/archive/{snapshot}.tar.gz
-    sha256: 08e762fe361d5013acad05269f170842ffe09e30af7819426b7d02e00eb21e60
+    sha256: 8d848d0239e3a9b392b4a79a2052e1f9382d13331ca473c7a97124a8bb73bae3
   psl:
     url: https://publicsuffix.org/list/public_suffix_list.dat
     sha256: 1e517643606d13f3eff2f0b10e76e2617a257784f0737cd1e75e11134b6b52c7
@@ -80,12 +80,12 @@ sources:
   hagezi_multi:
     repo: https://github.com/hagezi/dns-blocklists
     ref: HEAD
-    snapshot: 7a9caae824aa5af7ef4cac2134a9fdfe5174a2c5
+    snapshot: 3e2fd9ed3dc031b3ab4e91beae4a8d26010bc97b
     url: https://raw.githubusercontent.com/hagezi/dns-blocklists/{snapshot}/wildcard/multi-onlydomains.txt
-    sha256: f096abbcf49245e0414e7634cd989a34971b6b0b6f4fe796bbced81afeb5d249
+    sha256: 6106fdca7d544e97e4c8a5f204541b7cb58d39f63500f7e8a38dfef8e26762e0
   anti_ad:
     repo: https://github.com/privacy-protection-tools/anti-AD
     ref: HEAD
-    snapshot: 035a8c1756a96248cfe7ea664260891299fe802e
+    snapshot: 31a803af4decaccd21f7c419b8721a4c9a873ba1
     url: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/{snapshot}/anti-ad-domains.txt
-    sha256: 56c67e73f468974a5df884470386e91596e23be5ea03ea522d9a4fd2422c3855
+    sha256: f860de18d206a66ecd6c7f7459e1197c4a404f3b6ab2323268bea12c475cb8e2
