@@ -2153,6 +2153,9 @@ IP-CIDR,151.158.134.0/23,no-resolve
 IP-CIDR,151.158.160.0/23,no-resolve
 IP-CIDR,151.158.168.0/23,no-resolve
 IP-CIDR,151.158.224.0/23,no-resolve
+IP-CIDR,151.172.0.0/23,no-resolve
+IP-CIDR,151.172.4.0/23,no-resolve
+IP-CIDR,151.172.8.0/23,no-resolve
 IP-CIDR,152.32.128.0/17,no-resolve
 IP-CIDR,152.101.0.0/16,no-resolve
 IP-CIDR,152.103.0.0/16,no-resolve
@@ -3922,6 +3925,7 @@ IP-CIDR6,2402:8720::/32,no-resolve
 IP-CIDR6,2402:88e0::/32,no-resolve
 IP-CIDR6,2402:89a0::/32,no-resolve
 IP-CIDR6,2402:8a40::/32,no-resolve
+IP-CIDR6,2402:8be0::/32,no-resolve
 IP-CIDR6,2402:90c0::/32,no-resolve
 IP-CIDR6,2402:9280::/32,no-resolve
 IP-CIDR6,2402:9880::/32,no-resolve

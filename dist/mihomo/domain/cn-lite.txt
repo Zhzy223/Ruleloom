@@ -151,7 +151,6 @@
 +.818ps.com
 +.857zb1.tv
 +.876dns.com
-+.8866.org
 +.88cdn.com
 +.8yx.com
 +.91.com
@@ -316,7 +315,6 @@ app.moegirl.org.cn
 +.autoimg.cn
 +.autonavi.com
 +.av380.net
-+.avaryholding.com
 +.avatar.razerzone.com
 +.avlyun.com
 +.awsdns-cn-00.net
@@ -731,7 +729,6 @@ app.moegirl.org.cn
 +.cip.cc
 +.citicbank.com
 +.city8.com
-+.ciweimao.com
 +.cjdropshipping.com
 +.cjjd14.com
 +.clewm.net
@@ -1013,6 +1010,7 @@ app.moegirl.org.cn
 +.droiyou.com
 +.dsers.com
 +.dsyun.com
++.dtstatic.com
 +.duapps.com
 +.duba.net
 +.duitang.com
@@ -1181,6 +1179,7 @@ app.moegirl.org.cn
 +.geevisit.com
 +.geilicdn.com
 +.gelonghui.com
++.genscript.com
 +.geo.kaspersky.com
 +.gepush.com
 +.getui.com
@@ -1401,7 +1400,6 @@ hw-edge-v2.solseed.cn
 +.iidns.com
 +.ijinshan.com
 +.ikuai8.com
-+.imagehub.cc
 +.imeitools.com
 +.img-static.tech
 +.img.samsungapps.com
@@ -1707,6 +1705,7 @@ izattime.qcomgeo2.com
 +.lynkco.com
 +.m-mall-origin.icbc.perf.akadns99.net
 +.m.mall.icbc.com.cn.icbcweb.akadns99.net
++.m1905.cn
 +.m5stack.com
 +.mabangerp.com
 +.made-in-china.com
@@ -1753,6 +1752,7 @@ izattime.qcomgeo2.com
 +.mentamob.com
 +.metal.com
 +.metaso.cn
++.mfk.com
 +.mgslb.com
 +.mgtv.com
 +.mi-dun.com
@@ -1761,6 +1761,7 @@ izattime.qcomgeo2.com
 +.mi.com
 +.miaoshou.com
 +.miaoshou.net
++.miaoso.com
 +.miaozhen.com
 +.microad.jp
 +.microad.net
@@ -1978,7 +1979,6 @@ izattime.qcomgeo2.com
 +.pingan.com
 +.pingan.com.cn
 +.pinggu.org
-+.pingguolv.com
 +.pingpongx.com
 +.pkoplink.com
 +.pkulaw.com
@@ -1990,7 +1990,6 @@ izattime.qcomgeo2.com
 +.pokemon-unitepgame.com
 +.popmart.com
 +.portal101.cn
-+.pplive.com
 +.pptv.com
 +.ppzhan.com
 +.processon.com
@@ -2464,7 +2463,6 @@ time.xtracloud.net
 +.trpcdn.net
 +.trustasia.com
 +.trustexporter.com
-+.tssns.net
 +.ttdnsa.com
 +.ttlock.com
 +.ttwebview.com
