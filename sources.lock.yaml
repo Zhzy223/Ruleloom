@@ -9,7 +9,7 @@ sources:
     url: https://bgp.tools/table.txt
     user_agent: 'ruleset-builder/1.0 (contact: {BGPTOOLS_CONTACT})'
     min_interval_sec: 1800
-    sha256: f605308ddbe9ce0ae4f08378de56ad06225351d67e7511de38c8ff6c1e04fc08
+    sha256: 77906d345ec7ec7011e5002b4493a7bacebd03a5eed5f56d895d22c667fd682b
   zoom6:
     url: https://assets.zoom.us/docs/ipranges/ZoomMeetings-IPv6.txt
     sha256: c262a1a2c13eec27294f44f9e2b7f2c0ae1c76cb1ffb856cec241d2e28103b98
@@ -21,9 +21,9 @@ sources:
     sha256: 2aac4c5fff85d6f91a3b9de14205c1e18e70f2dcf57761a2f4feaf0d7b6c81d7
   apnic:
     latest: https://ftp.apnic.net/stats/apnic/
-    snapshot: '20261231'
+    snapshot: '20270101'
     url: https://ftp.apnic.net/stats/apnic/{year}/delegated-apnic-{snapshot}.gz
-    sha256: 3f5bc11eb43fe1ebfaa4e2b2224a782be86bfaeeaf2e64f6aeb39c76abd2d534
+    sha256: 4e99067d10719c333685e5925246eceaf865259772306bca75312e466ebe7cd4
   fastly:
     url: https://api.fastly.com/public-ip-list
     sha256: b5e8800ff76c2a8fdcedb7d9b27f23b6cb3158034b157540e594651d42b60bc6
@@ -35,9 +35,9 @@ sources:
     sha256: f02c6d83bc01ab0ae8577160e036d700c7455359bce054df884e5d7d9e4e9e7b
   tranco:
     latest: https://tranco-list.eu/top-1m-id
-    snapshot: Q3JJ4
+    snapshot: WNVN9
     url: https://tranco-list.eu/download/{snapshot}/1000000
-    sha256: e8bbeac873decac9dd8568c72d693d2278b6d9c4efd24650667b381cf45f6106
+    sha256: 67e82cb933872101247095ea0c0c67bc4449501fca7ae04365f0c212d95c8fa1
   dnsmasq:
     repo: https://github.com/felixonmars/dnsmasq-china-list
     ref: HEAD
@@ -49,22 +49,22 @@ sources:
   operator:
     repo: https://github.com/gaoyifan/china-operator-ip
     ref: refs/heads/ip-lists
-    snapshot: 4b15b2a7ff4e1567f11e022f0021d02b60f1d3f0
+    snapshot: a8497dd662262e7e7ebf4865da8f67d1bab5eb44
     url: https://github.com/gaoyifan/china-operator-ip/archive/{snapshot}.tar.gz
-    sha256: eea77bdccdb3fafac2b5dd03cc2ab09b5a37a660f0dfdea18ea486cd0c1abc3a
+    sha256: d0cf1688d2fc4f397360695baa4290edac7a2777ef0bf3b6af88a28d71f0f14b
     members:
-      china.txt: 8024c93391c3716a68512569282dc034d7694bbc691582f04d8e737f871c412e
-      china6.txt: 665a4dd68d3db834b1821b26b5a01825b7cc104064d2755e46ed722aad674519
-      china-rir.txt: 4722d50958cd4e40f34c78ebbb05e2448f40e2ece96860672345b3323e72b94b
-      china-rir6.txt: 1990129d7c073bbfad7a7be0e1c66da4a22973d4171f5b64dcd6f0d602f6cec3
+      china.txt: b72caaa506b50d8826702efa606271ccb86c8760c75cc47112f8286fd8d8b207
+      china6.txt: 0c598919955aa2bbdb4de50e86573dde872840bb9e57eef194a293bf7996f9ac
+      china-rir.txt: a4c20aa45c0b307ee8d7083e08e6583dbf98e1f348373890add6d709249bcd1b
+      china-rir6.txt: eae598ce03db241722539545f305a2736b976a5d05c092e71d445ac0bb7723d5
       cernet.txt: e7b160816e52a662f08440d79d46ad9c03c6f5517d48715bddbb8d76696825d0
-      cernet6.txt: 6fbb26ac4e12992285c4ab9fd30fd6e9cb7fe339e221c9a7966549cb40ff8902
+      cernet6.txt: 0a41b56aab06d57fc1aa6ad3ae5b9335d1e26fe668c3a53a799307b699c20428
   dlc:
     repo: https://github.com/v2fly/domain-list-community
     ref: HEAD
-    snapshot: 6b562c47662274fd1c274e0ff6add469d31e3d14
+    snapshot: 5d526cdba0b04c91c4324bf258c25025ac2dbae7
     url: https://github.com/v2fly/domain-list-community/archive/{snapshot}.tar.gz
-    sha256: 8d848d0239e3a9b392b4a79a2052e1f9382d13331ca473c7a97124a8bb73bae3
+    sha256: 01fb066c70cc88846cdd848acaea490ab79c921e71f49e90a802ae521351168c
   psl:
     url: https://publicsuffix.org/list/public_suffix_list.dat
     sha256: 1e517643606d13f3eff2f0b10e76e2617a257784f0737cd1e75e11134b6b52c7
@@ -80,12 +80,12 @@ sources:
   hagezi_multi:
     repo: https://github.com/hagezi/dns-blocklists
     ref: HEAD
-    snapshot: 3e2fd9ed3dc031b3ab4e91beae4a8d26010bc97b
+    snapshot: 22d13df35cf650f947a26eeb7ffd62a26185a2d1
     url: https://raw.githubusercontent.com/hagezi/dns-blocklists/{snapshot}/wildcard/multi-onlydomains.txt
-    sha256: 6106fdca7d544e97e4c8a5f204541b7cb58d39f63500f7e8a38dfef8e26762e0
+    sha256: 6271bd5eab689e8f187ca9a05714ee28f51ad260f9d37077194c82c5050539a0
   anti_ad:
     repo: https://github.com/privacy-protection-tools/anti-AD
     ref: HEAD
-    snapshot: 31a803af4decaccd21f7c419b8721a4c9a873ba1
+    snapshot: e95393af489b05ea539a537281543bdc4f324172
     url: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/{snapshot}/anti-ad-domains.txt
-    sha256: f860de18d206a66ecd6c7f7459e1197c4a404f3b6ab2323268bea12c475cb8e2
+    sha256: 27fb584d3f3edbca92f97f2bcc325b3de5601d1a7ff84adb4301451b54be307e
